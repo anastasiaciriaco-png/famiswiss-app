@@ -51,7 +51,7 @@ npm run dev
 | Quelle | Adapter | Stand |
 |---|---|---|
 | OpenStreetMap (Overpass API, ODbL) | `osm-playgrounds.ts` | aktiv: benannte öffentliche Spielplätze |
-| MySwitzerland (Schweiz Tourismus) | `myswitzerland.ts` | aus, bis `MYSWITZERLAND_API_URL` und `MYSWITZERLAND_API_KEY` als Secrets gesetzt sind |
+| MySwitzerland (ST OpenData API, `opendata.myswitzerland.io/v1`) | `myswitzerland.ts` | aus, bis das Secret `MYSWITZERLAND_API_KEY` und die Variable `MYSWITZERLAND_FACET_FILTER` gesetzt sind (Schlüssel: [developer.myswitzerland.io](https://developer.myswitzerland.io/sign-up)) |
 
 Lokal: `npm run update-data` (Optionen `--dry`, `--only <quelle>`, `--skip <quelle>`, `--today JJJJ-MM-TT`).
 
