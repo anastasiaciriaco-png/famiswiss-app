@@ -147,7 +147,17 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
       }
       for (const [cid, m] of labels) if (!seen.has(cid)) (m.remove(), labels.delete(cid));
     };
-    map.on('render', () => map.getSource('entries') && map.isSourceLoaded('entries') && syncLabels());
+    // At most every 120 ms, not on every frame.
+    let last = 0, pending = 0;
+    const scheduleLabels = () => {
+      if (pending) return;
+      pending = window.setTimeout(() => {
+        pending = 0;
+        last = performance.now();
+        if (map.getSource('entries') && map.isSourceLoaded('entries')) syncLabels();
+      }, Math.max(0, 120 - (performance.now() - last)));
+    };
+    map.on('render', scheduleLabels);
 
     const report = () => {
       const b = map.getBounds();

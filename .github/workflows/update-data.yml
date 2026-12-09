@@ -1,0 +1,68 @@
+name: Daten-Update (Montag)
+
+# Every Monday at 04:00 Europe/Zurich. GitHub cron runs in UTC, so both 02:00 UTC (summer time)
+# and 03:00 UTC (winter time) are scheduled and the first step lets only the 04:00 local run pass.
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Nur um 04:00 Zürcher Zeit laufen
+        id: gate
+        run: |
+          hour=$(TZ=Europe/Zurich date +%H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$hour" = "04" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Zürich ist es $hour Uhr – dieser Lauf wird übersprungen."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Abhängigkeiten
+        if: steps.gate.outputs.run == 'true'
+        run: npm ci
+
+      - name: Daten holen, prüfen, abgelaufene entfernen, veröffentlichen
+        if: steps.gate.outputs.run == 'true'
+        env:
+          MYSWITZERLAND_API_URL: ${{ secrets.MYSWITZERLAND_API_URL }}
+          MYSWITZERLAND_API_KEY: ${{ secrets.MYSWITZERLAND_API_KEY }}
+        run: npm run update-data
+
+      - name: Tests und Build
+        if: steps.gate.outputs.run == 'true'
+        run: npm test && npm run build
+
+      - name: Änderungen committen
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "famiswiss-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public/data changelog
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen diese Woche."
+          else
+            git commit -m "Daten-Update $(TZ=Europe/Zurich date +%G-W%V)"
+            git push
+          fi

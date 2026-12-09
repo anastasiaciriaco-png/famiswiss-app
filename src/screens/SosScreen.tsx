@@ -38,7 +38,7 @@ export default function SosScreen() {
             <a href={telHref(n.number)} className={`flex h-full flex-col justify-between rounded-card p-4 text-white active:scale-[0.98] ${i === 0 ? 'bg-red' : 'bg-[#0b0b0b] dark:bg-[#1a1a1a]'}`}>
               <span className={`font-display font-bold tracking-[-0.03em] ${i === 0 ? 'text-[64px] leading-none' : 'text-[44px] leading-none'}`}>{n.number}</span>
               <span className="mt-2 block text-[17px] font-semibold">{n.label}</span>
-              <span className="mt-0.5 block text-[13px] text-white/80">{n.detail}</span>
+              <span className="mt-0.5 block text-[13px] text-white">{n.detail}</span>
             </a>
           </li>
         ))}

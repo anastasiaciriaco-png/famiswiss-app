@@ -1,0 +1,41 @@
+import { describe, expect, it } from 'vitest';
+import { mapPlayground } from '../../scripts/sources/osm-playgrounds';
+import { isDuplicate, mergeSource } from '../../scripts/lib/merge';
+import type { Entry } from '../data/schema';
+
+const pg = (id: string, name: string, lat: number, lon: number, extra: Partial<Entry> = {}): Entry => ({
+  id, name, category: 'spielplatz', lat, lon, canton: 'ZH', summary: 'Öffentlicher Spielplatz.', ages: [], price: { free: true },
+  source: { name: 'x' }, lastVerified: null, firstSeen: '2026-12-01', features: [], highlights: [], tr: {}, ...extra,
+});
+
+describe('OSM mapping', () => {
+  it('uses only facts from the tags', () => {
+    const e = mapPlayground({ type: 'way', id: 42, center: { lat: 47.3769, lon: 8.5417 }, tags: { leisure: 'playground', name: 'Spielplatz Lindenhof', 'playground:slide': 'yes', 'addr:city': 'Zürich' } }, '2026-12-14')!;
+    expect(e.id).toBe('osm-w42');
+    expect(e.canton).toBe('ZH');
+    expect(e.summary).toBe('Öffentlicher Spielplatz mit Rutschbahn.');
+    expect(e.source).toEqual({ name: 'OpenStreetMap', url: 'https://www.openstreetmap.org/way/42', licence: 'ODbL' });
+  });
+  it('skips generic names and private playgrounds', () => {
+    expect(mapPlayground({ type: 'node', id: 1, lat: 47.37, lon: 8.54, tags: { name: 'Spielplatz' } }, '2026-12-14')).toBeNull();
+    expect(mapPlayground({ type: 'node', id: 2, lat: 47.37, lon: 8.54, tags: { name: 'Hofspielplatz', access: 'private' } }, '2026-12-14')).toBeNull();
+  });
+});
+
+describe('merge', () => {
+  const curated = pg('zh-lindenhof', 'Lindenhof', 47.3729, 8.5409);
+  it('detects duplicates by distance and name', () => {
+    expect(isDuplicate(curated, pg('osm-n1', 'Spielplatz Lindenhof', 47.3731, 8.5412))).toBe(true);
+    expect(isDuplicate(curated, pg('osm-n2', 'Rietberg', 47.36, 8.53))).toBe(false);
+  });
+  it('adds, keeps firstSeen, removes what the source dropped', () => {
+    const old = pg('osm-n5', 'Alt', 47.4, 8.6, { firstSeen: '2026-11-01' });
+    const gone = pg('osm-n6', 'Weg', 47.41, 8.61);
+    const r = mergeSource([curated, old, gone], 'osm', 'osm-', [pg('osm-n5', 'Alt', 47.4, 8.6, { firstSeen: '2026-12-14', summary: 'Neu beschrieben.' }), pg('osm-n7', 'Neu', 47.45, 8.65)]);
+    expect(r.added.map((c) => c.id)).toEqual(['osm-n7']);
+    expect(r.changed.map((c) => c.id)).toEqual(['osm-n5']);
+    expect(r.removed.map((c) => c.id)).toEqual(['osm-n6']);
+    expect(r.entries.find((e) => e.id === 'osm-n5')!.firstSeen).toBe('2026-11-01');
+    expect(r.entries.find((e) => e.id === 'zh-lindenhof')).toBeTruthy();
+  });
+});

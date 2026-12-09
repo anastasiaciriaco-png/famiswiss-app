@@ -1,12 +1,107 @@
 {
-  "nav": { "map": "Mappa", "explore": "Scoprire", "favorites": "Preferiti", "sos": "SOS", "more": "Altro" },
-  "cat": { "event": "Eventi", "ausflug": "Gite", "museum": "Musei", "ski": "Sci e slitta", "wandern": "Escursioni", "spielplatz": "Parchi giochi", "bibliothek": "Biblioteche", "restaurant": "Ristoranti", "unterkunft": "Alloggi", "klinik": "Ospedali e studi", "babysitter": "Babysitter", "hilfe": "Aiuto" },
-  "search": { "placeholder": "Cerca luogo, evento, città", "clear": "Cancella", "none": "Nessun risultato." },
-  "map": { "near": "Vicino a me", "locating": "Ricerca posizione …", "denied": "Posizione non autorizzata.", "list": "Lista", "all": "Tutti", "loading": "Caricamento …", "count_one": "{{count}} voce", "count_other": "{{count}} voci" },
-  "entry": { "close": "Chiudi", "route": "Percorso", "web": "Sito web", "call": "Chiama", "share": "Condividi", "copied": "Link copiato", "fav_add": "Aggiungi ai preferiti", "fav_remove": "Rimuovi dai preferiti", "free": "Gratis", "today": "Oggi", "new": "Nuovo", "hours": "Orari", "price": "Prezzo", "ages": "Età", "source": "Fonte", "unverified": "Non ancora riverificato. Controllare il sito prima della visita.", "verified": "Verificato il {{date}}", "indoor": "Al coperto", "outdoor": "All'aperto", "notfound": "Questa voce non esiste più." },
-  "explore": { "title": "Scoprire", "sort_near": "Più vicini", "sort_date": "Data", "sort_name": "A–Z", "week": "Nuovo questa settimana" },
-  "fav": { "title": "Preferiti", "empty": "Ancora nessun preferito.", "local": "I preferiti restano su questo dispositivo." },
-  "sos": { "title": "Emergenza", "lead": "In pericolo di vita chiamare subito. I numeri funzionano anche senza Internet.", "more": "Altro aiuto", "unchecked": "Numero da verificare con la fonte ufficiale prima del lancio.", "source": "Fonte", "hospital": "Ospedale con pronto soccorso più vicino", "position": "La mia posizione per la chiamata d'emergenza", "position_hint": "Mostra le coordinate da leggere al telefono. Nulla viene inviato." },
-  "more": { "title": "Altro", "theme": "Aspetto", "system": "Come il dispositivo", "light": "Chiaro", "dark": "Scuro", "lang": "Lingua", "privacy": "Protezione dei dati", "privacy_text": "famiswiss non richiede un account e non usa tracker. La posizione resta sul dispositivo. Preferiti e impostazioni restano in questo browser.", "data": "Dati", "data_text": "Le voci vengono aggiornate ogni lunedì.", "updated": "Stato: settimana {{week}}", "install": "Installa l'app", "install_hint": "Nel menu del browser scegliere «Aggiungi a schermata Home».", "map_credit": "Mappa: © swisstopo. Confini cantonali: swiss-maps (BSD-3).", "feedback": "Segnala un errore" },
-  "offline": "Offline – dati caricati per ultimi."
+ "nav": {
+  "map": "Mappa",
+  "explore": "Scoprire",
+  "favorites": "Preferiti",
+  "sos": "SOS",
+  "more": "Altro"
+ },
+ "cat": {
+  "event": "Eventi",
+  "ausflug": "Gite",
+  "museum": "Musei",
+  "ski": "Sci e slitta",
+  "wandern": "Escursioni",
+  "spielplatz": "Parchi giochi",
+  "bibliothek": "Biblioteche",
+  "restaurant": "Ristoranti",
+  "unterkunft": "Alloggi",
+  "klinik": "Ospedali e studi",
+  "babysitter": "Babysitter",
+  "hilfe": "Aiuto"
+ },
+ "search": {
+  "placeholder": "Cerca luogo, evento, città",
+  "clear": "Cancella",
+  "none": "Nessun risultato."
+ },
+ "map": {
+  "near": "Vicino a me",
+  "locating": "Ricerca posizione …",
+  "denied": "Posizione non autorizzata.",
+  "list": "Lista",
+  "all": "Tutti",
+  "loading": "Caricamento …",
+  "count_one": "{{count}} voce",
+  "count_other": "{{count}} voci"
+ },
+ "entry": {
+  "close": "Chiudi",
+  "route": "Percorso",
+  "web": "Sito web",
+  "call": "Chiama",
+  "share": "Condividi",
+  "copied": "Link copiato",
+  "fav_add": "Aggiungi ai preferiti",
+  "fav_remove": "Rimuovi dai preferiti",
+  "free": "Gratis",
+  "today": "Oggi",
+  "new": "Nuovo",
+  "hours": "Orari",
+  "price": "Prezzo",
+  "ages": "Età",
+  "source": "Fonte",
+  "unverified": "Non ancora riverificato. Controllare il sito prima della visita.",
+  "verified": "Verificato il {{date}}",
+  "indoor": "Al coperto",
+  "outdoor": "All'aperto",
+  "notfound": "Questa voce non esiste più."
+ },
+ "explore": {
+  "title": "Scoprire",
+  "sort_near": "Più vicini",
+  "sort_date": "Data",
+  "sort_name": "A–Z",
+  "week": "Nuovo questa settimana"
+ },
+ "fav": {
+  "title": "Preferiti",
+  "empty": "Ancora nessun preferito.",
+  "local": "I preferiti restano su questo dispositivo."
+ },
+ "sos": {
+  "title": "Emergenza",
+  "lead": "In pericolo di vita chiamare subito. I numeri funzionano anche senza Internet.",
+  "more": "Altro aiuto",
+  "unchecked": "Numero da verificare con la fonte ufficiale prima del lancio.",
+  "source": "Fonte",
+  "hospital": "Ospedale con pronto soccorso più vicino",
+  "position": "La mia posizione per la chiamata d'emergenza",
+  "position_hint": "Mostra le coordinate da leggere al telefono. Nulla viene inviato."
+ },
+ "more": {
+  "title": "Altro",
+  "theme": "Aspetto",
+  "system": "Come il dispositivo",
+  "light": "Chiaro",
+  "dark": "Scuro",
+  "lang": "Lingua",
+  "privacy": "Protezione dei dati",
+  "privacy_text": "famiswiss non richiede un account e non usa tracker. La posizione resta sul dispositivo. Preferiti e impostazioni restano in questo browser.",
+  "data": "Dati",
+  "data_text": "Le voci vengono aggiornate ogni lunedì.",
+  "updated": "Stato: settimana {{week}}",
+  "install": "Installa l'app",
+  "install_hint": "Nel menu del browser scegliere «Aggiungi a schermata Home».",
+  "map_credit": "Mappa: © swisstopo. Parchi giochi in parte © contributori OpenStreetMap (ODbL). Confini cantonali: swiss-maps (BSD-3).",
+  "feedback": "Segnala un errore"
+ },
+ "offline": "Offline – dati caricati per ultimi.",
+ "welcome": {
+  "title": "Benvenuti su famiswiss",
+  "map": "Gite, eventi, parchi giochi e altro per famiglie su una mappa della Svizzera.",
+  "sos": "SOS in basso al centro: numeri d'emergenza con un tocco, anche senza Internet.",
+  "privacy": "Nessun account, nessun tracker. Posizione e preferiti restano sul dispositivo.",
+  "go": "Iniziamo"
+ }
 }

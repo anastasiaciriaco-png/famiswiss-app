@@ -1,12 +1,107 @@
 {
-  "nav": { "map": "Carte", "explore": "Découvrir", "favorites": "Favoris", "sos": "SOS", "more": "Plus" },
-  "cat": { "event": "Événements", "ausflug": "Excursions", "museum": "Musées", "ski": "Ski & luge", "wandern": "Randonnée", "spielplatz": "Places de jeux", "bibliothek": "Bibliothèques", "restaurant": "Restaurants", "unterkunft": "Hébergements", "klinik": "Hôpitaux & cabinets", "babysitter": "Baby-sitting", "hilfe": "Aide" },
-  "search": { "placeholder": "Chercher un lieu, un événement, une ville", "clear": "Effacer", "none": "Aucun résultat." },
-  "map": { "near": "Près de moi", "locating": "Recherche de la position …", "denied": "Position non autorisée.", "list": "Liste", "all": "Tout", "loading": "Chargement …", "count_one": "{{count}} entrée", "count_other": "{{count}} entrées" },
-  "entry": { "close": "Fermer", "route": "Itinéraire", "web": "Site web", "call": "Appeler", "share": "Partager", "copied": "Lien copié", "fav_add": "Ajouter aux favoris", "fav_remove": "Retirer des favoris", "free": "Gratuit", "today": "Aujourd'hui", "new": "Nouveau", "hours": "Horaires", "price": "Prix", "ages": "Âge", "source": "Source", "unverified": "Pas encore revérifié. Merci de consulter le site avant la visite.", "verified": "Vérifié le {{date}}", "indoor": "À l'intérieur", "outdoor": "En plein air", "notfound": "Cette entrée n'existe plus." },
-  "explore": { "title": "Découvrir", "sort_near": "Les plus proches", "sort_date": "Date", "sort_name": "A–Z", "week": "Nouveau cette semaine" },
-  "fav": { "title": "Favoris", "empty": "Pas encore de favoris.", "local": "Les favoris restent sur cet appareil." },
-  "sos": { "title": "Urgence", "lead": "En cas de danger de mort, appelez immédiatement. Les numéros fonctionnent aussi sans Internet.", "more": "Autre aide", "unchecked": "Numéro à vérifier avec la source officielle avant le lancement.", "source": "Source", "hospital": "Hôpital avec urgences le plus proche", "position": "Ma position pour l'appel d'urgence", "position_hint": "Affiche vos coordonnées pour les lire au téléphone. Rien n'est envoyé." },
-  "more": { "title": "Plus", "theme": "Affichage", "system": "Comme l'appareil", "light": "Clair", "dark": "Sombre", "lang": "Langue", "privacy": "Protection des données", "privacy_text": "famiswiss ne demande pas de compte et n'utilise aucun traceur. Votre position reste sur votre appareil. Les favoris et réglages restent dans ce navigateur.", "data": "Données", "data_text": "Les entrées sont mises à jour chaque lundi.", "updated": "État : semaine {{week}}", "install": "Installer l'app", "install_hint": "Dans le menu du navigateur, choisir « Ajouter à l'écran d'accueil ».", "map_credit": "Carte : © swisstopo. Limites cantonales : swiss-maps (BSD-3).", "feedback": "Signaler une erreur" },
-  "offline": "Hors ligne – données chargées en dernier."
+ "nav": {
+  "map": "Carte",
+  "explore": "Découvrir",
+  "favorites": "Favoris",
+  "sos": "SOS",
+  "more": "Plus"
+ },
+ "cat": {
+  "event": "Événements",
+  "ausflug": "Excursions",
+  "museum": "Musées",
+  "ski": "Ski & luge",
+  "wandern": "Randonnée",
+  "spielplatz": "Places de jeux",
+  "bibliothek": "Bibliothèques",
+  "restaurant": "Restaurants",
+  "unterkunft": "Hébergements",
+  "klinik": "Hôpitaux & cabinets",
+  "babysitter": "Baby-sitting",
+  "hilfe": "Aide"
+ },
+ "search": {
+  "placeholder": "Chercher un lieu, un événement, une ville",
+  "clear": "Effacer",
+  "none": "Aucun résultat."
+ },
+ "map": {
+  "near": "Près de moi",
+  "locating": "Recherche de la position …",
+  "denied": "Position non autorisée.",
+  "list": "Liste",
+  "all": "Tout",
+  "loading": "Chargement …",
+  "count_one": "{{count}} entrée",
+  "count_other": "{{count}} entrées"
+ },
+ "entry": {
+  "close": "Fermer",
+  "route": "Itinéraire",
+  "web": "Site web",
+  "call": "Appeler",
+  "share": "Partager",
+  "copied": "Lien copié",
+  "fav_add": "Ajouter aux favoris",
+  "fav_remove": "Retirer des favoris",
+  "free": "Gratuit",
+  "today": "Aujourd'hui",
+  "new": "Nouveau",
+  "hours": "Horaires",
+  "price": "Prix",
+  "ages": "Âge",
+  "source": "Source",
+  "unverified": "Pas encore revérifié. Merci de consulter le site avant la visite.",
+  "verified": "Vérifié le {{date}}",
+  "indoor": "À l'intérieur",
+  "outdoor": "En plein air",
+  "notfound": "Cette entrée n'existe plus."
+ },
+ "explore": {
+  "title": "Découvrir",
+  "sort_near": "Les plus proches",
+  "sort_date": "Date",
+  "sort_name": "A–Z",
+  "week": "Nouveau cette semaine"
+ },
+ "fav": {
+  "title": "Favoris",
+  "empty": "Pas encore de favoris.",
+  "local": "Les favoris restent sur cet appareil."
+ },
+ "sos": {
+  "title": "Urgence",
+  "lead": "En cas de danger de mort, appelez immédiatement. Les numéros fonctionnent aussi sans Internet.",
+  "more": "Autre aide",
+  "unchecked": "Numéro à vérifier avec la source officielle avant le lancement.",
+  "source": "Source",
+  "hospital": "Hôpital avec urgences le plus proche",
+  "position": "Ma position pour l'appel d'urgence",
+  "position_hint": "Affiche vos coordonnées pour les lire au téléphone. Rien n'est envoyé."
+ },
+ "more": {
+  "title": "Plus",
+  "theme": "Affichage",
+  "system": "Comme l'appareil",
+  "light": "Clair",
+  "dark": "Sombre",
+  "lang": "Langue",
+  "privacy": "Protection des données",
+  "privacy_text": "famiswiss ne demande pas de compte et n'utilise aucun traceur. Votre position reste sur votre appareil. Les favoris et réglages restent dans ce navigateur.",
+  "data": "Données",
+  "data_text": "Les entrées sont mises à jour chaque lundi.",
+  "updated": "État : semaine {{week}}",
+  "install": "Installer l'app",
+  "install_hint": "Dans le menu du navigateur, choisir « Ajouter à l'écran d'accueil ».",
+  "map_credit": "Carte : © swisstopo. Places de jeux en partie © contributeurs OpenStreetMap (ODbL). Limites cantonales : swiss-maps (BSD-3).",
+  "feedback": "Signaler une erreur"
+ },
+ "offline": "Hors ligne – données chargées en dernier.",
+ "welcome": {
+  "title": "Bienvenue sur famiswiss",
+  "map": "Excursions, événements, places de jeux et plus pour les familles sur une carte de la Suisse.",
+  "sos": "SOS en bas au milieu : numéros d'urgence en un geste, même sans Internet.",
+  "privacy": "Pas de compte, pas de traceur. Position et favoris restent sur votre appareil.",
+  "go": "C'est parti"
+ }
 }

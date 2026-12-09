@@ -1,12 +1,107 @@
 {
-  "nav": { "map": "Karte", "explore": "Entdecken", "favorites": "Favoriten", "sos": "SOS", "more": "Mehr" },
-  "cat": { "event": "Aktuelle Events", "ausflug": "Ausflüge", "museum": "Museen", "ski": "Ski & Schlitteln", "wandern": "Wandern", "spielplatz": "Spielplätze", "bibliothek": "Bibliotheken", "restaurant": "Restaurants", "unterkunft": "Unterkünfte", "klinik": "Kliniken & Praxen", "babysitter": "Babysitter", "hilfe": "Hilfe" },
-  "search": { "placeholder": "Ort, Anlass, Stadt suchen", "clear": "Suche löschen", "none": "Nichts gefunden. Andere Kategorien oder ein anderes Wort versuchen." },
-  "map": { "near": "In meiner Nähe", "locating": "Standort wird gesucht …", "denied": "Standort nicht freigegeben. Du kannst ihn in den Browser-Einstellungen erlauben.", "list": "Liste", "all": "Alle", "loading": "Lade Einträge …", "count_one": "{{count}} Eintrag", "count_other": "{{count}} Einträge" },
-  "entry": { "close": "Schliessen", "route": "Route", "web": "Webseite", "call": "Anrufen", "share": "Teilen", "copied": "Link kopiert", "fav_add": "Zu Favoriten", "fav_remove": "Aus Favoriten entfernen", "free": "Gratis", "today": "Heute", "new": "Neu", "hours": "Öffnungszeiten", "price": "Preis", "ages": "Alter", "source": "Quelle", "unverified": "Noch nicht neu geprüft. Bitte vor dem Besuch auf der Webseite nachsehen.", "verified": "Geprüft am {{date}}", "indoor": "Drinnen", "outdoor": "Draussen", "notfound": "Dieser Eintrag existiert nicht mehr." },
-  "explore": { "title": "Entdecken", "sort_near": "Nächste zuerst", "sort_date": "Datum", "sort_name": "A–Z", "week": "Neu diese Woche" },
-  "fav": { "title": "Favoriten", "empty": "Noch keine Favoriten. Tippe beim Eintrag auf das Herz.", "local": "Favoriten bleiben nur auf diesem Gerät." },
-  "sos": { "title": "Notfall", "lead": "Bei Lebensgefahr sofort anrufen. Die Nummern funktionieren auch ohne Internet.", "more": "Weitere Hilfe", "unchecked": "Diese Nummer muss vor dem Start noch mit der offiziellen Quelle verglichen werden.", "source": "Quelle", "hospital": "Nächstes Spital mit Notfall", "position": "Mein Standort für den Notruf", "position_hint": "Zeigt deine Koordinaten, damit du sie am Telefon vorlesen kannst. Nichts wird gesendet." },
-  "more": { "title": "Mehr", "theme": "Darstellung", "system": "Wie Gerät", "light": "Hell", "dark": "Dunkel", "lang": "Sprache", "privacy": "Datenschutz", "privacy_text": "famiswiss braucht kein Konto und setzt keine Tracker ein. Dein Standort wird nur auf deinem Gerät verwendet, um Entfernungen zu berechnen, und nie gesendet. Favoriten und Einstellungen liegen nur im Speicher dieses Browsers.", "data": "Daten", "data_text": "Die Einträge werden jeden Montag aktualisiert. Abgelaufene Anlässe verschwinden automatisch. Quellen stehen bei jedem Eintrag.", "updated": "Stand: Woche {{week}}", "install": "Als App installieren", "install_hint": "Im Browser-Menü «Zum Home-Bildschirm hinzufügen» wählen.", "map_credit": "Karte: © swisstopo. Kantonsgrenzen: swiss-maps (BSD-3).", "feedback": "Fehler melden" },
-  "offline": "Offline – du siehst die zuletzt geladenen Daten."
+ "nav": {
+  "map": "Karte",
+  "explore": "Entdecken",
+  "favorites": "Favoriten",
+  "sos": "SOS",
+  "more": "Mehr"
+ },
+ "cat": {
+  "event": "Aktuelle Events",
+  "ausflug": "Ausflüge",
+  "museum": "Museen",
+  "ski": "Ski & Schlitteln",
+  "wandern": "Wandern",
+  "spielplatz": "Spielplätze",
+  "bibliothek": "Bibliotheken",
+  "restaurant": "Restaurants",
+  "unterkunft": "Unterkünfte",
+  "klinik": "Kliniken & Praxen",
+  "babysitter": "Babysitter",
+  "hilfe": "Hilfe"
+ },
+ "search": {
+  "placeholder": "Ort, Anlass, Stadt suchen",
+  "clear": "Suche löschen",
+  "none": "Nichts gefunden. Andere Kategorien oder ein anderes Wort versuchen."
+ },
+ "map": {
+  "near": "In meiner Nähe",
+  "locating": "Standort wird gesucht …",
+  "denied": "Standort nicht freigegeben. Du kannst ihn in den Browser-Einstellungen erlauben.",
+  "list": "Liste",
+  "all": "Alle",
+  "loading": "Lade Einträge …",
+  "count_one": "{{count}} Eintrag",
+  "count_other": "{{count}} Einträge"
+ },
+ "entry": {
+  "close": "Schliessen",
+  "route": "Route",
+  "web": "Webseite",
+  "call": "Anrufen",
+  "share": "Teilen",
+  "copied": "Link kopiert",
+  "fav_add": "Zu Favoriten",
+  "fav_remove": "Aus Favoriten entfernen",
+  "free": "Gratis",
+  "today": "Heute",
+  "new": "Neu",
+  "hours": "Öffnungszeiten",
+  "price": "Preis",
+  "ages": "Alter",
+  "source": "Quelle",
+  "unverified": "Noch nicht neu geprüft. Bitte vor dem Besuch auf der Webseite nachsehen.",
+  "verified": "Geprüft am {{date}}",
+  "indoor": "Drinnen",
+  "outdoor": "Draussen",
+  "notfound": "Dieser Eintrag existiert nicht mehr."
+ },
+ "explore": {
+  "title": "Entdecken",
+  "sort_near": "Nächste zuerst",
+  "sort_date": "Datum",
+  "sort_name": "A–Z",
+  "week": "Neu diese Woche"
+ },
+ "fav": {
+  "title": "Favoriten",
+  "empty": "Noch keine Favoriten. Tippe beim Eintrag auf das Herz.",
+  "local": "Favoriten bleiben nur auf diesem Gerät."
+ },
+ "sos": {
+  "title": "Notfall",
+  "lead": "Bei Lebensgefahr sofort anrufen. Die Nummern funktionieren auch ohne Internet.",
+  "more": "Weitere Hilfe",
+  "unchecked": "Diese Nummer muss vor dem Start noch mit der offiziellen Quelle verglichen werden.",
+  "source": "Quelle",
+  "hospital": "Nächstes Spital mit Notfall",
+  "position": "Mein Standort für den Notruf",
+  "position_hint": "Zeigt deine Koordinaten, damit du sie am Telefon vorlesen kannst. Nichts wird gesendet."
+ },
+ "more": {
+  "title": "Mehr",
+  "theme": "Darstellung",
+  "system": "Wie Gerät",
+  "light": "Hell",
+  "dark": "Dunkel",
+  "lang": "Sprache",
+  "privacy": "Datenschutz",
+  "privacy_text": "famiswiss braucht kein Konto und setzt keine Tracker ein. Dein Standort wird nur auf deinem Gerät verwendet, um Entfernungen zu berechnen, und nie gesendet. Favoriten und Einstellungen liegen nur im Speicher dieses Browsers.",
+  "data": "Daten",
+  "data_text": "Die Einträge werden jeden Montag aktualisiert. Abgelaufene Anlässe verschwinden automatisch. Quellen stehen bei jedem Eintrag.",
+  "updated": "Stand: Woche {{week}}",
+  "install": "Als App installieren",
+  "install_hint": "Im Browser-Menü «Zum Home-Bildschirm hinzufügen» wählen.",
+  "map_credit": "Karte: © swisstopo. Spielplätze teils © OpenStreetMap-Mitwirkende (ODbL). Kantonsgrenzen: swiss-maps (BSD-3).",
+  "feedback": "Fehler melden"
+ },
+ "offline": "Offline – du siehst die zuletzt geladenen Daten.",
+ "welcome": {
+  "title": "Willkommen bei famiswiss",
+  "map": "Ausflüge, Events, Spielplätze und mehr für Familien auf einer Schweizer Karte.",
+  "sos": "SOS in der Mitte unten: Notfallnummern mit einem Tipp, auch ohne Internet.",
+  "privacy": "Kein Konto, keine Tracker. Standort und Favoriten bleiben auf deinem Gerät.",
+  "go": "Los geht's"
+ }
 }

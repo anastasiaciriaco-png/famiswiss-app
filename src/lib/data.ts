@@ -56,13 +56,16 @@ export function useEntries(bounds: Bounds | null | 'none') {
 
   useEffect(() => {
     let alive = true;
-    for (const kt of wanted) {
-      if (loaded.has(kt)) continue;
-      loadCanton(kt).then(
-        (list) => alive && setLoaded((m) => (m.has(kt) ? m : new Map(m).set(kt, list))),
-        (e) => alive && setError(String(e)),
-      );
-    }
+    const missing = wanted.filter((kt) => !loaded.has(kt));
+    if (!missing.length) return;
+    // Load the missing cantons together and update once, so the map re-clusters only once.
+    Promise.allSettled(missing.map((kt) => loadCanton(kt).then((list) => [kt, list] as const))).then((results) => {
+      if (!alive) return;
+      const ok = results.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
+      const failed = results.find((r) => r.status === 'rejected');
+      if (failed) setError(String((failed as PromiseRejectedResult).reason));
+      if (ok.length) setLoaded((m) => { const n = new Map(m); for (const [kt, list] of ok) n.set(kt, list); return n; });
+    });
     return () => {
       alive = false;
     };
