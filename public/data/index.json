@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-09T05:00:00.000Z",
+ "generatedAt": "2026-12-10T05:00:00.000Z",
  "week": "2026-W50",
  "counts": {
-  "event": 250,
+  "event": 248,
   "bibliothek": 67,
   "klinik": 160,
   "unterkunft": 127,
@@ -16,7 +16,7 @@
  "cantons": [
   {
    "canton": "AG",
-   "count": 120,
+   "count": 119,
    "bbox": [
     7.7935,
     47.19262,
@@ -36,7 +36,7 @@
   },
   {
    "canton": "AR",
-   "count": 25,
+   "count": 24,
    "bbox": [
     9.23979,
     47.256,
