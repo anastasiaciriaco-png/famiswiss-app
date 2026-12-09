@@ -6,7 +6,7 @@
  * 3. remove events that have ended
  * 4. write data/entries.json, public/data/* and changelog/YYYY-Www.json
  *
- * Options: --today YYYY-MM-DD, --dry (report only), --only <adapter>, --skip <adapter> (repeatable).
+ * Options: --facets (list MySwitzerland facets and stop), --today YYYY-MM-DD, --dry (report only), --only <adapter>, --skip <adapter> (repeatable).
  * A source that fails keeps its previous entries; the run still succeeds.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -16,9 +16,15 @@ import { ROOT, isoWeek, publish, readStore, validateAll, writeStore } from './li
 import { mergeSource, type Change } from './lib/merge';
 import type { SourceAdapter } from './sources/types';
 import { osmPlaygrounds } from './sources/osm-playgrounds';
-import { mySwitzerland } from './sources/myswitzerland';
+import { listFacets, mySwitzerland } from './sources/myswitzerland';
 
 const ADAPTERS: SourceAdapter[] = [osmPlaygrounds, mySwitzerland];
+
+if (process.argv.includes('--facets')) {
+  // Shows the MySwitzerland facets, to choose MYSWITZERLAND_FACET_FILTER.
+  console.log(JSON.stringify(await listFacets(), null, 1));
+  process.exit(0);
+}
 
 const arg = (name: string) => {
   const i = process.argv.indexOf(name);

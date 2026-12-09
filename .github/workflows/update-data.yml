@@ -46,8 +46,8 @@ jobs:
       - name: Daten holen, prüfen, abgelaufene entfernen, veröffentlichen
         if: steps.gate.outputs.run == 'true'
         env:
-          MYSWITZERLAND_API_URL: ${{ secrets.MYSWITZERLAND_API_URL }}
           MYSWITZERLAND_API_KEY: ${{ secrets.MYSWITZERLAND_API_KEY }}
+          MYSWITZERLAND_FACET_FILTER: ${{ vars.MYSWITZERLAND_FACET_FILTER }}
         run: npm run update-data
 
       - name: Tests und Build
