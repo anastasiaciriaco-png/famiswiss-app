@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource/instrument-sans/latin-500.css';
+@import '@fontsource/instrument-sans/latin-600.css';
+@import '@fontsource/instrument-sans/latin-700.css';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* Design tokens. Red is an accent only: SOS, active state, logo, current events. */
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-display: 'Instrument Sans', 'Inter Variable', system-ui, sans-serif;
+  --color-red: #da291c;
+  --color-red-ink: #b81f14;
+  --color-ink: var(--ink);
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-glass: var(--glass);
+  --radius-chip: 999px;
+  --radius-card: 14px;
+  --radius-sheet: 22px;
+}
+
+:root {
+  --bg: #ffffff;
+  --ink: #0b0b0b;
+  --panel: #f5f5f4;
+  --mute: #5c5c5c;
+  --line: #e3e3e3;
+  --glass: rgb(255 255 255 / 0.82);
+  --red-text: #b81f14;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #000000;
+  --ink: #f4f4f4;
+  --panel: #121212;
+  --mute: #a3a3a3;
+  --line: #262626;
+  --glass: rgb(0 0 0 / 0.72);
+  --red-text: #ff5a4d;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.text-red-ink {
+  color: var(--red-text);
+}
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
