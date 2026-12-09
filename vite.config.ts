@@ -41,8 +41,8 @@ export default defineConfig({
             options: { cacheName: 'famiswiss-data', expiration: { maxEntries: 60 } },
           },
           {
-            // swisstopo style, sprites, fonts and vector tiles: keep what was viewed for offline use.
-            urlPattern: ({ url }) => url.hostname === 'vectortiles.geo.admin.ch',
+            // swisstopo style, sprites, fonts and vector tiles (vectortiles.geo.admin.ch and vectortiles0-4): keep what was viewed for offline use.
+            urlPattern: ({ url }) => /^vectortiles\d*\.geo\.admin\.ch$/.test(url.hostname),
             handler: 'CacheFirst',
             options: { cacheName: 'swisstopo-tiles', expiration: { maxEntries: 3000, maxAgeSeconds: 60 * 60 * 24 * 30 } },
           },

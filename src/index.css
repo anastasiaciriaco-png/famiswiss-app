@@ -82,6 +82,10 @@ h3 {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+ /* Dark mode: swisstopo has no dark base map, so the light one is dimmed as a whole. */
+.map-dim .maplibregl-canvas {
+  filter: brightness(0.55) contrast(1.15) saturate(0.8);
+}
 .maplibregl-ctrl-attrib {
   font-size: 11px;
 }

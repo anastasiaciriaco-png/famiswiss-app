@@ -24,19 +24,6 @@ function fallbackStyle(dark: boolean): StyleSpecification {
   };
 }
 
-/** Tones swisstopo's light base map down to the app's grey-and-white look. */
-function tintSwisstopo(map: maplibregl.Map, dark: boolean) {
-  if (!dark) return;
-  for (const layer of map.getStyle().layers ?? []) {
-    try {
-      if (layer.type === 'background') map.setPaintProperty(layer.id, 'background-color', '#0a0a0a');
-      if (layer.type === 'fill') map.setPaintProperty(layer.id, 'fill-opacity', 0.35);
-    } catch {
-      /* some layers have data-driven paint; leave them */
-    }
-  }
-}
-
 function toGeoJSON(entries: Entry[]): GeoJSON.FeatureCollection {
   return {
     type: 'FeatureCollection',
@@ -89,13 +76,13 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
     };
     const timer = window.setTimeout(() => !map.isStyleLoaded() && fallBack(), 8000);
     map.on('error', (ev) => {
-      const msg = String((ev as { error?: Error }).error?.message ?? '');
-      if (!map.isStyleLoaded() || /style/i.test(msg)) fallBack();
+      // A single missing tile (ev.sourceId set) is not a reason to give up the base map.
+      if ((ev as { sourceId?: string }).sourceId) return;
+      if (!map.isStyleLoaded()) fallBack();
     });
 
     map.on('style.load', () => {
       window.clearTimeout(timer);
-      if (!fellBack) tintSwisstopo(map, dark);
       if (!map.getSource('entries')) {
         map.addSource('entries', { type: 'geojson', data: toGeoJSON(latest.current.entries), cluster: true, clusterRadius: 46, clusterMaxZoom: 13 });
       }
@@ -105,10 +92,10 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
         source: 'entries',
         filter: ['has', 'point_count'],
         paint: {
-          'circle-color': dark ? '#f4f4f4' : '#0b0b0b',
+          'circle-color': '#0b0b0b',
           'circle-radius': ['step', ['get', 'point_count'], 14, 10, 17, 50, 21, 200, 25],
           'circle-stroke-width': 3,
-          'circle-stroke-color': dark ? '#000' : '#fff',
+          'circle-stroke-color': '#fff',
           'circle-radius-transition': { duration: reduce ? 0 : 300 },
         },
       });
@@ -131,7 +118,7 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
         type: 'circle',
         source: 'entries',
         filter: ['==', ['get', 'id'], ''],
-        paint: { 'circle-color': colorExpr, 'circle-radius': 13, 'circle-stroke-width': 4, 'circle-stroke-color': dark ? '#fff' : '#0b0b0b' },
+        paint: { 'circle-color': colorExpr, 'circle-radius': 13, 'circle-stroke-width': 4, 'circle-stroke-color': '#0b0b0b' },
       });
       setReady(true);
     });
@@ -154,7 +141,7 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
           continue;
         }
         const el = document.createElement('div');
-        el.className = 'pointer-events-none text-[13px] font-bold tabular-nums ' + (dark ? 'text-black' : 'text-white');
+        el.className = 'pointer-events-none text-[13px] font-bold tabular-nums ' + 'text-white';
         el.textContent = text;
         labels.set(cid, new maplibregl.Marker({ element: el }).setLngLat(at).addTo(map));
       }
@@ -228,7 +215,7 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
 
   return (
     <div className="absolute inset-0">
-      <div ref={box} className="h-full w-full" role="region" aria-label="Karte der Schweiz mit Einträgen. Alle Einträge gibt es auch in der Liste unter Entdecken." />
+      <div ref={box} className={`h-full w-full ${dark && !offline ? 'map-dim' : ''}`} role="region" aria-label="Karte der Schweiz mit Einträgen. Alle Einträge gibt es auch in der Liste unter Entdecken." />
       {offline && (
         <p className="glass pointer-events-none absolute top-[calc(128px+env(safe-area-inset-top))] left-4 rounded-full px-3 py-1 text-xs text-mute">Vereinfachte Karte: swisstopo gerade nicht erreichbar</p>
       )}

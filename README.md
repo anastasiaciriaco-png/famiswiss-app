@@ -8,8 +8,8 @@ Familienkarte der Schweiz: Ausflüge, aktuelle Events, Spielplätze, Museen, Kli
 |---|---|---|
 | 1 | Plan, Designkonzept, Logo | erledigt (Logo A «Kreuznadel») |
 | 2 | Designsystem, Navigation, Icons | erledigt |
-| 3 | Karte (MapLibre, swisstopo), Cluster, Filter, Detailblatt, Deep Links | erledigt, swisstopo-Karte noch nicht live getestet |
-| 4 | SOS, Suche, Liste, Favoriten, «In meiner Nähe» | gebaut; **Notfallnummern noch nicht gegen die Quellen geprüft** |
+| 3 | Karte (MapLibre, swisstopo), Cluster, Filter, Detailblatt, Deep Links | erledigt, mit swisstopo-Karte getestet |
+| 4 | SOS, Suche, Liste, Favoriten, «In meiner Nähe» | erledigt; Notfallnummern am 9.12.2026 gegen die Quellen geprüft |
 | 5 | Animationen, Dunkelmodus, Onboarding | teilweise |
 | 6 | Montags-Pipeline mit Quellen-Adaptern, GitHub Actions | Grundgerüst (`npm run update-data`) |
 | 7 | PWA-Feinschliff, Lighthouse, Barrierefreiheit | offen |
@@ -39,7 +39,7 @@ npm run dev
 
 ## Notfallnummern
 
-`src/data/sos.ts` enthält jede Nummer mit ihrer offiziellen Quelle. Vor dem Livegang muss jede Nummer mit der Quelle verglichen und das Datum in `checked` eingetragen werden. Ein Test schlägt fehl, sobald sich eine Nummer ändert.
+`src/data/sos.ts` enthält jede Nummer mit ihrer offiziellen Quelle. Jede Nummer wurde mit der Quelle verglichen; das Datum steht in `checked`. Vor jedem Release erneut prüfen. Ein Test schlägt fehl, sobald sich eine Nummer ändert.
 
 ## Datenschutz
 
