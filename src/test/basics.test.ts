@@ -13,7 +13,10 @@ const base: Entry = {
 describe('SOS', () => {
   it('keeps the emergency numbers unchanged (any change must be checked against the source)', () => {
     expect(SOS_NUMBERS.map((n) => n.number)).toEqual(['144', '117', '118', '112', '1414', '145', '147', '143']);
-    for (const n of SOS_NUMBERS) expect(n.source.url).toMatch(/^https:\/\//);
+    for (const n of SOS_NUMBERS) {
+      expect(n.source.url).toMatch(/^https:\/\//);
+      expect(n.checked).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
   });
   it('builds tel links', () => expect(telHref('044 123 45 67')).toBe('tel:0441234567'));
 });
