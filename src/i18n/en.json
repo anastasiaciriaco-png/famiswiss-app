@@ -1,0 +1,107 @@
+{
+ "nav": {
+  "map": "Map",
+  "explore": "Explore",
+  "favorites": "Saved",
+  "sos": "SOS",
+  "more": "More"
+ },
+ "cat": {
+  "event": "Events",
+  "ausflug": "Day trips",
+  "museum": "Museums",
+  "ski": "Ski & sledging",
+  "wandern": "Hiking",
+  "spielplatz": "Playgrounds",
+  "bibliothek": "Libraries",
+  "restaurant": "Restaurants",
+  "unterkunft": "Stays",
+  "klinik": "Hospitals & clinics",
+  "babysitter": "Babysitting",
+  "hilfe": "Help"
+ },
+ "search": {
+  "placeholder": "Search place, event, town",
+  "clear": "Clear search",
+  "none": "Nothing found."
+ },
+ "map": {
+  "near": "Near me",
+  "locating": "Finding your location …",
+  "denied": "Location not allowed.",
+  "list": "List",
+  "all": "All",
+  "loading": "Loading …",
+  "count_one": "{{count}} entry",
+  "count_other": "{{count}} entries"
+ },
+ "entry": {
+  "close": "Close",
+  "route": "Directions",
+  "web": "Website",
+  "call": "Call",
+  "share": "Share",
+  "copied": "Link copied",
+  "fav_add": "Save",
+  "fav_remove": "Remove from saved",
+  "free": "Free",
+  "today": "Today",
+  "new": "New",
+  "hours": "Opening hours",
+  "price": "Price",
+  "ages": "Ages",
+  "source": "Source",
+  "unverified": "Not re-checked yet. Please check the website before you go.",
+  "verified": "Checked on {{date}}",
+  "indoor": "Indoors",
+  "outdoor": "Outdoors",
+  "notfound": "This entry no longer exists."
+ },
+ "explore": {
+  "title": "Explore",
+  "sort_near": "Nearest",
+  "sort_date": "Date",
+  "sort_name": "A–Z",
+  "week": "New this week"
+ },
+ "fav": {
+  "title": "Saved",
+  "empty": "Nothing saved yet. Tap the heart on an entry.",
+  "local": "Saved items stay on this device."
+ },
+ "sos": {
+  "title": "Emergency",
+  "lead": "If a life is in danger, call now. The numbers work without internet.",
+  "more": "More help",
+  "unchecked": "This number still has to be checked against the official source before launch.",
+  "source": "Source",
+  "hospital": "Nearest hospital with emergency unit",
+  "position": "My location for the emergency call",
+  "position_hint": "Shows your coordinates so you can read them out on the phone. Nothing is sent."
+ },
+ "more": {
+  "title": "More",
+  "theme": "Appearance",
+  "system": "Like device",
+  "light": "Light",
+  "dark": "Dark",
+  "lang": "Language",
+  "privacy": "Privacy",
+  "privacy_text": "famiswiss needs no account and uses no trackers. Your location is used only on your device and never sent. Saved items and settings stay in this browser.",
+  "data": "Data",
+  "data_text": "Entries are updated every Monday. Past events disappear automatically.",
+  "updated": "Data: week {{week}}",
+  "install": "Install as app",
+  "install_hint": "Choose “Add to Home Screen” in the browser menu.",
+  "map_credit": "Map: © swisstopo. Some playgrounds © OpenStreetMap contributors (ODbL). Canton borders: swiss-maps (BSD-3).",
+  "feedback": "Report a mistake"
+ },
+ "offline": "Offline – showing the data loaded last.",
+ "welcome": {
+  "title": "Welcome to famiswiss",
+  "map": "Day trips, events, playgrounds and more for families on one map of Switzerland.",
+  "sos": "SOS at the bottom centre: emergency numbers in one tap, even offline.",
+  "privacy": "No account, no trackers. Location and saved items stay on your device.",
+  "go": "Let's go"
+ }
+}

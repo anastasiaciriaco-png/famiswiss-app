@@ -1,1 +1,82 @@
-# famiswiss-app
+# famiswiss
+
+Familienkarte der Schweiz: Ausflüge, aktuelle Events, Spielplätze, Museen, Kliniken und Notfallnummern auf einer Karte. Installierbare Web-App (PWA), funktioniert auch offline.
+
+## Stand
+
+| Etappe | Inhalt | Stand |
+|---|---|---|
+| 1 | Plan, Designkonzept, Logo | erledigt (Logo A «Kreuznadel») |
+| 2 | Designsystem, Navigation, Icons | erledigt |
+| 3 | Karte (MapLibre, swisstopo), Cluster, Filter, Detailblatt, Deep Links | erledigt, mit swisstopo-Karte getestet |
+| 4 | SOS, Suche, Liste, Favoriten, «In meiner Nähe» | erledigt; Notfallnummern am 9.12.2026 gegen die Quellen geprüft |
+| 5 | Animationen, Dunkelmodus, Onboarding | erledigt (Willkommensfenster nie auf der SOS-Seite) |
+| 6 | Montags-Pipeline mit Quellen-Adaptern, GitHub Actions | erledigt: OpenStreetMap-Spielplätze; MySwitzerland wartet auf Zugang |
+| 7 | PWA-Feinschliff, Lighthouse, Barrierefreiheit | SOS-Seite ≥ 90 in allen Kategorien; Kartenseite siehe unten |
+
+## Entwickeln
+
+```bash
+npm install
+npm run dev
+```
+
+| Befehl | Zweck |
+|---|---|
+| `npm run build` | Typprüfung und Produktions-Build nach `dist/` |
+| `npm test` | Unit-Tests (Vitest) |
+| `npm run update-data` | Wöchentliches Update: prüfen, abgelaufene Events entfernen, veröffentlichen, Changelog schreiben (`--dry` schreibt nichts) |
+| `npm run import-dump -- <ordner>` | Einmaliger Import aus der bisherigen famiswiss |
+| `npm run build-outline` | Offline-Grundkarte `public/data/ch-base.json` neu erzeugen |
+| `npm run build-icons` | PWA-Icons aus dem Logo rendern (braucht Playwright/Chromium) |
+
+## Daten
+
+- `data/entries.json` ist der Bestand, eine Zeile pro Eintrag, geprüft mit Zod (`src/data/schema.ts`).
+- Veröffentlicht wird nach `public/data/index.json` und `public/data/cantons/<KT>.json`. Die App lädt nur die Kantone im sichtbaren Kartenausschnitt.
+- Startdaten: geprüfte Anlässe und Orte der bisherigen famiswiss, ohne Fotos und ohne Personendaten. `lastVerified` ist bei allen noch leer.
+- Fotos nur mit freier Lizenz oder Erlaubnis; Urheber und Lizenz stehen im Eintrag (`photo.credit`, `photo.licence`).
+
+## Montags-Update
+
+`.github/workflows/update-data.yml` läuft jeden Montag um 04:00 Zürcher Zeit (zwei UTC-Zeitpläne, ein Schritt lässt nur den 04:00-Lauf durch) und lässt sich von Hand starten.
+
+1. Jede Quelle in `scripts/sources/` liefert Einträge über eine offizielle API, kein Scraping.
+2. Zod prüft jeden Eintrag; ungültige werden verworfen und gezählt.
+3. Neue Einträge, die einem bestehenden entsprechen (gleiche Kategorie, unter 60 m oder unter 400 m mit ähnlichem Namen), werden als Dublette übersprungen.
+4. Was eine Quelle nicht mehr liefert, fällt weg. Fällt eine Quelle aus, bleiben ihre bisherigen Einträge.
+5. Abgelaufene Anlässe werden entfernt.
+6. `changelog/YYYY-Www.json` hält fest, was neu, geändert, entfernt und übersprungen wurde.
+
+| Quelle | Adapter | Stand |
+|---|---|---|
+| OpenStreetMap (Overpass API, ODbL) | `osm-playgrounds.ts` | aktiv: benannte öffentliche Spielplätze |
+| MySwitzerland (Schweiz Tourismus) | `myswitzerland.ts` | aus, bis `MYSWITZERLAND_API_URL` und `MYSWITZERLAND_API_KEY` als Secrets gesetzt sind |
+
+Lokal: `npm run update-data` (Optionen `--dry`, `--only <quelle>`, `--skip <quelle>`, `--today JJJJ-MM-TT`).
+
+`.github/workflows/deploy.yml` baut nach jedem Push auf `main` und nach jedem Montags-Update und veröffentlicht auf GitHub Pages.
+
+## Lighthouse
+
+Gemessen lokal (Mobil-Profil, Dezember 2026):
+
+| Seite | Leistung | Barrierefreiheit | Best Practices | SEO |
+|---|---|---|---|---|
+| `/sos` | 95 | 95 → Kontrast behoben | 100 | 91 → robots.txt ergänzt |
+| `/` (Karte) | 45–63 | 100 | 100 | 100 |
+
+Die Karte rechnet in der Messumgebung ohne Grafikkarte (WebGL in Software); auf echten Geräten ist sie schneller. Unter 90 bleibt sie trotzdem ein offener Punkt.
+
+## Notfallnummern
+
+`src/data/sos.ts` enthält jede Nummer mit ihrer offiziellen Quelle. Jede Nummer wurde mit der Quelle verglichen; das Datum steht in `checked`. Vor jedem Release erneut prüfen. Ein Test schlägt fehl, sobald sich eine Nummer ändert.
+
+## Datenschutz
+
+Kein Konto, keine Tracker. Der Standort wird nur im Browser verwendet. Favoriten und Einstellungen liegen im `localStorage` des Geräts.
+
+## Quellen und Lizenzen
+
+- Karte: swisstopo Basiskarte (Vektor), Fallback aus [swiss-maps](https://github.com/interactivethings/swiss-maps) (BSD-3, Geometrie swisstopo)
+- Schriften: Inter und Instrument Sans (SIL Open Font License)
