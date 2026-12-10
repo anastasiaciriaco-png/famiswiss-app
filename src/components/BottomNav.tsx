@@ -14,7 +14,7 @@ const TABS = [
 export default function BottomNav() {
   const { t } = useTranslation();
   return (
-    <nav aria-label="Hauptnavigation" className="glass fixed inset-x-0 bottom-0 z-30 border-t border-line pb-[env(safe-area-inset-bottom)]">
+    <nav aria-label={t('a11y.nav')} className="glass fixed inset-x-0 bottom-0 z-30 border-t border-line pb-[env(safe-area-inset-bottom)]">
       <ul className="mx-auto grid h-16 max-w-xl grid-cols-5">
         {TABS.map((tab) => (
           <li key={tab.key} className="flex">

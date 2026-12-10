@@ -1,0 +1,131 @@
+{
+ "nav": {
+  "map": "Harita",
+  "explore": "Keşfet",
+  "favorites": "Favoriler",
+  "sos": "SOS",
+  "more": "Daha fazla"
+ },
+ "cat": {
+  "event": "Güncel etkinlikler",
+  "ausflug": "Geziler",
+  "museum": "Müzeler",
+  "ski": "Kayak ve kızak",
+  "wandern": "Yürüyüş",
+  "spielplatz": "Oyun parkları",
+  "bibliothek": "Kütüphaneler",
+  "restaurant": "Restoranlar",
+  "unterkunft": "Konaklama",
+  "klinik": "Hastaneler ve muayenehaneler",
+  "babysitter": "Çocuk bakıcıları",
+  "hilfe": "Yardım"
+ },
+ "search": {
+  "placeholder": "Yer, etkinlik, şehir ara",
+  "clear": "Aramayı temizle",
+  "none": "Hiçbir şey bulunamadı. Başka kategoriler veya başka bir kelime deneyin."
+ },
+ "map": {
+  "near": "Yakınımda",
+  "locating": "Konum aranıyor …",
+  "denied": "Konum izni verilmedi. Tarayıcı ayarlarından izin verebilirsiniz.",
+  "list": "Liste",
+  "all": "Tümü",
+  "loading": "Kayıtlar yükleniyor …",
+  "count_one": "{{count}} kayıt",
+  "count_other": "{{count}} kayıt",
+  "count": "Kayıt: {{count}}"
+ },
+ "entry": {
+  "close": "Kapat",
+  "route": "Yol tarifi",
+  "web": "Web sitesi",
+  "call": "Ara",
+  "share": "Paylaş",
+  "copied": "Bağlantı kopyalandı",
+  "fav_add": "Favorilere ekle",
+  "fav_remove": "Favorilerden çıkar",
+  "free": "Ücretsiz",
+  "today": "Bugün",
+  "new": "Yeni",
+  "hours": "Açılış saatleri",
+  "price": "Fiyat",
+  "ages": "Yaş",
+  "source": "Kaynak",
+  "unverified": "Henüz yeniden kontrol edilmedi. Ziyaretten önce lütfen web sitesine bakın.",
+  "verified": "{{date}} tarihinde kontrol edildi",
+  "indoor": "Kapalı alan",
+  "outdoor": "Açık alan",
+  "notfound": "Bu kayıt artık mevcut değil.",
+  "onsite": "Yerinde",
+  "address": "Adres",
+  "phone": "Telefon"
+ },
+ "explore": {
+  "title": "Keşfet",
+  "sort_near": "Önce en yakın",
+  "sort_date": "Tarih",
+  "sort_name": "A–Z",
+  "week": "Bu hafta yeni",
+  "more": "{{count}} tane daha göster"
+ },
+ "fav": {
+  "title": "Favoriler",
+  "empty": "Henüz favori yok. Bir kayıttaki kalbe dokunun.",
+  "local": "Favoriler yalnızca bu cihazda kalır."
+ },
+ "sos": {
+  "title": "Acil durum",
+  "lead": "Hayati tehlikede hemen arayın. Numaralar internet olmadan da çalışır.",
+  "more": "Diğer yardım",
+  "unchecked": "Bu numara henüz resmî kaynakla karşılaştırılmalıdır.",
+  "source": "Kaynak",
+  "hospital": "Acil servisi olan en yakın hastane",
+  "position": "Acil çağrı için konumum",
+  "position_hint": "Telefonda okuyabilmeniz için koordinatlarınızı gösterir. Hiçbir şey gönderilmez."
+ },
+ "more": {
+  "title": "Daha fazla",
+  "theme": "Görünüm",
+  "system": "Cihaz gibi",
+  "light": "Açık",
+  "dark": "Koyu",
+  "lang": "Dil",
+  "privacy": "Veri koruma",
+  "privacy_text": "famiswiss hesap gerektirmez ve izleyici kullanmaz. Konumunuz yalnızca mesafeleri hesaplamak için cihazınızda kullanılır ve asla gönderilmez. Favoriler ve ayarlar yalnızca bu tarayıcıda kalır.",
+  "data": "Veriler",
+  "data_text": "Kayıtlar her pazartesi güncellenir. Geçmiş etkinlikler otomatik olarak kaybolur. Kaynaklar her kayıtta belirtilir.",
+  "updated": "Durum: {{week}}. hafta",
+  "install": "Uygulama olarak yükle",
+  "install_hint": "Tarayıcı menüsünde «Ana ekrana ekle» seçeneğini seçin.",
+  "map_credit": "Harita: © swisstopo. Bazı oyun parkları © OpenStreetMap katkıcıları (ODbL). Bazı geziler MySwitzerland / İsviçre Turizm (CC BY-SA 4.0). Kanton sınırları: swiss-maps (BSD-3).",
+  "feedback": "Hata bildir",
+  "lang_review": "Çeviriler henüz ana dili konuşanlar tarafından kontrol edilmedi. Lütfen hataları bildirin."
+ },
+ "offline": "Çevrimdışı – en son yüklenen verileri görüyorsunuz.",
+ "welcome": {
+  "title": "famiswiss’e hoş geldiniz",
+  "map": "Aileler için geziler, etkinlikler, oyun parkları ve daha fazlası tek bir İsviçre haritasında.",
+  "sos": "SOS altta ortada: acil numaralar tek dokunuşla, internet olmadan da.",
+  "privacy": "Hesap yok, izleyici yok. Konum ve favoriler cihazınızda kalır.",
+  "go": "Başlayalım"
+ },
+ "a11y": {
+  "cats": "Kategoriler",
+  "nav": "Ana gezinme",
+  "map": "Kayıtlarla İsviçre haritası. Tüm kayıtlar Keşfet altındaki listede de var.",
+  "me": "Konumum",
+  "expand": "Büyüt",
+  "shrink": "Küçült"
+ },
+ "feat": {
+  "pram": "Bebek arabası",
+  "wc": "WC",
+  "cafe": "Kafe",
+  "food": "Yiyecek",
+  "fire": "Ateş yeri",
+  "water": "Su",
+  "lift": "Asansör",
+  "bookingFamily": "Aile odası"
+ }
+}

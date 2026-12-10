@@ -55,7 +55,11 @@ npm run dev
 
 Lokal: `npm run update-data` (Optionen `--dry`, `--only <quelle>`, `--skip <quelle>`, `--today JJJJ-MM-TT`).
 
-`.github/workflows/deploy.yml` baut nach jedem Push auf `main` und nach jedem Montags-Update und veröffentlicht auf GitHub Pages.
+`.github/workflows/deploy.yml` baut nach jedem Push auf `main` und nach jedem Montags-Update und schreibt das Ergebnis in den Zweig `gh-pages`. In den Pages-Einstellungen muss «Deploy from a branch» mit `gh-pages` / `(root)` gewählt sein.
+
+## Sprachen
+
+16 Sprachen wie in der bisherigen famiswiss: Deutsch, Français, Italiano, Rumantsch, English, Español, Português, Shqip, Українська, Türkçe, Bosanski/Hrvatski/Srpski, தமிழ், ትግርኛ, العربية, فارسی, دری. Arabisch, Persisch und Dari werden von rechts nach links angezeigt. Deutsch ist immer im Paket, die anderen Sprachen werden bei Bedarf geladen und offline zwischengespeichert. Alle Übersetzungen ausser Deutsch sind maschinennah erstellt und müssen noch von Muttersprachigen geprüft werden. Einträge und SOS-Beschreibungen erscheinen in der Originalsprache; Einträge mit Übersetzung zusätzlich auf FR, IT und EN.
 
 ## Lighthouse
 

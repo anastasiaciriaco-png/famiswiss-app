@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Logo } from '../components/Logo';
-import { LANGS, type Lang } from '../i18n';
+import { LANGS, LANG_NAME, setLang, type Lang } from '../i18n';
 import { loadIndex } from '../lib/data';
 import { useTheme, type Theme } from '../lib/store';
 
-const LANG_NAME: Record<Lang, string> = { de: 'Deutsch', fr: 'Français', it: 'Italiano', en: 'English' };
 const REPO = 'https://github.com/anastasiaciriaco-png/famiswiss-app';
 
 export default function MoreScreen() {
@@ -35,13 +34,19 @@ export default function MoreScreen() {
 
       <section className="mt-6">
         <h2 className="mb-2 text-[15px] font-semibold text-mute">{t('more.lang')}</h2>
-        <div className="flex gap-1 rounded-xl bg-panel p-1" role="radiogroup" aria-label={t('more.lang')}>
+        <select
+          aria-label={t('more.lang')}
+          value={i18n.language}
+          onChange={(ev) => void setLang(ev.target.value as Lang)}
+          className="w-full appearance-none rounded-xl bg-panel px-4 py-3 text-[16px] font-semibold"
+        >
           {LANGS.map((l) => (
-            <button key={l} type="button" role="radio" aria-checked={i18n.language === l} onClick={() => i18n.changeLanguage(l)} className={seg(i18n.language === l)} lang={l}>
+            <option key={l} value={l} lang={l}>
               {LANG_NAME[l]}
-            </button>
+            </option>
           ))}
-        </div>
+        </select>
+        {i18n.language !== 'de' && <p className="mt-2 text-[13px] text-mute">{t('more.lang_review')}</p>}
       </section>
 
       <section className="mt-8 space-y-6 text-[15px] leading-relaxed">

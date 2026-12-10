@@ -11,13 +11,14 @@ import EntryArt from './EntryArt';
 import { Icon, ICONS } from './Icon';
 
 const DAYS = [['mo', 'Mo'], ['di', 'Di'], ['mi', 'Mi'], ['do', 'Do'], ['fr', 'Fr'], ['sa', 'Sa'], ['so', 'So']] as const;
-const FEATURE: Record<string, string> = { pram: 'Kinderwagen', wc: 'WC', cafe: 'Café', food: 'Verpflegung', fire: 'Feuerstelle', water: 'Wasser', lift: 'Lift', bookingFamily: 'Familienzimmer' };
+const FEATURES = new Set(['pram', 'wc', 'cafe', 'food', 'fire', 'water', 'lift', 'bookingFamily']);
 
 /**
  * Bottom sheet for one entry. Opens at half height on phones; drag up to expand, down to close.
  * On wide screens it sits as a panel on the left.
  */
 export default function EntrySheet({ entry, onClose }: { entry: Entry | null; onClose: () => void }) {
+  const { t } = useTranslation();
   const reduce = useReducedMotion();
   const [full, setFull] = useState(false);
   const controls = useDragControls();
@@ -42,10 +43,10 @@ export default function EntrySheet({ entry, onClose }: { entry: Entry | null; on
             if (info.offset.y > 120 || info.velocity.y > 600) (full ? setFull(false) : onClose());
             else if (info.offset.y < -60) setFull(true);
           }}
-          className={`fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-20 mx-auto flex max-w-xl flex-col overflow-hidden rounded-t-sheet border border-line bg-bg shadow-[0_-8px_40px_rgb(0_0_0/0.18)] md:inset-x-auto md:bottom-[calc(76px+env(safe-area-inset-bottom))] md:left-4 md:w-[420px] md:rounded-sheet ${full ? 'h-[calc(100dvh-140px)]' : 'max-h-[58dvh]'}`}
+          className={`fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-20 mx-auto flex max-w-xl flex-col overflow-hidden rounded-t-sheet border border-line bg-bg shadow-[0_-8px_40px_rgb(0_0_0/0.18)] md:inset-x-auto md:bottom-[calc(76px+env(safe-area-inset-bottom))] md:start-4 md:w-[420px] md:rounded-sheet ${full ? 'h-[calc(100dvh-140px)]' : 'max-h-[58dvh]'}`}
         >
           <button type="button" onClick={() => setFull((f) => !f)} onPointerDown={(ev) => controls.start(ev)}
-            className="flex shrink-0 touch-none justify-center py-2.5" aria-label={full ? 'Verkleinern' : 'Vergrössern'}>
+            className="flex shrink-0 touch-none justify-center py-2.5" aria-label={full ? t('a11y.shrink') : t('a11y.expand')}>
             <span className="h-1.5 w-10 rounded-full bg-line" />
           </button>
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
@@ -85,7 +86,7 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
           <p className="text-[13px] font-semibold text-mute">
-            {isRunning(e) && <span className="mr-1.5 rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
+            {isRunning(e) && <span className="me-1.5 rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
             {e.subtype ? (SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`)) : t(`cat.${e.category}`)} · {e.city ?? e.canton}
           </p>
           <h2 id="sheet-title" className="mt-1 text-[24px] font-bold">
@@ -151,7 +152,7 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
                 <tbody>
                   {DAYS.filter(([k]) => e.week?.[k]).map(([k, l]) => (
                     <tr key={k}>
-                      <th className="pr-3 text-left font-medium text-mute">{l}</th>
+                      <th className="pe-3 text-start font-medium text-mute">{l}</th>
                       <td>{e.week?.[k]}</td>
                     </tr>
                   ))}
@@ -167,10 +168,10 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
             {[e.hike.level, e.hike.km && `${e.hike.km} km`, e.hike.minutes && `${Math.floor(e.hike.minutes / 60)} h ${e.hike.minutes % 60} min`].filter(Boolean).join(' · ')}
           </Row>
         )}
-        {e.features.length > 0 && <Row label="Vor Ort">{e.features.map((f) => FEATURE[f] ?? f).join(' · ')}</Row>}
-        {e.address && <Row label="Adresse">{e.address}</Row>}
+        {e.features.length > 0 && <Row label={t('entry.onsite')}>{e.features.map((f) => (FEATURES.has(f) ? t(`feat.${f}`) : f)).join(' · ')}</Row>}
+        {e.address && <Row label={t('entry.address')}>{e.address}</Row>}
         {e.phone && (
-          <Row label={e.phoneLabel ?? 'Telefon'}>
+          <Row label={e.phoneLabel ?? t('entry.phone')}>
             <a href={telHref(e.phone)} className="underline">
               {e.phone}
             </a>

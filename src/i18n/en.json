@@ -33,7 +33,8 @@
   "all": "All",
   "loading": "Loading …",
   "count_one": "{{count}} entry",
-  "count_other": "{{count}} entries"
+  "count_other": "{{count}} entries",
+  "count": "Entries: {{count}}"
  },
  "entry": {
   "close": "Close",
@@ -55,14 +56,18 @@
   "verified": "Checked on {{date}}",
   "indoor": "Indoors",
   "outdoor": "Outdoors",
-  "notfound": "This entry no longer exists."
+  "notfound": "This entry no longer exists.",
+  "onsite": "On site",
+  "address": "Address",
+  "phone": "Phone"
  },
  "explore": {
   "title": "Explore",
   "sort_near": "Nearest",
   "sort_date": "Date",
   "sort_name": "A–Z",
-  "week": "New this week"
+  "week": "New this week",
+  "more": "Show {{count}} more"
  },
  "fav": {
   "title": "Saved",
@@ -94,7 +99,8 @@
   "install": "Install as app",
   "install_hint": "Choose “Add to Home Screen” in the browser menu.",
   "map_credit": "Map: © swisstopo. Some playgrounds © OpenStreetMap contributors (ODbL). Some day trips MySwitzerland / Switzerland Tourism (CC BY-SA 4.0). Canton borders: swiss-maps (BSD-3).",
-  "feedback": "Report a mistake"
+  "feedback": "Report a mistake",
+  "lang_review": "Translations have not yet been reviewed by native speakers. Please report mistakes."
  },
  "offline": "Offline – showing the data loaded last.",
  "welcome": {
@@ -103,5 +109,23 @@
   "sos": "SOS at the bottom centre: emergency numbers in one tap, even offline.",
   "privacy": "No account, no trackers. Location and saved items stay on your device.",
   "go": "Let's go"
+ },
+ "a11y": {
+  "cats": "Categories",
+  "nav": "Main navigation",
+  "map": "Map of Switzerland with entries. All entries are also in the list under Explore.",
+  "me": "My location",
+  "expand": "Expand",
+  "shrink": "Shrink"
+ },
+ "feat": {
+  "pram": "Pram access",
+  "wc": "Toilets",
+  "cafe": "Café",
+  "food": "Food",
+  "fire": "Fireplace",
+  "water": "Water",
+  "lift": "Lift",
+  "bookingFamily": "Family room"
  }
 }
