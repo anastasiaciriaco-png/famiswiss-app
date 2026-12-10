@@ -93,7 +93,7 @@
   "updated": "État : semaine {{week}}",
   "install": "Installer l'app",
   "install_hint": "Dans le menu du navigateur, choisir « Ajouter à l'écran d'accueil ».",
-  "map_credit": "Carte : © swisstopo. Places de jeux en partie © contributeurs OpenStreetMap (ODbL). Limites cantonales : swiss-maps (BSD-3).",
+  "map_credit": "Carte : © swisstopo. Places de jeux en partie © contributeurs OpenStreetMap (ODbL). Excursions en partie MySwitzerland / Suisse Tourisme (CC BY-SA 4.0). Limites cantonales : swiss-maps (BSD-3).",
   "feedback": "Signaler une erreur"
  },
  "offline": "Hors ligne – données chargées en dernier.",

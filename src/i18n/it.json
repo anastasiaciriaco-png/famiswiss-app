@@ -93,7 +93,7 @@
   "updated": "Stato: settimana {{week}}",
   "install": "Installa l'app",
   "install_hint": "Nel menu del browser scegliere «Aggiungi a schermata Home».",
-  "map_credit": "Mappa: © swisstopo. Parchi giochi in parte © contributori OpenStreetMap (ODbL). Confini cantonali: swiss-maps (BSD-3).",
+  "map_credit": "Mappa: © swisstopo. Parchi giochi in parte © contributori OpenStreetMap (ODbL). Gite in parte MySwitzerland / Svizzera Turismo (CC BY-SA 4.0). Confini cantonali: swiss-maps (BSD-3).",
   "feedback": "Segnala un errore"
  },
  "offline": "Offline – dati caricati per ultimi.",

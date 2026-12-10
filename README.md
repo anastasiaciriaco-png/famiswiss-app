@@ -51,7 +51,7 @@ npm run dev
 | Quelle | Adapter | Stand |
 |---|---|---|
 | OpenStreetMap (Overpass API, ODbL) | `osm-playgrounds.ts` | aktiv: benannte öffentliche Spielplätze |
-| MySwitzerland (ST OpenData API, `opendata.myswitzerland.io/v1`) | `myswitzerland.ts` | aus, bis das Secret `MYSWITZERLAND_API_KEY` und die Variable `MYSWITZERLAND_FACET_FILTER` gesetzt sind (Schlüssel: [developer.myswitzerland.io](https://developer.myswitzerland.io/sign-up)) |
+| MySwitzerland (ST OpenData API, `opendata.myswitzerland.io/v1`) | `myswitzerland.ts` | aktiv, sobald das Secret `MYSWITZERLAND_API_KEY` und die Variable `MYSWITZERLAND_FACET_FILTER=suitablefortype:family` gesetzt sind (Probelauf: 280 Ziele, 26 Dubletten) (Schlüssel: [developer.myswitzerland.io](https://developer.myswitzerland.io/sign-up)) |
 
 Lokal: `npm run update-data` (Optionen `--dry`, `--only <quelle>`, `--skip <quelle>`, `--today JJJJ-MM-TT`).
 
@@ -79,4 +79,6 @@ Kein Konto, keine Tracker. Der Standort wird nur im Browser verwendet. Favoriten
 ## Quellen und Lizenzen
 
 - Karte: swisstopo Basiskarte (Vektor), Fallback aus [swiss-maps](https://github.com/interactivethings/swiss-maps) (BSD-3, Geometrie swisstopo)
+- Spielplätze: © OpenStreetMap-Mitwirkende, [ODbL](https://www.openstreetmap.org/copyright)
+- Ausflugsziele (Quelle MySwitzerland): Schweiz Tourismus, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), mit Link zur Originalseite bei jedem Eintrag; Bilder werden nicht übernommen ([Nutzungsbedingungen](https://developer.myswitzerland.io/terms-and-conditions/))
 - Schriften: Inter und Instrument Sans (SIL Open Font License)

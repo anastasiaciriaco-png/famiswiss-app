@@ -27,6 +27,12 @@ describe('merge', () => {
   it('detects duplicates by distance and name', () => {
     expect(isDuplicate(curated, pg('osm-n1', 'Spielplatz Lindenhof', 47.3731, 8.5412))).toBe(true);
     expect(isDuplicate(curated, pg('osm-n2', 'Rietberg', 47.36, 8.53))).toBe(false);
+    const tip = pg('tip-gornerschlucht', 'Gornerschlucht', 46.0057, 7.7387, { category: 'ausflug' });
+    expect(isDuplicate(tip, pg('mys-1', 'Gornerschlucht ', 46.0091, 7.7365, { category: 'ausflug' }))).toBe(true);
+    expect(isDuplicate(tip, pg('mys-2', 'Gornerschlucht', 46.0091, 7.7365, { category: 'museum' }))).toBe(true);
+    expect(isDuplicate(tip, pg('mys-3', 'Park Hotel', 46.0091, 7.7365, { category: 'ausflug' }))).toBe(false);
+    const bourbaki = pg('m-bourbaki', 'Bourbaki Panorama', 47.05696, 8.31123, { category: 'museum' });
+    expect(isDuplicate(bourbaki, pg('mys-4', 'Panorama-Yacht Saphir', 47.0525, 8.3105, { category: 'ausflug' }))).toBe(false);
   });
   it('adds, keeps firstSeen, removes what the source dropped', () => {
     const old = pg('osm-n5', 'Alt', 47.4, 8.6, { firstSeen: '2026-11-01' });
