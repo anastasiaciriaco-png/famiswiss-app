@@ -28,6 +28,7 @@ export const SUBTYPE_LABEL: Record<string, string> = {
   ferienwohnung: 'Ferienwohnung',
   skigebiet: 'Skigebiet',
   schlitteln: 'Schlittelweg',
+  rodel: 'Rodelbahn',
   sommer: 'Sommerwanderung',
   winter: 'Winterwanderung',
 };

@@ -127,5 +127,27 @@
   "water": "Água",
   "lift": "Elevador",
   "bookingFamily": "Quarto familiar"
+ },
+ "fam": {
+  "row": "Famílias",
+  "ja": "adequado para famílias",
+  "bedingt": "parcialmente adequado para famílias",
+  "erwachsene": "mais para adultos",
+  "from": "a partir dos {{n}} anos",
+  "pram": "acessível com carrinho",
+  "noPram": "não acessível com carrinho",
+  "playground": "parque infantil",
+  "playCorner": "canto de brincar",
+  "kidsMenu": "menu infantil",
+  "highchair": "cadeiras para crianças",
+  "changing": "fraldário",
+  "kidsSkiSchool": "escola de esqui infantil",
+  "kidsLand": "área de neve infantil",
+  "shortRun": "percurso curto",
+  "kidsSection": "secção infantil",
+  "storytime": "hora do conto",
+  "ludo": "ludoteca",
+  "theme": "trilho temático",
+  "handsOn": "interativo"
  }
 }

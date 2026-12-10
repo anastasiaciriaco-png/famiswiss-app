@@ -127,5 +127,27 @@
   "water": "Su",
   "lift": "Asansör",
   "bookingFamily": "Aile odası"
+ },
+ "fam": {
+  "row": "Aileler",
+  "ja": "aile dostu",
+  "bedingt": "kısmen aile dostu",
+  "erwachsene": "daha çok yetişkinler için",
+  "from": "{{n}} yaşından itibaren",
+  "pram": "bebek arabasına uygun",
+  "noPram": "bebek arabasına uygun değil",
+  "playground": "oyun parkı",
+  "playCorner": "oyun köşesi",
+  "kidsMenu": "çocuk menüsü",
+  "highchair": "çocuk sandalyeleri",
+  "changing": "bebek bakım masası",
+  "kidsSkiSchool": "çocuk kayak okulu",
+  "kidsLand": "çocuk kar alanı",
+  "shortRun": "kısa parkur",
+  "kidsSection": "çocuk bölümü",
+  "storytime": "masal saati",
+  "ludo": "oyuncak kütüphanesi",
+  "theme": "tematik yol",
+  "handsOn": "katılımlı"
  }
 }
