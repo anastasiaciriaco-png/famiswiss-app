@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T20:31:54.487Z",
+ "generatedAt": "2026-12-10T20:35:50.433Z",
  "week": "2026-W50",
  "counts": {
   "event": 248,
   "bibliothek": 71,
   "klinik": 160,
-  "restaurant": 131,
-  "unterkunft": 146,
+  "restaurant": 133,
+  "unterkunft": 148,
   "museum": 139,
   "ski": 143,
   "wandern": 90,
@@ -16,7 +16,7 @@
  "cantons": [
   {
    "canton": "AG",
-   "count": 130,
+   "count": 132,
    "bbox": [
     7.7935,
     47.19262,
@@ -126,7 +126,7 @@
   },
   {
    "canton": "LU",
-   "count": 120,
+   "count": 121,
    "bbox": [
     7.89,
     46.80539,
@@ -166,7 +166,7 @@
   },
   {
    "canton": "SG",
-   "count": 159,
+   "count": 160,
    "bbox": [
     8.81171,
     46.97851,
