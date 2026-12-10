@@ -149,5 +149,12 @@
   "ludo": "ludoteca",
   "theme": "senda tematica",
   "handsOn": "da participar"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Abitaziun da vacanzas",
+  "jugendherberge": "Albiert da giuventetgna",
+  "camping": "Camping",
+  "bauernhof": "Vacanzas sin il bain puril"
  }
 }

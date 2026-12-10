@@ -89,7 +89,7 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
         <div className="min-w-0 flex-1">
           <p className="text-[13px] font-semibold text-mute">
             {isRunning(e) && <span className="me-1.5 rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
-            {e.subtype ? (SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`)) : t(`cat.${e.category}`)} · {e.city ?? e.canton}
+            {e.subtype ? t(`sub.${e.subtype}`, { defaultValue: SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`) }) : t(`cat.${e.category}`)} · {e.city ?? e.canton}
           </p>
           <h2 id="sheet-title" className="mt-1 text-[24px] font-bold">
             {txt.name}

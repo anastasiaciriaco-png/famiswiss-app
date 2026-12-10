@@ -149,5 +149,12 @@
   "ludo": "ludotekë",
   "theme": "shteg tematik",
   "handsOn": "me pjesëmarrje"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Apartament pushimi",
+  "jugendherberge": "Bujtinë rinore",
+  "camping": "Kamping",
+  "bauernhof": "Pushime në fermë"
  }
 }

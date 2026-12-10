@@ -149,5 +149,12 @@
   "ludo": "oyuncak kütüphanesi",
   "theme": "tematik yol",
   "handsOn": "katılımlı"
+ },
+ "sub": {
+  "hotel": "Otel",
+  "ferienwohnung": "Tatil dairesi",
+  "jugendherberge": "Gençlik hosteli",
+  "camping": "Kamp alanı",
+  "bauernhof": "Çiftlik tatili"
  }
 }

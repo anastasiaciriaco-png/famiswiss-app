@@ -153,5 +153,12 @@
   "ludo": "مكتبة ألعاب",
   "theme": "مسار موضوعي",
   "handsOn": "تفاعلي"
+ },
+ "sub": {
+  "hotel": "فندق",
+  "ferienwohnung": "شقة عطلات",
+  "jugendherberge": "نُزل الشباب",
+  "camping": "مخيّم",
+  "bauernhof": "عطلة في مزرعة"
  }
 }

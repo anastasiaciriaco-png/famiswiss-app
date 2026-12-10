@@ -150,5 +150,12 @@
   "ludo": "igroteka",
   "theme": "tematska staza",
   "handsOn": "interaktivno"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Apartman za odmor",
+  "jugendherberge": "Omladinski hostel",
+  "camping": "Kamp",
+  "bauernhof": "Odmor na farmi"
  }
 }

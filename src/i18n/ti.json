@@ -149,5 +149,12 @@
   "ludo": "ናይ መጻወቲ ቤተ-መጻሕፍቲ",
   "theme": "ናይ ኣርእስቲ መገዲ",
   "handsOn": "ብተሳትፎ"
+ },
+ "sub": {
+  "hotel": "ሆቴል",
+  "ferienwohnung": "ናይ ዕረፍቲ ኣፓርታማ",
+  "jugendherberge": "ናይ መንእሰያት ሆስተል",
+  "camping": "ካምፒንግ",
+  "bauernhof": "ኣብ ሕርሻ ዕረፍቲ"
  }
 }

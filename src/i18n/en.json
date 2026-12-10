@@ -149,5 +149,12 @@
   "ludo": "toy library",
   "theme": "theme trail",
   "handsOn": "hands-on"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Holiday apartment",
+  "jugendherberge": "Youth hostel",
+  "camping": "Campsite",
+  "bauernhof": "Farm stay"
  }
 }

@@ -149,5 +149,12 @@
   "ludo": "کتابخانه بازی",
   "theme": "مسیر موضوعی",
   "handsOn": "تعاملی"
+ },
+ "sub": {
+  "hotel": "هوتل",
+  "ferienwohnung": "آپارتمان رخصتی",
+  "jugendherberge": "مهمانخانه جوانان",
+  "camping": "کمپ",
+  "bauernhof": "رخصتی در فارم"
  }
 }
