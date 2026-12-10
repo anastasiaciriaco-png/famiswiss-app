@@ -127,5 +127,27 @@
   "water": "Water",
   "lift": "Lift",
   "bookingFamily": "Family room"
+ },
+ "fam": {
+  "row": "Families",
+  "ja": "family-friendly",
+  "bedingt": "partly family-friendly",
+  "erwachsene": "rather for adults",
+  "from": "from age {{n}}",
+  "pram": "pram-friendly",
+  "noPram": "not pram-friendly",
+  "playground": "playground",
+  "playCorner": "play corner",
+  "kidsMenu": "kids' menu",
+  "highchair": "high chairs",
+  "changing": "changing table",
+  "kidsSkiSchool": "kids' ski school",
+  "kidsLand": "kids' snow area",
+  "shortRun": "short run",
+  "kidsSection": "children's section",
+  "storytime": "story time",
+  "ludo": "toy library",
+  "theme": "theme trail",
+  "handsOn": "hands-on"
  }
 }

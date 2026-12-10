@@ -127,5 +127,27 @@
   "water": "ማይ",
   "lift": "ሊፍት",
   "bookingFamily": "ክፍሊ ስድራ"
+ },
+ "fam": {
+  "row": "ስድራቤታት",
+  "ja": "ንስድራቤት ዝሰማማዕ",
+  "bedingt": "ብኸፊል ንስድራቤት ዝሰማማዕ",
+  "erwachsene": "ዝበዝሕ ንዓበይቲ",
+  "from": "ካብ {{n}} ዓመት",
+  "pram": "ንዓረብያ ህጻናት ዝሰማማዕ",
+  "noPram": "ንዓረብያ ህጻናት ዘይሰማማዕ",
+  "playground": "መጻወቲ ቦታ",
+  "playCorner": "ኩርናዕ ጸወታ",
+  "kidsMenu": "ናይ ቆልዑ ምግቢ ዝርዝር",
+  "highchair": "ናይ ቆልዑ ኮፍ መበሊ",
+  "changing": "ናይ ዳይፐር መቐየሪ ጠረጴዛ",
+  "kidsSkiSchool": "ናይ ቆልዑ ቤት ትምህርቲ ስኪ",
+  "kidsLand": "ናይ ቆልዑ ናይ በረድ ቦታ",
+  "shortRun": "ሓጺር መስመር",
+  "kidsSection": "ክፍሊ ቆልዑ",
+  "storytime": "ሰዓት ምንባብ ዛንታ",
+  "ludo": "ናይ መጻወቲ ቤተ-መጻሕፍቲ",
+  "theme": "ናይ ኣርእስቲ መገዲ",
+  "handsOn": "ብተሳትፎ"
  }
 }

@@ -127,5 +127,27 @@
   "water": "Ujë",
   "lift": "Ashensor",
   "bookingFamily": "Dhomë familjare"
+ },
+ "fam": {
+  "row": "Familje",
+  "ja": "i përshtatshëm për familje",
+  "bedingt": "pjesërisht i përshtatshëm për familje",
+  "erwachsene": "më shumë për të rritur",
+  "from": "nga {{n}} vjeç",
+  "pram": "i përshtatshëm për karroca",
+  "noPram": "jo i përshtatshëm për karroca",
+  "playground": "kënd lojërash",
+  "playCorner": "cep lojërash",
+  "kidsMenu": "menu për fëmijë",
+  "highchair": "karrige për fëmijë",
+  "changing": "tavolinë për ndërrim pelenash",
+  "kidsSkiSchool": "shkollë skijimi për fëmijë",
+  "kidsLand": "zonë dëbore për fëmijë",
+  "shortRun": "rrugë e shkurtër",
+  "kidsSection": "seksion për fëmijë",
+  "storytime": "orë leximi",
+  "ludo": "ludotekë",
+  "theme": "shteg tematik",
+  "handsOn": "me pjesëmarrje"
  }
 }

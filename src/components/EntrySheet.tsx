@@ -6,6 +6,8 @@ import { SUBTYPE_LABEL } from '../data/categories';
 import { telHref } from '../data/sos';
 import { formatDate, formatRange, isRunning } from '../lib/data';
 import { localized, mapsHref } from '../lib/text';
+import { familyInfo } from '../lib/family';
+import FamilyBadge from './FamilyBadge';
 import { useFavorites } from '../lib/store';
 import EntryArt from './EntryArt';
 import { Icon, ICONS } from './Icon';
@@ -162,6 +164,11 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
           </Row>
         )}
         <Row label={t('entry.price')}>{e.price.free ? t('entry.free') : (txt.price ?? '–')}</Row>
+        {familyInfo(e) && (
+          <Row label={t('fam.row')}>
+            <FamilyBadge info={familyInfo(e)} />
+          </Row>
+        )}
         {e.ages.length > 0 && <Row label={t('entry.ages')}>{e.ages.join(', ')} J.</Row>}
         {e.hike && (
           <Row label="Route">

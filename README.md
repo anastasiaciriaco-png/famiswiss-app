@@ -36,6 +36,8 @@ npm run dev
 - Veröffentlicht wird nach `public/data/index.json` und `public/data/cantons/<KT>.json`. Die App lädt nur die Kantone im sichtbaren Kartenausschnitt.
 - Startdaten: geprüfte Anlässe und Orte der bisherigen famiswiss, ohne Fotos und ohne Personendaten. `lastVerified` ist bei allen noch leer.
 - Fotos nur mit freier Lizenz oder Erlaubnis; Urheber und Lizenz stehen im Eintrag (`photo.credit`, `photo.licence`).
+- Von Hand geprüfte Einträge haben die ID-Vorsilbe `fs-` und kommen mit `npx tsx scripts/add-manual-entries.ts <datei.json>` dazu (Kanton aus den Koordinaten, Dubletten werden übersprungen). Keine Import-Quelle besitzt diese Vorsilbe, darum überschreibt oder löscht das Montags-Update sie nie.
+- Familienfreundlichkeit: Feld `family` (`ja`, `bedingt`, `erwachsene`, dazu `minAge` und Hinweise wie `pram`, `noPram`, `playground`). Fehlt das Feld, leitet die App es aus Alter, Ausstattung und Beschreibung ab (`src/lib/family.ts`). Kliniken, Hilfe und Babysitter bekommen kein Label.
 
 ## Montags-Update
 
