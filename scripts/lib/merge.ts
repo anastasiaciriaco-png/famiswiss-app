@@ -8,14 +8,41 @@ export function metres(a: { lat: number; lon: number }, b: { lat: number; lon: n
 }
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
-/** Same thing twice: same category and either within 60 m, or within 400 m with overlapping names. */
-export function isDuplicate(a: Entry, b: Entry): boolean {
-  if (a.category !== b.category) return false;
+// Categories that can describe the same place (a gorge can be a «tip» here and an attraction elsewhere).
+const GROUP: Record<string, string> = { ausflug: 'sight', museum: 'sight' };
+const group = (c: string) => GROUP[c] ?? c;
+// Words too common to tell two places apart.
+const STOP = new Set(
+  (
+    'schweiz suisse svizzera swiss erlebnis erlebnisse park parks bahn bahnen garten museum musee museo schloss chateau castello ' +
+    'spielplatz kinder family familie familien winter sommer abenteuer wasser berg berge rundweg weg trail tour tours ' +
+    'zentrum center centre grosse kleine hotel restaurant panorama berner zurcher basler luzerner genfer'
+  ).split(' '),
+);
+const words = (s: string) => new Set(norm(s).split(' ').filter((w) => w.length >= 5 && !STOP.has(w)));
+
+/**
+ * Same thing twice: same category group and either within 60 m, within 400 m with overlapping
+ * names, or within 3 km sharing a distinctive name word (sources differ by a few hundred metres).
+ * `common` lists words that do not count, see commonWords().
+ */
+export function isDuplicate(a: Entry, b: Entry, common: Set<string> = new Set()): boolean {
+  if (group(a.category) !== group(b.category)) return false;
   const d = metres(a, b);
-  if (d < 60) return true;
-  if (d > 400) return false;
+  if (d < 60 && a.category === b.category) return true;
+  if (d > 3000) return false;
   const na = norm(a.name), nb = norm(b.name);
-  return na === nb || na.includes(nb) || nb.includes(na);
+  if (d <= 400 && (na === nb || na.includes(nb) || nb.includes(na))) return true;
+  const wb = words(b.name);
+  return [...words(a.name)].some((w) => wb.has(w) && !common.has(w) && !common.has(w.replace(/s$/, '')));
+}
+
+/** Words used in the names of three or more entries (mostly place names): not distinctive. */
+export function commonWords(list: Entry[]): Set<string> {
+  const count = new Map<string, number>();
+  for (const e of list) for (const w of words(e.name)) count.set(w, (count.get(w) ?? 0) + 1);
+  for (const e of list) if (e.city) for (const w of words(e.city)) count.set(w, 99);
+  return new Set([...count].filter(([, n]) => n >= 3).map(([w]) => w));
 }
 
 /** Fields that count as a real change (dates of the check itself do not). */
@@ -36,12 +63,13 @@ export function mergeSource(current: Entry[], source: string, idPrefix: string, 
   const others = current.filter((e) => !e.id.startsWith(idPrefix));
   const res: MergeResult = { entries: [...others], added: [], changed: [], removed: [], duplicates: [] };
   const seen = new Set<string>();
+  const common = commonWords(others);
   for (const f of fresh) {
     if (seen.has(f.id)) continue;
     seen.add(f.id);
     const prev = old.get(f.id);
     if (!prev) {
-      const dup = others.find((o) => isDuplicate(o, f));
+      const dup = others.find((o) => isDuplicate(o, f, common));
       if (dup) {
         res.duplicates.push({ id: f.id, name: f.name, source, reason: `wie ${dup.id}` });
         continue;

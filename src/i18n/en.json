@@ -93,7 +93,7 @@
   "updated": "Data: week {{week}}",
   "install": "Install as app",
   "install_hint": "Choose “Add to Home Screen” in the browser menu.",
-  "map_credit": "Map: © swisstopo. Some playgrounds © OpenStreetMap contributors (ODbL). Canton borders: swiss-maps (BSD-3).",
+  "map_credit": "Map: © swisstopo. Some playgrounds © OpenStreetMap contributors (ODbL). Some day trips MySwitzerland / Switzerland Tourism (CC BY-SA 4.0). Canton borders: swiss-maps (BSD-3).",
   "feedback": "Report a mistake"
  },
  "offline": "Offline – showing the data loaded last.",
