@@ -1,0 +1,132 @@
+{
+ "nav": {
+  "map": "Karta",
+  "explore": "Istraži",
+  "favorites": "Favoriti",
+  "sos": "SOS",
+  "more": "Više"
+ },
+ "cat": {
+  "event": "Aktualni događaji",
+  "ausflug": "Izleti",
+  "museum": "Muzeji",
+  "ski": "Skijanje i sanjkanje",
+  "wandern": "Planinarenje",
+  "spielplatz": "Igrališta",
+  "bibliothek": "Knjižnice",
+  "restaurant": "Restorani",
+  "unterkunft": "Smještaj",
+  "klinik": "Bolnice i ordinacije",
+  "babysitter": "Dadilje",
+  "hilfe": "Pomoć"
+ },
+ "search": {
+  "placeholder": "Traži mjesto, događaj, grad",
+  "clear": "Obriši pretragu",
+  "none": "Ništa nije pronađeno. Pokušaj s drugim kategorijama ili drugom riječju."
+ },
+ "map": {
+  "near": "U mojoj blizini",
+  "locating": "Traži se lokacija …",
+  "denied": "Lokacija nije dopuštena. Možeš je dopustiti u postavkama preglednika.",
+  "list": "Popis",
+  "all": "Sve",
+  "loading": "Učitavanje unosa …",
+  "count_one": "{{count}} unos",
+  "count_few": "{{count}} unosa",
+  "count_other": "{{count}} unosa",
+  "count": "Unosi: {{count}}"
+ },
+ "entry": {
+  "close": "Zatvori",
+  "route": "Ruta",
+  "web": "Web stranica",
+  "call": "Nazovi",
+  "share": "Podijeli",
+  "copied": "Poveznica kopirana",
+  "fav_add": "U favorite",
+  "fav_remove": "Ukloni iz favorita",
+  "free": "Besplatno",
+  "today": "Danas",
+  "new": "Novo",
+  "hours": "Radno vrijeme",
+  "price": "Cijena",
+  "ages": "Dob",
+  "source": "Izvor",
+  "unverified": "Još nije ponovno provjereno. Prije posjeta pogledaj web stranicu.",
+  "verified": "Provjereno {{date}}",
+  "indoor": "Unutra",
+  "outdoor": "Vani",
+  "notfound": "Ovaj unos više ne postoji.",
+  "onsite": "Na licu mjesta",
+  "address": "Adresa",
+  "phone": "Telefon"
+ },
+ "explore": {
+  "title": "Istraži",
+  "sort_near": "Najbliže prvo",
+  "sort_date": "Datum",
+  "sort_name": "A–Ž",
+  "week": "Novo ovaj tjedan",
+  "more": "Prikaži još {{count}}"
+ },
+ "fav": {
+  "title": "Favoriti",
+  "empty": "Još nema favorita. Dodirni srce kod unosa.",
+  "local": "Favoriti ostaju samo na ovom uređaju."
+ },
+ "sos": {
+  "title": "Hitni slučaj",
+  "lead": "Kod opasnosti po život odmah nazovi. Brojevi rade i bez interneta.",
+  "more": "Ostala pomoć",
+  "unchecked": "Ovaj broj još treba usporediti sa službenim izvorom.",
+  "source": "Izvor",
+  "hospital": "Najbliža bolnica s hitnom službom",
+  "position": "Moja lokacija za hitni poziv",
+  "position_hint": "Prikazuje tvoje koordinate da ih možeš pročitati na telefonu. Ništa se ne šalje."
+ },
+ "more": {
+  "title": "Više",
+  "theme": "Izgled",
+  "system": "Kao uređaj",
+  "light": "Svijetlo",
+  "dark": "Tamno",
+  "lang": "Jezik",
+  "privacy": "Zaštita podataka",
+  "privacy_text": "famiswiss ne treba račun i ne koristi alate za praćenje. Tvoja lokacija koristi se samo na tvom uređaju za izračun udaljenosti i nikad se ne šalje. Favoriti i postavke ostaju samo u ovom pregledniku.",
+  "data": "Podaci",
+  "data_text": "Unosi se ažuriraju svakog ponedjeljka. Prošli događaji nestaju automatski. Izvori su navedeni kod svakog unosa.",
+  "updated": "Stanje: tjedan {{week}}",
+  "install": "Instaliraj kao aplikaciju",
+  "install_hint": "U izborniku preglednika odaberi «Dodaj na početni zaslon».",
+  "map_credit": "Karta: © swisstopo. Dio igrališta © suradnici OpenStreetMapa (ODbL). Dio izleta MySwitzerland / Švicarski turizam (CC BY-SA 4.0). Granice kantona: swiss-maps (BSD-3).",
+  "feedback": "Prijavi grešku",
+  "lang_review": "Prijevode još nisu provjerili izvorni govornici. Slobodno prijavi greške."
+ },
+ "offline": "Offline – vidiš zadnje učitane podatke.",
+ "welcome": {
+  "title": "Dobro došli u famiswiss",
+  "map": "Izleti, događaji, igrališta i više za obitelji na karti Švicarske.",
+  "sos": "SOS dolje u sredini: hitni brojevi jednim dodirom, i bez interneta.",
+  "privacy": "Bez računa, bez praćenja. Lokacija i favoriti ostaju na tvom uređaju.",
+  "go": "Krenimo"
+ },
+ "a11y": {
+  "cats": "Kategorije",
+  "nav": "Glavna navigacija",
+  "map": "Karta Švicarske s unosima. Svi unosi nalaze se i na popisu pod Istraži.",
+  "me": "Moja lokacija",
+  "expand": "Povećaj",
+  "shrink": "Smanji"
+ },
+ "feat": {
+  "pram": "Dječja kolica",
+  "wc": "WC",
+  "cafe": "Kafić",
+  "food": "Hrana",
+  "fire": "Ognjište",
+  "water": "Voda",
+  "lift": "Dizalo",
+  "bookingFamily": "Obiteljska soba"
+ }
+}

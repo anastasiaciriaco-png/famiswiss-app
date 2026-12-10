@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import maplibregl, { type GeoJSONSource, type StyleSpecification } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Entry } from '../data/schema';
@@ -44,6 +45,7 @@ type Props = {
 };
 
 export default function MapView({ entries, selectedId, onSelect, onBounds, dark, me, focus }: Props) {
+  const { t } = useTranslation();
   const box = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const [ready, setReady] = useState(false);
@@ -219,15 +221,15 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
     if (!me) return;
     const el = document.createElement('div');
     el.className = 'size-4 rounded-full bg-[#1d6fe8] ring-4 ring-white shadow-[0_0_0_10px_rgb(29_111_232/0.18)]';
-    el.setAttribute('aria-label', 'Mein Standort');
+    el.setAttribute('aria-label', t('a11y.me'));
     meMarker.current = new maplibregl.Marker({ element: el }).setLngLat([me.lon, me.lat]).addTo(map);
-  }, [me, ready]);
+  }, [me, ready, t]);
 
   return (
     <div className="absolute inset-0">
-      <div ref={box} className={`h-full w-full ${dark && !offline ? 'map-dim' : ''}`} role="region" aria-label="Karte der Schweiz mit Einträgen. Alle Einträge gibt es auch in der Liste unter Entdecken." />
+      <div ref={box} className={`h-full w-full ${dark && !offline ? 'map-dim' : ''}`} role="region" aria-label={t('a11y.map')} />
       {offline && (
-        <p className="glass pointer-events-none absolute top-[calc(128px+env(safe-area-inset-top))] left-4 rounded-full px-3 py-1 text-xs text-mute">Vereinfachte Karte: swisstopo gerade nicht erreichbar</p>
+        <p className="glass pointer-events-none absolute top-[calc(128px+env(safe-area-inset-top))] start-4 rounded-full px-3 py-1 text-xs text-mute">Vereinfachte Karte: swisstopo gerade nicht erreichbar</p>
       )}
     </div>
   );

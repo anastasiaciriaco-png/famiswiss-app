@@ -80,7 +80,7 @@ export default function ExploreScreen() {
       </ul>
       {list.length > shown && (
         <button type="button" onClick={() => setShown((n) => n + PAGE)} className="mt-4 w-full rounded-xl bg-panel py-3 font-semibold">
-          {Math.min(PAGE, list.length - shown)} weitere anzeigen
+          {t('explore.more', { count: Math.min(PAGE, list.length - shown) })}
         </button>
       )}
     </main>

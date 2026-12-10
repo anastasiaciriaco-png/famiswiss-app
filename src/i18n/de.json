@@ -33,7 +33,8 @@
   "all": "Alle",
   "loading": "Lade Einträge …",
   "count_one": "{{count}} Eintrag",
-  "count_other": "{{count}} Einträge"
+  "count_other": "{{count}} Einträge",
+  "count": "Einträge: {{count}}"
  },
  "entry": {
   "close": "Schliessen",
@@ -55,14 +56,18 @@
   "verified": "Geprüft am {{date}}",
   "indoor": "Drinnen",
   "outdoor": "Draussen",
-  "notfound": "Dieser Eintrag existiert nicht mehr."
+  "notfound": "Dieser Eintrag existiert nicht mehr.",
+  "onsite": "Vor Ort",
+  "address": "Adresse",
+  "phone": "Telefon"
  },
  "explore": {
   "title": "Entdecken",
   "sort_near": "Nächste zuerst",
   "sort_date": "Datum",
   "sort_name": "A–Z",
-  "week": "Neu diese Woche"
+  "week": "Neu diese Woche",
+  "more": "{{count}} weitere anzeigen"
  },
  "fav": {
   "title": "Favoriten",
@@ -94,7 +99,8 @@
   "install": "Als App installieren",
   "install_hint": "Im Browser-Menü «Zum Home-Bildschirm hinzufügen» wählen.",
   "map_credit": "Karte: © swisstopo. Spielplätze teils © OpenStreetMap-Mitwirkende (ODbL). Ausflugsziele teils MySwitzerland / Schweiz Tourismus (CC BY-SA 4.0). Kantonsgrenzen: swiss-maps (BSD-3).",
-  "feedback": "Fehler melden"
+  "feedback": "Fehler melden",
+  "lang_review": "Die Übersetzungen sind noch nicht von Muttersprachigen geprüft. Fehler gerne melden."
  },
  "offline": "Offline – du siehst die zuletzt geladenen Daten.",
  "welcome": {
@@ -103,5 +109,23 @@
   "sos": "SOS in der Mitte unten: Notfallnummern mit einem Tipp, auch ohne Internet.",
   "privacy": "Kein Konto, keine Tracker. Standort und Favoriten bleiben auf deinem Gerät.",
   "go": "Los geht's"
+ },
+ "a11y": {
+  "cats": "Kategorien",
+  "nav": "Hauptnavigation",
+  "map": "Karte der Schweiz mit Einträgen. Alle Einträge gibt es auch in der Liste unter Entdecken.",
+  "me": "Mein Standort",
+  "expand": "Vergrössern",
+  "shrink": "Verkleinern"
+ },
+ "feat": {
+  "pram": "Kinderwagen",
+  "wc": "WC",
+  "cafe": "Café",
+  "food": "Verpflegung",
+  "fire": "Feuerstelle",
+  "water": "Wasser",
+  "lift": "Lift",
+  "bookingFamily": "Familienzimmer"
  }
 }

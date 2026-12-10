@@ -33,7 +33,8 @@
   "all": "Tout",
   "loading": "Chargement …",
   "count_one": "{{count}} entrée",
-  "count_other": "{{count}} entrées"
+  "count_other": "{{count}} entrées",
+  "count": "Entrées : {{count}}"
  },
  "entry": {
   "close": "Fermer",
@@ -55,14 +56,18 @@
   "verified": "Vérifié le {{date}}",
   "indoor": "À l'intérieur",
   "outdoor": "En plein air",
-  "notfound": "Cette entrée n'existe plus."
+  "notfound": "Cette entrée n'existe plus.",
+  "onsite": "Sur place",
+  "address": "Adresse",
+  "phone": "Téléphone"
  },
  "explore": {
   "title": "Découvrir",
   "sort_near": "Les plus proches",
   "sort_date": "Date",
   "sort_name": "A–Z",
-  "week": "Nouveau cette semaine"
+  "week": "Nouveau cette semaine",
+  "more": "Afficher {{count}} de plus"
  },
  "fav": {
   "title": "Favoris",
@@ -94,7 +99,8 @@
   "install": "Installer l'app",
   "install_hint": "Dans le menu du navigateur, choisir « Ajouter à l'écran d'accueil ».",
   "map_credit": "Carte : © swisstopo. Places de jeux en partie © contributeurs OpenStreetMap (ODbL). Excursions en partie MySwitzerland / Suisse Tourisme (CC BY-SA 4.0). Limites cantonales : swiss-maps (BSD-3).",
-  "feedback": "Signaler une erreur"
+  "feedback": "Signaler une erreur",
+  "lang_review": "Les traductions n’ont pas encore été relues par des personnes de langue maternelle. Merci de signaler les erreurs."
  },
  "offline": "Hors ligne – données chargées en dernier.",
  "welcome": {
@@ -103,5 +109,23 @@
   "sos": "SOS en bas au milieu : numéros d'urgence en un geste, même sans Internet.",
   "privacy": "Pas de compte, pas de traceur. Position et favoris restent sur votre appareil.",
   "go": "C'est parti"
+ },
+ "a11y": {
+  "cats": "Catégories",
+  "nav": "Navigation principale",
+  "map": "Carte de la Suisse avec les entrées. Toutes les entrées figurent aussi dans la liste sous Explorer.",
+  "me": "Ma position",
+  "expand": "Agrandir",
+  "shrink": "Réduire"
+ },
+ "feat": {
+  "pram": "Poussette",
+  "wc": "WC",
+  "cafe": "Café",
+  "food": "Restauration",
+  "fire": "Place de feu",
+  "water": "Eau",
+  "lift": "Ascenseur",
+  "bookingFamily": "Chambre familiale"
  }
 }

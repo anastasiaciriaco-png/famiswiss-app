@@ -19,7 +19,7 @@ export default function EntryCard({ e, km }: { e: Entry; km?: number }) {
     <article className="@container relative">
       <Link to={`/e/${e.id}`} className="grid overflow-hidden rounded-card border border-line bg-bg transition-transform active:scale-[0.99] @[560px]:grid-cols-[220px_minmax(0,1fr)]">
         <EntryArt e={e} className="aspect-[2/1] @[560px]:aspect-auto @[560px]:h-full @[560px]:min-h-36" />
-        <div className="min-w-0 p-3.5 pr-12">
+        <div className="min-w-0 p-3.5 pe-12">
           <div className="mb-1 flex flex-wrap gap-1.5 text-[12px] font-semibold">
             {isRunning(e) && <span className="rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
             {isNewThisWeek(e) && <span className="rounded bg-ink px-1.5 py-0.5 text-bg">{t('entry.new')}</span>}
@@ -38,7 +38,7 @@ export default function EntryCard({ e, km }: { e: Entry; km?: number }) {
         onClick={() => fav.toggle(e.id)}
         aria-pressed={saved}
         aria-label={saved ? t('entry.fav_remove') : t('entry.fav_add')}
-        className="absolute right-2 top-2 grid size-10 place-items-center rounded-full bg-black/35 text-white backdrop-blur @[560px]:top-auto @[560px]:bottom-2"
+        className="absolute end-2 top-2 grid size-10 place-items-center rounded-full bg-black/35 text-white backdrop-blur @[560px]:top-auto @[560px]:bottom-2"
       >
         <svg width="20" height="20" viewBox="0 0 24 24" fill={saved ? '#DA291C' : 'none'} stroke={saved ? '#DA291C' : 'currentColor'} strokeWidth="2" aria-hidden="true">
           <path d={ICONS.heart} />

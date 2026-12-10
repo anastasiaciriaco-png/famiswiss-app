@@ -1,0 +1,131 @@
+{
+ "nav": {
+  "map": "Harta",
+  "explore": "Zbulo",
+  "favorites": "Të preferuarat",
+  "sos": "SOS",
+  "more": "Më shumë"
+ },
+ "cat": {
+  "event": "Ngjarje aktuale",
+  "ausflug": "Ekskursione",
+  "museum": "Muze",
+  "ski": "Ski dhe slitë",
+  "wandern": "Ecje në natyrë",
+  "spielplatz": "Kënde lojërash",
+  "bibliothek": "Biblioteka",
+  "restaurant": "Restorante",
+  "unterkunft": "Akomodime",
+  "klinik": "Spitale dhe ambulanca",
+  "babysitter": "Kujdestare fëmijësh",
+  "hilfe": "Ndihmë"
+ },
+ "search": {
+  "placeholder": "Kërko vend, ngjarje, qytet",
+  "clear": "Fshi kërkimin",
+  "none": "Nuk u gjet asgjë. Provo kategori të tjera ose një fjalë tjetër."
+ },
+ "map": {
+  "near": "Afër meje",
+  "locating": "Po kërkohet vendndodhja …",
+  "denied": "Vendndodhja nuk lejohet. Mund ta lejosh te cilësimet e shfletuesit.",
+  "list": "Lista",
+  "all": "Të gjitha",
+  "loading": "Po ngarkohen të dhënat …",
+  "count_one": "{{count}} hyrje",
+  "count_other": "{{count}} hyrje",
+  "count": "Hyrje: {{count}}"
+ },
+ "entry": {
+  "close": "Mbyll",
+  "route": "Itinerari",
+  "web": "Faqja e internetit",
+  "call": "Telefono",
+  "share": "Ndaj",
+  "copied": "Lidhja u kopjua",
+  "fav_add": "Te të preferuarat",
+  "fav_remove": "Hiq nga të preferuarat",
+  "free": "Falas",
+  "today": "Sot",
+  "new": "E re",
+  "hours": "Orari",
+  "price": "Çmimi",
+  "ages": "Mosha",
+  "source": "Burimi",
+  "unverified": "Ende e pakontrolluar sërish. Shiko faqen e internetit para vizitës.",
+  "verified": "Kontrolluar më {{date}}",
+  "indoor": "Brenda",
+  "outdoor": "Jashtë",
+  "notfound": "Kjo hyrje nuk ekziston më.",
+  "onsite": "Në vend",
+  "address": "Adresa",
+  "phone": "Telefoni"
+ },
+ "explore": {
+  "title": "Zbulo",
+  "sort_near": "Më të afërtat së pari",
+  "sort_date": "Data",
+  "sort_name": "A–Z",
+  "week": "E re këtë javë",
+  "more": "Shfaq edhe {{count}}"
+ },
+ "fav": {
+  "title": "Të preferuarat",
+  "empty": "Ende pa të preferuara. Prek zemrën te një hyrje.",
+  "local": "Të preferuarat mbeten vetëm në këtë pajisje."
+ },
+ "sos": {
+  "title": "Urgjencë",
+  "lead": "Në rrezik për jetën, telefono menjëherë. Numrat funksionojnë edhe pa internet.",
+  "more": "Ndihmë tjetër",
+  "unchecked": "Ky numër duhet ende të krahasohet me burimin zyrtar.",
+  "source": "Burimi",
+  "hospital": "Spitali më i afërt me urgjencë",
+  "position": "Vendndodhja ime për thirrjen e urgjencës",
+  "position_hint": "Tregon koordinatat e tua që t’i lexosh në telefon. Asgjë nuk dërgohet."
+ },
+ "more": {
+  "title": "Më shumë",
+  "theme": "Pamja",
+  "system": "Si pajisja",
+  "light": "E çelët",
+  "dark": "E errët",
+  "lang": "Gjuha",
+  "privacy": "Mbrojtja e të dhënave",
+  "privacy_text": "famiswiss nuk kërkon llogari dhe nuk përdor gjurmues. Vendndodhja jote përdoret vetëm në pajisjen tënde për të llogaritur largësitë dhe nuk dërgohet kurrë. Të preferuarat dhe cilësimet mbeten vetëm në këtë shfletues.",
+  "data": "Të dhënat",
+  "data_text": "Hyrjet përditësohen çdo të hënë. Ngjarjet e kaluara zhduken automatikisht. Burimet shënohen te çdo hyrje.",
+  "updated": "Gjendja: java {{week}}",
+  "install": "Instalo si aplikacion",
+  "install_hint": "Në menynë e shfletuesit zgjidh «Shto në ekranin bazë».",
+  "map_credit": "Harta: © swisstopo. Disa kënde lojërash © kontribuuesit e OpenStreetMap (ODbL). Disa ekskursione MySwitzerland / Turizmi Zviceran (CC BY-SA 4.0). Kufijtë e kantoneve: swiss-maps (BSD-3).",
+  "feedback": "Njofto një gabim",
+  "lang_review": "Përkthimet ende nuk janë kontrolluar nga folës amtarë. Njofto gabimet që gjen."
+ },
+ "offline": "Pa internet – po sheh të dhënat e fundit të ngarkuara.",
+ "welcome": {
+  "title": "Mirë se erdhe në famiswiss",
+  "map": "Ekskursione, ngjarje, kënde lojërash dhe më shumë për familjet në një hartë të Zvicrës.",
+  "sos": "SOS poshtë në mes: numrat e urgjencës me një prekje, edhe pa internet.",
+  "privacy": "Pa llogari, pa gjurmues. Vendndodhja dhe të preferuarat mbeten në pajisjen tënde.",
+  "go": "Fillojmë"
+ },
+ "a11y": {
+  "cats": "Kategoritë",
+  "nav": "Navigimi kryesor",
+  "map": "Harta e Zvicrës me hyrje. Të gjitha hyrjet janë edhe në listën te Zbulo.",
+  "me": "Vendndodhja ime",
+  "expand": "Zmadho",
+  "shrink": "Zvogëlo"
+ },
+ "feat": {
+  "pram": "Karrocë fëmijësh",
+  "wc": "WC",
+  "cafe": "Kafe",
+  "food": "Ushqim",
+  "fire": "Vend për zjarr",
+  "water": "Ujë",
+  "lift": "Ashensor",
+  "bookingFamily": "Dhomë familjare"
+ }
+}

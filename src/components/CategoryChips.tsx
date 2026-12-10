@@ -7,7 +7,7 @@ export default function CategoryChips({ available, selected, onChange }: { avail
   const { t } = useTranslation();
   const toggle = (c: Category) => onChange(selected.includes(c) ? selected.filter((x) => x !== c) : [...selected, c]);
   return (
-    <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 py-1" role="group" aria-label="Kategorien">
+    <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 py-1" role="group" aria-label={t('a11y.cats')}>
       <button
         type="button"
         onClick={() => onChange([])}

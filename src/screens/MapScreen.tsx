@@ -105,7 +105,7 @@ export default function MapScreen() {
         </div>
       </header>
 
-      <div className="absolute right-4 bottom-10 z-10 flex flex-col items-end gap-2">
+      <div className="absolute end-4 bottom-10 z-10 flex flex-col items-end gap-2">
         <button type="button" onClick={geo.ask} className="glass flex h-11 items-center gap-2 rounded-full border border-line px-4 text-sm font-semibold shadow-md">
           <Icon d={ICONS.locate} size={20} className={geo.status === 'ok' ? 'text-[#1d6fe8]' : ''} />
           {geo.status === 'asking' ? t('map.locating') : t('map.near')}

@@ -27,3 +27,15 @@ describe('filter', () => {
   it('matches words without accents', () => expect(filterEntries([base], [], 'zurich zoo', '2026-12-09')).toHaveLength(1));
   it('filters by category', () => expect(filterEntries([base], ['museum'], '', '2026-12-09')).toHaveLength(0));
 });
+
+describe('translations', () => {
+  const files = import.meta.glob<Record<string, unknown>>('../i18n/*.json', { eager: true, import: 'default' });
+  const flat = (o: Record<string, unknown>, p = ''): string[] =>
+    Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' ? flat(v as Record<string, unknown>, `${p}${k}.`) : [`${p}${k}`]));
+  const keys = (o: Record<string, unknown>) => new Set(flat(o).filter((k) => !k.startsWith('map.count_')));
+  const de = keys(files['../i18n/de.json']);
+  it('has 16 languages', () => expect(Object.keys(files)).toHaveLength(16));
+  for (const [file, data] of Object.entries(files)) {
+    it(`${file} has every German key`, () => expect([...de].filter((k) => !keys(data).has(k))).toEqual([]));
+  }
+});

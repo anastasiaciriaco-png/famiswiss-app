@@ -1,0 +1,131 @@
+{
+ "nav": {
+  "map": "Mapa",
+  "explore": "Explorar",
+  "favorites": "Favoritos",
+  "sos": "SOS",
+  "more": "Más"
+ },
+ "cat": {
+  "event": "Eventos actuales",
+  "ausflug": "Excursiones",
+  "museum": "Museos",
+  "ski": "Esquí y trineo",
+  "wandern": "Senderismo",
+  "spielplatz": "Parques infantiles",
+  "bibliothek": "Bibliotecas",
+  "restaurant": "Restaurantes",
+  "unterkunft": "Alojamientos",
+  "klinik": "Hospitales y consultas",
+  "babysitter": "Canguros",
+  "hilfe": "Ayuda"
+ },
+ "search": {
+  "placeholder": "Buscar lugar, evento, ciudad",
+  "clear": "Borrar búsqueda",
+  "none": "No se encontró nada. Prueba otras categorías u otra palabra."
+ },
+ "map": {
+  "near": "Cerca de mí",
+  "locating": "Buscando tu ubicación …",
+  "denied": "Ubicación no permitida. Puedes permitirla en los ajustes del navegador.",
+  "list": "Lista",
+  "all": "Todo",
+  "loading": "Cargando entradas …",
+  "count_one": "{{count}} entrada",
+  "count_other": "{{count}} entradas",
+  "count": "Entradas: {{count}}"
+ },
+ "entry": {
+  "close": "Cerrar",
+  "route": "Cómo llegar",
+  "web": "Sitio web",
+  "call": "Llamar",
+  "share": "Compartir",
+  "copied": "Enlace copiado",
+  "fav_add": "A favoritos",
+  "fav_remove": "Quitar de favoritos",
+  "free": "Gratis",
+  "today": "Hoy",
+  "new": "Nuevo",
+  "hours": "Horario",
+  "price": "Precio",
+  "ages": "Edad",
+  "source": "Fuente",
+  "unverified": "Aún no revisado de nuevo. Consulta el sitio web antes de ir.",
+  "verified": "Revisado el {{date}}",
+  "indoor": "Interior",
+  "outdoor": "Exterior",
+  "notfound": "Esta entrada ya no existe.",
+  "onsite": "En el lugar",
+  "address": "Dirección",
+  "phone": "Teléfono"
+ },
+ "explore": {
+  "title": "Explorar",
+  "sort_near": "Más cerca primero",
+  "sort_date": "Fecha",
+  "sort_name": "A–Z",
+  "week": "Nuevo esta semana",
+  "more": "Mostrar {{count}} más"
+ },
+ "fav": {
+  "title": "Favoritos",
+  "empty": "Aún no hay favoritos. Toca el corazón en una entrada.",
+  "local": "Los favoritos solo se guardan en este dispositivo."
+ },
+ "sos": {
+  "title": "Emergencia",
+  "lead": "Si hay peligro de muerte, llama de inmediato. Los números funcionan también sin internet.",
+  "more": "Más ayuda",
+  "unchecked": "Este número aún debe compararse con la fuente oficial.",
+  "source": "Fuente",
+  "hospital": "Hospital más cercano con urgencias",
+  "position": "Mi ubicación para la llamada de emergencia",
+  "position_hint": "Muestra tus coordenadas para que puedas leerlas por teléfono. No se envía nada."
+ },
+ "more": {
+  "title": "Más",
+  "theme": "Apariencia",
+  "system": "Como el dispositivo",
+  "light": "Claro",
+  "dark": "Oscuro",
+  "lang": "Idioma",
+  "privacy": "Privacidad",
+  "privacy_text": "famiswiss no necesita cuenta y no usa rastreadores. Tu ubicación solo se usa en tu dispositivo para calcular distancias y nunca se envía. Favoritos y ajustes se quedan solo en este navegador.",
+  "data": "Datos",
+  "data_text": "Las entradas se actualizan cada lunes. Los eventos pasados desaparecen automáticamente. Las fuentes figuran en cada entrada.",
+  "updated": "Datos: semana {{week}}",
+  "install": "Instalar como app",
+  "install_hint": "En el menú del navegador, elige «Añadir a pantalla de inicio».",
+  "map_credit": "Mapa: © swisstopo. Algunos parques infantiles © colaboradores de OpenStreetMap (ODbL). Algunas excursiones MySwitzerland / Suiza Turismo (CC BY-SA 4.0). Límites cantonales: swiss-maps (BSD-3).",
+  "feedback": "Informar de un error",
+  "lang_review": "Las traducciones aún no han sido revisadas por hablantes nativos. Puedes informar de errores."
+ },
+ "offline": "Sin conexión: ves los últimos datos cargados.",
+ "welcome": {
+  "title": "Te damos la bienvenida a famiswiss",
+  "map": "Excursiones, eventos, parques infantiles y más para familias en un mapa de Suiza.",
+  "sos": "SOS abajo en el centro: números de emergencia con un toque, también sin internet.",
+  "privacy": "Sin cuenta, sin rastreadores. Ubicación y favoritos se quedan en tu dispositivo.",
+  "go": "Empezar"
+ },
+ "a11y": {
+  "cats": "Categorías",
+  "nav": "Navegación principal",
+  "map": "Mapa de Suiza con entradas. Todas las entradas también están en la lista en Explorar.",
+  "me": "Mi ubicación",
+  "expand": "Ampliar",
+  "shrink": "Reducir"
+ },
+ "feat": {
+  "pram": "Cochecito",
+  "wc": "Baños",
+  "cafe": "Cafetería",
+  "food": "Comida",
+  "fire": "Zona de barbacoa",
+  "water": "Agua",
+  "lift": "Ascensor",
+  "bookingFamily": "Habitación familiar"
+ }
+}

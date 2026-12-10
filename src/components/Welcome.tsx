@@ -1,12 +1,13 @@
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { useLocation } from 'react-router';
+import { LANGS, LANG_NAME, setLang, type Lang } from '../i18n';
 import { useStored } from '../lib/store';
 import { LogoMark } from './Logo';
 
 /** Shown once on the first visit (never on the SOS screen); remembered on this device only. */
 export default function Welcome() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [done, setDone] = useStored<boolean>('fs.welcomed', false);
   const reduce = useReducedMotion();
   // Never stand between someone and the emergency numbers.
@@ -25,7 +26,21 @@ export default function Welcome() {
             exit={reduce ? undefined : { y: 40, opacity: 0 }}
             transition={{ type: 'spring', damping: 28, stiffness: 300 }}
           >
-            <LogoMark size={44} />
+            <div className="flex items-center justify-between gap-3">
+              <LogoMark size={44} />
+              <select
+                aria-label={t('more.lang')}
+                value={i18n.language}
+                onChange={(ev) => void setLang(ev.target.value as Lang)}
+                className="min-w-0 rounded-xl bg-panel px-3 py-2 text-[15px] font-semibold"
+              >
+                {LANGS.map((l) => (
+                  <option key={l} value={l} lang={l}>
+                    {LANG_NAME[l]}
+                  </option>
+                ))}
+              </select>
+            </div>
             <h2 id="welcome-title" className="mt-3 text-[28px] font-bold">
               {t('welcome.title')}
             </h2>

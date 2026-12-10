@@ -33,7 +33,8 @@
   "all": "Tutti",
   "loading": "Caricamento …",
   "count_one": "{{count}} voce",
-  "count_other": "{{count}} voci"
+  "count_other": "{{count}} voci",
+  "count": "Voci: {{count}}"
  },
  "entry": {
   "close": "Chiudi",
@@ -55,14 +56,18 @@
   "verified": "Verificato il {{date}}",
   "indoor": "Al coperto",
   "outdoor": "All'aperto",
-  "notfound": "Questa voce non esiste più."
+  "notfound": "Questa voce non esiste più.",
+  "onsite": "Sul posto",
+  "address": "Indirizzo",
+  "phone": "Telefono"
  },
  "explore": {
   "title": "Scoprire",
   "sort_near": "Più vicini",
   "sort_date": "Data",
   "sort_name": "A–Z",
-  "week": "Nuovo questa settimana"
+  "week": "Nuovo questa settimana",
+  "more": "Mostra altri {{count}}"
  },
  "fav": {
   "title": "Preferiti",
@@ -94,7 +99,8 @@
   "install": "Installa l'app",
   "install_hint": "Nel menu del browser scegliere «Aggiungi a schermata Home».",
   "map_credit": "Mappa: © swisstopo. Parchi giochi in parte © contributori OpenStreetMap (ODbL). Gite in parte MySwitzerland / Svizzera Turismo (CC BY-SA 4.0). Confini cantonali: swiss-maps (BSD-3).",
-  "feedback": "Segnala un errore"
+  "feedback": "Segnala un errore",
+  "lang_review": "Le traduzioni non sono ancora state riviste da persone di madrelingua. Segnala pure gli errori."
  },
  "offline": "Offline – dati caricati per ultimi.",
  "welcome": {
@@ -103,5 +109,23 @@
   "sos": "SOS in basso al centro: numeri d'emergenza con un tocco, anche senza Internet.",
   "privacy": "Nessun account, nessun tracker. Posizione e preferiti restano sul dispositivo.",
   "go": "Iniziamo"
+ },
+ "a11y": {
+  "cats": "Categorie",
+  "nav": "Navigazione principale",
+  "map": "Mappa della Svizzera con le voci. Tutte le voci sono anche nell’elenco sotto Esplora.",
+  "me": "La mia posizione",
+  "expand": "Ingrandisci",
+  "shrink": "Riduci"
+ },
+ "feat": {
+  "pram": "Passeggino",
+  "wc": "WC",
+  "cafe": "Caffè",
+  "food": "Ristoro",
+  "fire": "Focolare",
+  "water": "Acqua",
+  "lift": "Ascensore",
+  "bookingFamily": "Camera familiare"
  }
 }

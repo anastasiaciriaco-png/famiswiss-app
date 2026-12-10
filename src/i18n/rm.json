@@ -1,0 +1,131 @@
+{
+ "nav": {
+  "map": "Charta",
+  "explore": "Scuvrir",
+  "favorites": "Favurits",
+  "sos": "SOS",
+  "more": "Dapli"
+ },
+ "cat": {
+  "event": "Eveniments actuals",
+  "ausflug": "Excursiuns",
+  "museum": "Museums",
+  "ski": "Skis & sliualar",
+  "wandern": "Ir a spass",
+  "spielplatz": "Plazzas da giugar",
+  "bibliothek": "Bibliotecas",
+  "restaurant": "Restaurants",
+  "unterkunft": "Alloschaments",
+  "klinik": "Clinicas & praxas",
+  "babysitter": "Babysitters",
+  "hilfe": "Agid"
+ },
+ "search": {
+  "placeholder": "Tschertgar lieu, eveniment, citad",
+  "clear": "Stizzar la tschertga",
+  "none": "Chattà nagut. Emprova autras categorias u in auter pled."
+ },
+ "map": {
+  "near": "En mia vischinanza",
+  "locating": "Tschertg la posiziun …",
+  "denied": "Posiziun betg permessa. Ti la pos permetter en las configuraziuns dal navigatur.",
+  "list": "Glista",
+  "all": "Tuts",
+  "loading": "Chargia las endataziuns …",
+  "count_one": "{{count}} endataziun",
+  "count_other": "{{count}} endataziuns",
+  "count": "Endataziuns: {{count}}"
+ },
+ "entry": {
+  "close": "Serrar",
+  "route": "Ruta",
+  "web": "Pagina d’internet",
+  "call": "Telefonar",
+  "share": "Cundivider",
+  "copied": "Link copià",
+  "fav_add": "Tar ils favurits",
+  "fav_remove": "Allontanar dals favurits",
+  "free": "Gratuit",
+  "today": "Oz",
+  "new": "Nov",
+  "hours": "Uras d’avertura",
+  "price": "Pretsch",
+  "ages": "Vegliadetgna",
+  "source": "Funtauna",
+  "unverified": "Anc betg controllà da nov. Controllescha per plaschair avant la visita la pagina d’internet.",
+  "verified": "Controllà ils {{date}}",
+  "indoor": "Endadens",
+  "outdoor": "Ordaifer",
+  "notfound": "Questa endataziun n’exista betg pli.",
+  "onsite": "Al lieu",
+  "address": "Adressa",
+  "phone": "Telefon"
+ },
+ "explore": {
+  "title": "Scuvrir",
+  "sort_near": "Il pli datiers l’emprim",
+  "sort_date": "Data",
+  "sort_name": "A–Z",
+  "week": "Nov quest’emna",
+  "more": "Mussar {{count}} ulteriuras"
+ },
+ "fav": {
+  "title": "Favurits",
+  "empty": "Anc nagins favurits. Tutga tar ina endataziun sin il cor.",
+  "local": "Ils favurits restan mo sin quest apparat."
+ },
+ "sos": {
+  "title": "Urgenza",
+  "lead": "En cas da privel da vita telefonar immediat. Ils numers funcziunan er senza internet.",
+  "more": "Ulteriur agid",
+  "unchecked": "Quest numer sto anc vegnir cumparegià cun la funtauna uffiziala.",
+  "source": "Funtauna",
+  "hospital": "Proxim ospital cun urgenza",
+  "position": "Mia posiziun per il clom d’urgenza",
+  "position_hint": "Mussa tias coordinatas, uschia che ti las pos leger avant al telefon. Nagut na vegn tramess."
+ },
+ "more": {
+  "title": "Dapli",
+  "theme": "Preschentaziun",
+  "system": "Sco l’apparat",
+  "light": "Cler",
+  "dark": "Stgir",
+  "lang": "Lingua",
+  "privacy": "Protecziun da datas",
+  "privacy_text": "famiswiss na dovra nagin conto e n’utilisescha nagins trackers. Tia posiziun vegn duvrada mo sin tes apparat per calcular distanzas e na vegn mai tramessa. Favurits e configuraziuns restan mo en quest navigatur.",
+  "data": "Datas",
+  "data_text": "Las endataziuns vegnan actualisadas mintga glindesdi. Eveniments passads svaneschan automaticamain. Las funtaunas stattan tar mintga endataziun.",
+  "updated": "Stadi: emna {{week}}",
+  "install": "Installar sco app",
+  "install_hint": "Tscherna en il menu dal navigatur «Agiuntar al visur da partenza».",
+  "map_credit": "Charta: © swisstopo. Plazzas da giugar per part © contribuziuns OpenStreetMap (ODbL). Destinaziuns d’excursiun per part MySwitzerland / Svizra Turissem (CC BY-SA 4.0). Cunfins chantunals: swiss-maps (BSD-3).",
+  "feedback": "Annunziar in sbagl",
+  "lang_review": "Las translaziuns n’èn anc betg vegnidas controlladas da persunas da lingua materna. Annunzia per plaschair sbagls."
+ },
+ "offline": "Offline – ti vesas las ultimas datas chargiadas.",
+ "welcome": {
+  "title": "Bainvegni tar famiswiss",
+  "map": "Excursiuns, eveniments, plazzas da giugar e dapli per famiglias sin ina charta da la Svizra.",
+  "sos": "SOS giusut en il center: numers d’urgenza cun in clic, er senza internet.",
+  "privacy": "Nagin conto, nagins trackers. Posiziun e favurits restan sin tes apparat.",
+  "go": "Partin"
+ },
+ "a11y": {
+  "cats": "Categorias",
+  "nav": "Navigaziun principala",
+  "map": "Charta da la Svizra cun endataziuns. Tut las endataziuns èn er en la glista sut Scuvrir.",
+  "me": "Mia posiziun",
+  "expand": "Engrondir",
+  "shrink": "Empitschnir"
+ },
+ "feat": {
+  "pram": "Charrin d’uffants",
+  "wc": "WC",
+  "cafe": "Café",
+  "food": "Vivondas",
+  "fire": "Fuieran",
+  "water": "Aua",
+  "lift": "Lift",
+  "bookingFamily": "Stanza da famiglia"
+ }
+}
