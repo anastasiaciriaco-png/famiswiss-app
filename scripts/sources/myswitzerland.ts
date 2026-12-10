@@ -8,12 +8,13 @@ import type { SourceAdapter } from './types';
  * key in header x-api-key, key from https://developer.myswitzerland.io/sign-up.
  * Licence per object in subjectOf.license; it is stored with each entry.
  *
- * Needs MYSWITZERLAND_API_KEY and MYSWITZERLAND_FACET_FILTER (a family filter in the form
+ * Needs MYSWITZERLAND_API_KEY. MYSWITZERLAND_FACET_FILTER can override the family filter (form
  * <facet>:<value>, chosen from the facets the API reports; see `npm run update-data -- --facets`).
  */
 const BASE = process.env.MYSWITZERLAND_API_URL ?? 'https://opendata.myswitzerland.io/v1';
 const KEY = process.env.MYSWITZERLAND_API_KEY;
-const FILTER = process.env.MYSWITZERLAND_FACET_FILTER;
+// Family filter chosen from the API's facets on 2026-12-10 (suitablefortype: family, 284 objects).
+const FILTER = process.env.MYSWITZERLAND_FACET_FILTER || 'suitablefortype:family';
 
 type Attraction = {
   identifier: string;

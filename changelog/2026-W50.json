@@ -1,8 +1,1279 @@
 {
  "week": "2026-W50",
  "date": "2026-12-10",
- "total": 2608,
- "added": [],
+ "total": 2862,
+ "added": [
+  {
+   "id": "mys-ff193195-eaf3-4622-a8d1-4cbd396a28f6",
+   "name": "Gruppenführungen im open art Museum",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-fee743fc-79a0-44ba-af62-1060c118e649",
+   "name": "Treno Gottardo",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-fdb81ae4-fbfc-4204-817c-58acb5058959",
+   "name": "Bobbahn – das gibt’s nur im Schongi!",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-fc3d5bff-3055-4507-9024-b7181a188362",
+   "name": "Madrisaland-Erlebnispark",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-faed490d-40ce-41d7-8be0-c4318b8ffcaa",
+   "name": "Papa Moll-Land",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-fa7cfc1c-179d-4bb5-9066-328f4e29fd92",
+   "name": "Einsteiger- und Kinderklettersteig Braunwald",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-fa6eeaf7-16b8-4552-b7bd-811ef952dab4",
+   "name": "Schloss Alt-Falkenstein",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-fa4c2291-502b-41bb-835e-2420922e9a4e",
+   "name": "Luftseilbahn Beckenried-Klewenalp",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f9fba267-295d-4854-9ea8-39cb64bb6d9b",
+   "name": "Schatzalp ",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f85fc129-1c10-4bcc-a669-41dd1baac346",
+   "name": "Toggenburger Sagenweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f800bd12-7fde-48ab-b429-e6739100485a",
+   "name": "Auf der Suche nach Globis Schatz",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f776b54d-986d-4e02-a4c3-c144e8431d28",
+   "name": "Schwimmbad Marzili",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f62444b3-e501-42c8-a6bd-3cdfc473b58e",
+   "name": "Parpaner Rothorn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f52a0b35-8cc4-46c5-bf49-bb84d9164504",
+   "name": "Schlittenspass in Grächen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f4869131-1a49-4c28-abb5-3dfadf9170df",
+   "name": "Wispile",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f45228f1-5f3d-4b3f-bc02-51b1fdfcf121",
+   "name": "Detektiv-Trail für Rätselfans",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f39cf801-fdd1-4886-a4bb-930aab413570",
+   "name": "Abenteuer- und Erlebnispark Ropetech",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f2f62a8c-93c9-42e3-b5e8-c15a37aa78de",
+   "name": "Marzilibahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f24085f6-72aa-45b1-bb91-b291d9f0c226",
+   "name": "Schatzsuche mit Maskottchen Cheesy",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f16ae1a2-f455-4710-b47c-626a92e12d53",
+   "name": "Hallwilersee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-f0738b15-af10-4d58-84fb-82795dd7d9de",
+   "name": "Cholerenschlucht ",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-ef2aa249-667b-490c-b38e-22a553d585b6",
+   "name": "Les Bains de Lavey – Thermalbad ",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-ede74120-0dc6-4733-b1ea-58d9f94eabb6",
+   "name": "Lauchernalp",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-ec815916-a755-4f19-afae-8183ebb515d4",
+   "name": "Europas höchst gelegener Aussenpool, Spa 2222m",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e96d8a23-3291-4db3-b3ef-6a2063731ad4",
+   "name": "Aquandeer – Mineralbad Andeer",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e8080b26-64a1-4384-95a5-98d44c16599c",
+   "name": "Luftseilbahn Adliswil – Felsenegg (Felseneggbahn)",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e792b591-ea15-432d-964a-2b69930f676a",
+   "name": "Wein-Lehrpfad VITI-TOUR",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e5295f06-ec7f-4182-9582-2a5222389ce8",
+   "name": "Botanischer Garten Genf",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e45ada07-3c3f-4fdf-a5ae-0730094d94b2",
+   "name": "Schneeschuhwandern mit Aussicht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e3c71664-194a-4f9c-bb7a-09b675f1b8ff",
+   "name": "Bob-Schlitten auf dem Moléson",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e35b7fcb-d3f0-4467-98ef-e5b06bf7ed14",
+   "name": "Festung von Bellinzona",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e34041d6-7633-437a-9d9e-d47933306ca7",
+   "name": "St. Moritz - First ski experience",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e3146fcf-9d1b-4ec1-ab4b-f753acf78b4d",
+   "name": "Kids Village der Schweizer Skischule Saas-Fee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e2c64d9f-59c1-4c25-a904-a4248f6f632b",
+   "name": "TFI-Funpark Bettmeralp",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e2a8bb7e-8078-4ca6-8a76-408d1a2a8351",
+   "name": "Strandbad Lido",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e2a85c7a-726c-46fd-aa80-9af596dd1848",
+   "name": "Seilpark Engelberg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e15d8fa0-89d6-4a25-9155-f312594b9ac8",
+   "name": "Strandbad Riva Caccia",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-e0f04a17-cd5c-4e87-bba2-b8ecc4656728",
+   "name": "Wassersport Lac de la Gruyère",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-dfcca3e0-356d-4105-8b99-3ea95f138f58",
+   "name": "Bains de Cressy",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-de60415e-d4f1-4134-b21e-180da091a919",
+   "name": "Freiämter Sagenweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-dd143782-c58c-46b0-9a18-05d50d988f6b",
+   "name": "Swiss Snow Kids Village",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-dcf6c19f-72cc-493b-8ba7-806b892f858a",
+   "name": "Die Wunder des GWunderwalds entdecken",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-da3bb20a-6e51-4729-9a7b-2afcd1387056",
+   "name": "Landquart Fashion Outlet",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d9f0f055-92d1-49d9-940b-e96f7160b8a8",
+   "name": "Aquabasilea",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d9c9d3dd-ebcb-4949-9484-39ce92cae2b4",
+   "name": "Historischer Klettersteig Pinut",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d88a866e-f351-47d1-adb4-7def7d269e91",
+   "name": "Drei-Seen-Fahrt der Schifffahrtsgesellschaft Bielersee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d801a263-f798-4adc-9813-96919a063ee3",
+   "name": "Moorlandschaftspfad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d5cad15d-7341-4a53-a77c-4fb91608156f",
+   "name": "Flusskreuzfahrt auf dem Connbächli",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d4ea0dfd-cb22-46b2-8020-51141953b820",
+   "name": "Libell'lay - Naturlehrpfad Bellelay",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d367c729-8c4a-4714-a61d-ca8d7b07e542",
+   "name": "Chauderon-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d32fefe5-fe3d-4399-a29d-2eef869bef59",
+   "name": "Rhybadi (Rheinbad)",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d32f18d0-b3b7-496f-ba29-0522e46d6c1c",
+   "name": "Sunnegga-Rothorn-Bahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d1a7b224-454c-4902-a3b5-be3425625154",
+   "name": "Schlittelvergnügen auf 3 Kilometer",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-d10151a7-c9ae-48f5-8227-0f985b87ea62",
+   "name": "Stoosbahn, die steilste Standseilbahn der Welt",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-cec89b4b-986d-4e3c-86d6-b3b4de40bbfa",
+   "name": "Rebkulturweg Thal",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-ce991ea8-f868-4512-b170-b1fe82dbf156",
+   "name": "Brenno-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-ce074172-cfd6-4427-a64f-a869f5f66645",
+   "name": "Globis Winterland",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-cc09b386-73bb-4ff6-a99a-18eb2e82d9ba",
+   "name": "Schiffsrundfahrt mit der Panorama-Yacht Saphir",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-cb0b37b4-4cc9-440a-a41a-48963965ae66",
+   "name": "Samstags-Markt Bellinzona",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c9f8ee2f-98a4-4068-979d-12747cf5e52c",
+   "name": "Wellness-Genuss nach dem Wintersport",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c9ae4964-51a6-4d73-8850-9f41e3bccb14",
+   "name": "Parsenn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c965b041-32fd-4947-ad7d-b733e2b07e0b",
+   "name": "Wanderung zur Turrian-Brücke",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c808a989-8d8f-4c42-8ec8-cf2df2894657",
+   "name": "Das Kombiticket für den Stiftsbezirk St.Gallen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c61dc7e0-cc85-42a9-bba4-123837104509",
+   "name": "Seilpark in Saas-Fee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c5add109-91cd-45e3-a126-b05b50e05048",
+   "name": "Jacuzzi Diavolezza auf 3000 m",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c50d9411-a5c8-421a-9806-5506e8361b66",
+   "name": "Schlaflos in Les Diablerets",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c504a962-e5fd-4180-9cd3-b30983210493",
+   "name": "Älplibahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c4c76b49-26bc-4f02-bdbb-b8282b5ae98f",
+   "name": "Taubenlochschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c22d1bdb-c815-4f12-988e-1784726fa942",
+   "name": "La Balade de la Sorcière – Der Hexenpfad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c1e4b221-282e-4502-9fca-e5dda3578ba9",
+   "name": "Therme Zurzach",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-c1c8ae72-478e-4d6c-865a-6afdbcd2de1a",
+   "name": "Blatten - Belalp Bahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-beb34378-4c78-4671-b92f-348cd9231c6a",
+   "name": "Schlittelweg durch intakte Naturschaften",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-be30bbb9-7f2d-48ac-827d-89aebf07f989",
+   "name": "Bergfahrt auf den Titlis",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-bd9d1f40-ca07-4d57-bde7-211b476de568",
+   "name": "Freizeit-, Sport- und Eventzentrum Tägi",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-bcf21e43-3451-448f-9147-fc1ee31d9a3a",
+   "name": "Adventure Park Davos Färich",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-bbdc7a20-9f69-4c16-a53e-73c5979f79b4",
+   "name": "Ruine Stein",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-bbc82efa-efb4-41c4-8953-72e77fed9c86",
+   "name": "Kinderland Wiriehorn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-b8781479-512c-4c2a-8ac4-c51d2109fa48",
+   "name": "Schönenbodensee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-b7042635-aada-4f3a-9bce-8d0b91c6cb30",
+   "name": "Museggmauer Luzern",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-b3e03c0e-c956-48af-a57c-8f26a09c6dc0",
+   "name": "Reichenbachfall-Bahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-b3afb1c8-402f-4ed3-9193-ed8f02d1ea31",
+   "name": "Schlittelzauber auf dem Zugerberg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-b0254907-4517-481d-86b7-048d6a0a5cf3",
+   "name": "Schmuggler & Säumer Spielplatz ",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-af797c14-fdb3-4067-bf5c-243800aed817",
+   "name": "Schnitzeljagd in Uri: Wo ist Walterli?",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-addd8148-6e5f-4192-8726-fa714fe4bb78",
+   "name": "Rofflaschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-adcc082d-3075-41f2-bb1c-94a4246cb4a2",
+   "name": "Bernina Express",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-ab9ba203-0350-429c-b467-89db783b2a42",
+   "name": "Rheinschlucht (Ruinaulta)",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-aaaeb2c7-ac65-487c-89dd-7deabe26147d",
+   "name": "Gletscherschlucht Grindelwald",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a9d49de9-f537-43ba-b43c-b432d76563cd",
+   "name": "Durnand-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a8a66feb-498f-4cc9-9306-d16a454bb993",
+   "name": "Gondoschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a75495a4-1726-449c-b2aa-a77bff676978",
+   "name": "Zuschauerterrasse Flughafen Zürich",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a742b599-5d5a-4f2c-8784-4685770a2acd",
+   "name": "Crans-Montana Snow Island",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a4c80fde-4dd3-49eb-a1b9-30d4976582a8",
+   "name": "Leukerbad Therme",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a4b01413-05f1-4105-b80e-05abec7b08f8",
+   "name": "Seebad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a46ad5dd-d3fb-4968-934f-c08a338d2422",
+   "name": "Tamina Therme – Thermalbad Bad Ragaz",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a3783ab8-95b1-4e18-9335-dc39377e1453",
+   "name": "Gondelbahn Kandersteg – Oeschinensee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a30e17ce-d88e-4d78-a10d-8762ce3db7db",
+   "name": "Jaunbachschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a19ae535-79c3-4f38-8b75-c787de9589bb",
+   "name": "Rellerli - Der Sonnenberg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a125b0c3-5074-410c-b19b-0667741186fa",
+   "name": "Weinbergspaziergänge im Kanton Waadt",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-a025a671-f46f-40eb-8a61-fbe3142a88c5",
+   "name": "Säntis Schwebebahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-9d07035a-3d16-4cce-8e5c-f0631dd6ca48",
+   "name": "Rodelbahn Schwarzsee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-998499c0-f8f7-47ba-bc9a-27dd23bfa769",
+   "name": "Feeblitz Rodel-Bobbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-97da291b-7bb3-4cac-81c4-677c07245c2d",
+   "name": "Wo Kinder für eine steile Skikarriere üben",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-97b9a73e-2dc0-4e58-825c-eca8ddaaaa12",
+   "name": "Reblehrpfad Bielersee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-97072bf0-4167-47aa-9f51-39e919f28dd4",
+   "name": "Über die Hängebrücke Carasc",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-96f68ff5-5438-48a4-baca-ce6a8f469dfd",
+   "name": "Weinbau-Weg Sargans-Mels",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-96d48621-3195-4bdb-a0ea-6ebc7a581d2e",
+   "name": "Schloss Schadau",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-96c82d58-6f55-494b-bb1a-01374cef64f3",
+   "name": "Solarbob",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-96432f81-c1ee-45f2-bf59-db4374ffee6a",
+   "name": "Standseilbahn Monte Brè",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-94ef9cb7-926e-4e82-afab-6d3a6427943a",
+   "name": "Plaine Morte - Gletscherplateau",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-94b6ac3e-a604-4c5d-bd33-747f7355d11c",
+   "name": "Schifffahrt Greifensee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-937dea16-b5d0-4c76-a3b9-53582a41672b",
+   "name": "Massaschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-930bb5d1-d8f2-4316-8dc6-f4d4a124b179",
+   "name": "Das Berner Leben an der Aare",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-9295cfca-a9ba-4fd3-ba2f-f82060adac94",
+   "name": "Wallbachschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-9190dc98-31cb-4982-a1cb-ae073dafadc4",
+   "name": "Dailley-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-9040f88e-52a7-4d63-a385-213fadabe3cd",
+   "name": "Zwerg Riggli erklärt, wie Energie entsteht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-8afcc469-be12-4605-a471-a1863eeeb0e1",
+   "name": "Schlittelstrecke Atzmännig",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-8abeee32-06b8-4d0a-a233-fad94e51e3f4",
+   "name": "Adventure Park am Rheinfall",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-89bbf1b3-1e5e-4d4b-a85b-d813e6027b8c",
+   "name": "Monte Lema",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-88cce4a4-f0f0-4e1c-8916-95d708cd1b9f",
+   "name": "«Stuckli Run», die Sommerrodelbahn auf dem Hochstuckli",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-87dc1192-87f2-4303-83bb-8d0fcd2a8269",
+   "name": "Zauberwald",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-86fda504-048a-479f-8536-ba19b339b3ed",
+   "name": "Aqua Allalin",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-863ef276-5a43-495d-a65d-f98554f3fd67",
+   "name": "Ruine Neu-Falkenstein",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-85d3d99c-160a-457f-b8df-131fcc2df41f",
+   "name": "Erlebnispfad Spiezer Rebberg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-84387b43-ba88-4d10-876a-ac723657dc18",
+   "name": "Erlebnispark Schongiland",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-83d3f24c-83e6-4083-a91f-22698825e6c3",
+   "name": "Schloss Leuk",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-829b931e-6c5f-4f70-bdaa-3437870b0c68",
+   "name": "Bergbahnen auf den Pizol",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-828087af-42c3-4757-9c67-b292aa5f1c0e",
+   "name": "Trottikick",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-81cdb989-6689-4326-b86a-635f0456928c",
+   "name": "Eichhörnliweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-8151e91b-38f3-4768-a345-c3d0447febeb",
+   "name": "Gletscherschlucht Rosenlaui",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-811d90ce-8440-4f3c-8c44-f0a6afebc1e9",
+   "name": "Schlittelweg Männlichen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-7e82dd32-83af-4659-8ebf-2ba774572b33",
+   "name": "Kinderschneeland Le Lavioz",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-7d7930b6-7eb9-40db-bd0e-52b36ca1f4bc",
+   "name": "Aare Schlauchboot und Kanufahrt (Aareböötle)",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-7cc70981-137e-49cf-9020-16bf883300c0",
+   "name": "Thermalquellen-Steg – Dalaschlucht Leukerbad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-7b798d36-c9a5-44b0-9686-142fd6f8e4e4",
+   "name": "Schweizer Schriftstellerweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-7a5d855f-aaa1-42f9-9dd0-6df70a9b2f66",
+   "name": "Löntschtobel",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-77b43ddb-af20-425e-9ff6-922d676d9ca7",
+   "name": "Panoramaweg Nendaz",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-76420e05-d6b7-4015-a491-ac9caa59c6d3",
+   "name": "Das Steinbockparadies",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-756a65fe-cca3-486c-9e46-e55276823c56",
+   "name": "Sommerrodelbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-71a7834b-268b-448e-81aa-edd253699b07",
+   "name": "Harderbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-7167e1a3-6b31-4dbb-ab48-812cf146334a",
+   "name": "Allalin",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-70c4dc16-2774-4583-8c8e-4c5cad5e6c25",
+   "name": "Zürcher Museums-Bahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6f938322-cd20-4ef0-b796-f72c2fc10cf5",
+   "name": "Ein einmaliges Erlebnis!",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6d92beeb-2c99-4e95-9490-212e1a70998b",
+   "name": "Abenteuerpfad Senda Celesta",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6c72357e-ddfa-4f87-a4bd-3c1fbb80af7e",
+   "name": "Alpleben - Der aussichtsreiche Themenweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6c2d42e5-a9eb-4823-b48f-2cf5f616d558",
+   "name": "Grand Resort Bad Ragaz",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6b977943-471b-469e-9a73-d108c363e9e0",
+   "name": "Altstadtperlen entdecken",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6a9dc161-a8be-4772-be54-6e7918861bad",
+   "name": "Zu Besuch beim Geissenpeter und seinen vielen Geissen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-68044ee3-5acf-4e85-8dbf-e1a951b3f680",
+   "name": "Signal de Bougy Abenteuerpark",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-67e76a4d-2733-4d32-9aa9-d1d16152691b",
+   "name": "Bellavita Erlebnisbad und Spa",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-63965c3f-fba1-4f6c-9188-2e2397be67e4",
+   "name": "Untersee & Rhein Schifffahrt",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-633e0cd3-24d4-4755-b6dd-4d2506fb747d",
+   "name": "Les Bains de Saillon – Thermalbad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-62e4f4b4-14df-4c39-bb92-e5b96647d501",
+   "name": "Bogn Sedrun – Aqua, Wellness & Spa",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-624fa433-08b4-416b-a116-a0e3e6b8fb03",
+   "name": "Weisshorn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-6133bef3-d8b3-4cef-a06b-508381920dec",
+   "name": "Rheinfähren",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-60e3c0cc-daf8-4150-8fee-dbdbd08bc2b1",
+   "name": "Perimuks Abenteuer",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-60471070-89c7-465e-8d8c-b4995f930af9",
+   "name": "Schloss Haldenstein",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5f89d3e7-0d6d-43e6-b877-eff2ab27a4ae",
+   "name": "Nozon-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5e05ee89-0ab1-454a-b549-678c7b29fb33",
+   "name": "Swiss Snow Kids Village",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5db6fe70-1590-4a94-865b-069a08bb8b53",
+   "name": "Weinwanderungen Mendrisiotto",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5bf9ed89-d9ae-45cd-ba8f-f40a854ab20a",
+   "name": "Zugersee Schifffahrt",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5a8ec7b8-2693-47d7-8f39-a940f2cd0c98",
+   "name": "Gogwärgiweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5a65277b-8144-4406-9949-4c2bd4e85224",
+   "name": "Bella Tola",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-58e2cf2e-77b4-4a3c-a6e8-0f7502d741eb",
+   "name": "Rolling Rock Skate- & Sportcenter",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5824aa74-cc80-41d6-8b5e-d11acf22aac7",
+   "name": "Chluse-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-57caaa28-181c-415d-835b-e43fbd78997b",
+   "name": "Swiss Snow Kids Village",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-566e36b7-a989-4fdd-9083-2dcefc20f960",
+   "name": "Giessbachbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-55983c59-389d-4a76-a0cc-03476167b49b",
+   "name": "Linthschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5590c06d-6448-4d0c-9445-00245cbca141",
+   "name": "Tüfelsschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-54e1be57-e8c2-4d52-bfd3-09e36665abf4",
+   "name": "SnowPark Flumserberg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-5243457d-3d31-4928-b7f1-d9e9387627d6",
+   "name": "Chuenisbärgli",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-50fdabf1-0764-4fa9-ad1e-104a097f17d8",
+   "name": "Funiculaire Freiburg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-50d88568-c542-49e5-8995-bef4c6486a60",
+   "name": "VerticAlp Emosson – Bahnen und Stausee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-50496b40-28dd-487c-a525-394e4cf1a83e",
+   "name": "Am Strand von Yvonand",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4ff8f19d-3dba-4025-b9ff-bf2bd60613f1",
+   "name": "Stockhornbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4eac8c23-64f0-4b72-9a57-e62dcd6fbf55",
+   "name": "Tropfsteinhöhle – unterirdischer Fluss",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4e6355fa-f9fc-40bf-860f-3a7a0a8fa7c3",
+   "name": "Freiburger Stadtbefestigung",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4db233cc-271b-44fe-b225-9ebd93c406ff",
+   "name": "Gondelbahn Grindelwald – Männlichen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4d3830ad-4d68-4ccf-a55a-67134e819da2",
+   "name": "Erlebniswelt Seeteufel, Studen BE",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4d1b0995-aced-45bf-911d-a10afa91ed42",
+   "name": "Abteikirche aus dem 11. Jahrhundert",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4c27f77a-e72f-4bd5-9cec-b6496dbd7d51",
+   "name": "Seilpark Pradaschier",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-49602be9-d6aa-4ddc-9af4-ba681d228b3a",
+   "name": "Wellness- und Erlebnisbad “eau-là-là”",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4915b306-95c6-4f0d-b38f-3b4f251736b7",
+   "name": "Luftseilbahn Wengen – Männlichen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-48a61810-2c4e-472d-81d1-0c8b55027c54",
+   "name": "Naturstrandbad Burgseewli",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-463e709e-32b1-4fc8-a843-b9de0326c654",
+   "name": "Solbad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-447804ab-4c3f-4f20-81a6-a7cb0b285598",
+   "name": "Engstligenfälle",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-44608542-01cf-43d0-b4c0-7aaa55bd4d57",
+   "name": "Römisch-Irische Nächte  in der Walliser Alpentherme",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-4277f766-335d-4cc6-a02c-a015afc1f26e",
+   "name": "Schinschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-42168936-78d5-420b-93b9-7e409d0dd02b",
+   "name": "Parc Pré Vert",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-414352fd-655e-4a57-a59b-38d115b71892",
+   "name": "Luftseilbahn Salève",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-3f64105a-a916-413a-8fac-239ba7ddaa79",
+   "name": "Riesen-Rodelbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-3f0861ef-29fb-4606-b352-280aa972271a",
+   "name": "Badeinseln Lorelei im Reussdelta",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-3d3e6350-29e9-4073-bdf9-be1a644a7000",
+   "name": "Polybahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-3d0a5460-8ac7-4518-8452-e01fda84ad6b",
+   "name": "Murmeltier- und Steinwildexkursion",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-3b55602c-f60f-4274-8400-67bac77564de",
+   "name": "Stadtrundgang: Türme, Tore, Mauern",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-38f09349-16c3-47e8-a4fa-029d25be3fa3",
+   "name": "Mineralbad & Spa Samedan",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-38a10e53-d9f9-4441-abe4-52f71cc159a4",
+   "name": "Altnauer Apfelweg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-36cea74f-6bb6-4315-8c96-a0d235670f07",
+   "name": "Sonderausstellung «Spiegeleien»",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-36829536-852a-4392-82eb-ee35b6160770",
+   "name": "Firstbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-35cb5878-13b9-43ef-a4a9-a6f9b088ac67",
+   "name": "Breggia-Schluchten",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-33cbb434-f39c-499e-a032-0ba1383770b0",
+   "name": "Zoo La Garenne",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-33adbf7c-51db-438e-950e-2b369d0f3bca",
+   "name": "Schloss Chenaux",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-332787d8-1748-49ed-91e5-21dd81d63517",
+   "name": "Trientschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-32b5731b-71fc-4757-b291-923181713e94",
+   "name": "Aquamarin Erlebnisbad",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2f7cfdb6-eb25-4ade-967d-c4fb4fa3cf03",
+   "name": "Alpamare – Wasserpark",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2ecf3336-a2a3-4793-8afc-57c952b997cc",
+   "name": "Schifffahrtsgesellschaft Basel",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2de3a281-f2da-4078-8eef-0c029d25f101",
+   "name": "Pichoux-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2dbabdde-e4f2-4b5e-8e95-54dcef39ef5b",
+   "name": "Eichhörnli von Hand füttern",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2c7f6a4e-82e4-4343-8102-cba9594d89ca",
+   "name": "Familienbad Zernez",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2c118253-a5f7-408e-94b4-031c68ffdd3f",
+   "name": "Silvretta-Arena-Doppelstockbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2b248be5-9848-4beb-ac80-6241ad78ff8f",
+   "name": "Grande Cariçaie und Champ-Pittet",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-29f47c5a-6d43-46b5-ae2e-80e08c1e1b5d",
+   "name": "Melchaaschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-29ce6850-7a20-43dc-8ff0-4fbe47804c38",
+   "name": "Schynige Platte-Bahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-2694e45a-7325-4989-b674-33085408860a",
+   "name": "Wassersportmekka Murtensee",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-26759620-9277-49e3-91a0-0f83c1c6671a",
+   "name": "Bergbahnfahrt auf den Pilatus",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-248c8593-e36c-4f77-b6de-14a283bf9f74",
+   "name": "Limmatschiff",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-23eb6ceb-d273-4d19-ae96-e33ab188fa6d",
+   "name": "Engelberg-Titlis - First ski experience",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-21ffe6c4-d977-439d-8335-d0b509639c29",
+   "name": "Snowli-Arena Wildhaus",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-214427a9-a11a-4849-b0b7-ca269cb20fb8",
+   "name": "Ovaverva Hallenbad, Spa & Sportzentrum",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-20a2c244-b014-40a7-b6b1-68bde5551f42",
+   "name": "Mouettes",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-20047b33-392d-468e-b4c4-3de8b4a7770f",
+   "name": "Bison-Ranch",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1ff1ab04-ab5f-46ea-83a7-26f703c1be41",
+   "name": "Chaumont",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1e4e5efd-8335-4637-8a4b-f3d13729f3ea",
+   "name": "Illgraben",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1caedcfc-4530-421c-a9ab-7af7eb839cdc",
+   "name": "Schloss Hegi",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1ca23dd4-8bf5-4266-adf9-6e3bf2988c6d",
+   "name": "Gemmipass",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1be40938-a1ba-40ae-8ff5-daae8a5a2d51",
+   "name": " Reb- / Kulturlehrpfad Remigen",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1b7cb67d-8b87-4f44-82fa-0228d275a076",
+   "name": "Sense- und Schwarzwassergraben",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1a560721-c1d5-456e-b555-5f7a2fcd4137",
+   "name": "BEO-Funpark",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-17bb58d2-f130-431a-a48d-11ab9ee291d9",
+   "name": "Kronberg Bobbahn",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1660a494-36c6-44ba-9800-033fef9e2475",
+   "name": "Sommer-Rodelbahn auf dem Brunni",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-153f7ea2-cc1f-4c89-b424-d46053e4e8fb",
+   "name": "Alpbachschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-14bfa287-d6ca-4b26-a8c5-967f6099c45f",
+   "name": "Walensee Schifffahrt –  den Schweizer Fjord erleben ",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-130ec76f-beea-4297-87e7-8e63be6818d2",
+   "name": "Ein Strand im Zentrum von Genf",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-10cbd92d-94df-464f-8a61-57fb122a16da",
+   "name": "Sulwald",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-10bef844-e2b4-4bec-8f06-63a5363b4985",
+   "name": "Ruine Belfort",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-10aa78cd-fbc3-45ec-ab9c-ec338ce89621",
+   "name": "Standseilbahn Ritom",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-1030f299-b103-4111-9d64-a586416ed965",
+   "name": "Bergbahnfahrt auf die Rigi",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0fe0dbf7-b2c1-4577-b1b7-5ab96ecba570",
+   "name": "Standseilbahn Corviglia & Luftseilbahn Piz Nair",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0f81fd81-920b-467f-95b3-2c33e22ccdb0",
+   "name": "Gletschi-Programm",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0f3c29b5-7852-4d38-8530-4256a183921d",
+   "name": "Rodelbahn Pradaschier",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0d7cbd19-cc0b-4a07-8d71-c33f622a639e",
+   "name": "Luftseilbahn-Erlebnis für Gross und Klein",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0d057850-e7a0-4186-a06f-be58987f2e57",
+   "name": "Skischule inklusive",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0c20415c-f49f-4bc9-9ee7-39bd8d060cf9",
+   "name": "Tête-Noire-Schlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0be9180e-28fe-4702-b76e-95fe6817be85",
+   "name": "Berglistüber",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0bdf12ee-1de2-4edb-9b3f-7b50391e7b11",
+   "name": "Mont Fort",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-07eb7a68-c68b-4fb6-9dad-79695964f4a4",
+   "name": "Termali Salini & Spa",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-07d469c8-c6e1-4527-a43f-fb9acf612e06",
+   "name": "Les Bains de la Gruyère",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-06e8b5ac-0184-4680-a0ef-2e2b5bbfda50",
+   "name": "Sommerrodelbahn Pfingstegg",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-04a7afde-ad55-4d6a-b4b6-4ec65565f675",
+   "name": "Panoramabrücke Sigriswil",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-03a943f4-804e-40d1-8be8-abc0d5e6bb1e",
+   "name": "Twingischlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-038c431a-9088-434a-970f-7bafba1d322b",
+   "name": "Reblehrpfad Vully",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-0388637d-8643-4f59-a811-5a28d5b9537e",
+   "name": "Wolfsschlucht",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-033120e2-ecea-4011-99f0-cf09acea6328",
+   "name": "Habsburger Weg – Auf den Spuren der Habsburger wandern",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-015eaaf3-a1df-4d84-afd3-b3b3d7334595",
+   "name": "Luftseilbahn Diavolezza",
+   "source": "myswitzerland"
+  },
+  {
+   "id": "mys-011a09bc-5706-4f34-b9fb-a228fb99ad7f",
+   "name": "Bergbahn Muottas Muragl",
+   "source": "myswitzerland"
+  }
+ ],
  "changed": [],
  "removed": [
   {
@@ -60,6 +1331,162 @@
    "name": "Parcogiochi Parco Ciani",
    "source": "osm-playgrounds",
    "reason": "wie spiel-ciani"
+  },
+  {
+   "id": "mys-fff92c7b-0525-46b4-8e04-fbf9a62abf5b",
+   "name": "Schöllenenschlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-schoellenen"
+  },
+  {
+   "id": "mys-fabb294b-e5ef-47c0-9c97-071592bde49a",
+   "name": "Areuse-Schlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-gorges-areuse"
+  },
+  {
+   "id": "mys-f340b829-6968-4656-b5c6-eb1811df8463",
+   "name": "Rundweg Stanserhorn",
+   "source": "myswitzerland",
+   "reason": "wie tip-stanserhorn"
+  },
+  {
+   "id": "mys-f173a9a2-c0ab-4c05-a323-dedbc0df747c",
+   "name": "Aquaparc – Wasserspass",
+   "source": "myswitzerland",
+   "reason": "wie tip-aquaparc"
+  },
+  {
+   "id": "mys-f009e0f8-d720-43af-88a1-136b68438427",
+   "name": "Festung Munot",
+   "source": "myswitzerland",
+   "reason": "wie tip-munot"
+  },
+  {
+   "id": "mys-e7d5fd27-c6f8-4c9b-936b-987d9330206f",
+   "name": "Höllgrotten",
+   "source": "myswitzerland",
+   "reason": "wie tip-hoellgrotten-baar"
+  },
+  {
+   "id": "mys-e39793ce-e0c3-40e1-b5d6-56f292d01a5b",
+   "name": "San Salvatore – Hausberg von Lugano",
+   "source": "myswitzerland",
+   "reason": "wie tip-san-salvatore"
+  },
+  {
+   "id": "mys-dae395b6-fd9f-4f70-aa40-73a81d9f09dc",
+   "name": "Gornerschlucht ",
+   "source": "myswitzerland",
+   "reason": "wie tip-gornerschlucht"
+  },
+  {
+   "id": "mys-d85853c0-9f3d-4f62-8689-85a827cd0e14",
+   "name": "Burgruine Mesocco",
+   "source": "myswitzerland",
+   "reason": "wie tip-castello-mesocco"
+  },
+  {
+   "id": "mys-d49106db-90dd-4b60-855d-05d5793237aa",
+   "name": "Bernaqua – Erlebnisbad & Spa im Westside",
+   "source": "myswitzerland",
+   "reason": "wie tip-bernaqua"
+  },
+  {
+   "id": "mys-d2ff2043-834b-4808-a1dd-e696361f4d79",
+   "name": "Moléson – Ausflugsberg in den Freiburger Voralpen",
+   "source": "myswitzerland",
+   "reason": "wie tip-moleson"
+  },
+  {
+   "id": "mys-cd3c06ff-83b7-445e-9948-0e9f36aaa452",
+   "name": "Lido Locarno",
+   "source": "myswitzerland",
+   "reason": "wie tip-lido-locarno"
+  },
+  {
+   "id": "mys-c7c7282c-3150-4867-bc97-f3adcea55107",
+   "name": "Taminaschlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-taminaschlucht"
+  },
+  {
+   "id": "mys-c758b921-2e0b-48f8-b4db-04ba586b075d",
+   "name": "St. Beatus-Höhlen ",
+   "source": "myswitzerland",
+   "reason": "wie tip-st-beatus"
+  },
+  {
+   "id": "mys-c303f9ea-a74f-4f94-b360-09d5fa43cdd0",
+   "name": "Sommer-Rodelbahn Wirzweli",
+   "source": "myswitzerland",
+   "reason": "wie tip-wirzweli"
+  },
+  {
+   "id": "mys-a8ce875f-3849-492b-826c-0d360430e770",
+   "name": "Luftseilbahn Wasserauen – Ebenalp",
+   "source": "myswitzerland",
+   "reason": "wie tip-ebenalp-wildkirchli"
+  },
+  {
+   "id": "mys-a80ea38a-e97a-4621-bdff-e924b6156870",
+   "name": "Das Kambly Erlebnis",
+   "source": "myswitzerland",
+   "reason": "wie tip-kambly"
+  },
+  {
+   "id": "mys-7fac93ae-800d-4d42-aa91-758b050505ce",
+   "name": "Säntispark – Erlebnisbad",
+   "source": "myswitzerland",
+   "reason": "wie tip-saentispark"
+  },
+  {
+   "id": "mys-7840a02c-91c4-4fe7-85e3-7132312dc527",
+   "name": "Gurten – Hausberg von Bern",
+   "source": "myswitzerland",
+   "reason": "wie tip-gurten"
+  },
+  {
+   "id": "mys-712b965b-76ae-4917-8f01-a6f6e4ee0ad4",
+   "name": "Wasserfallen",
+   "source": "myswitzerland",
+   "reason": "wie tip-wasserfallen-trotti"
+  },
+  {
+   "id": "mys-62713af5-1e0f-4502-861c-1b96127c5851",
+   "name": "Splash & Spa Tamaro",
+   "source": "myswitzerland",
+   "reason": "wie tip-splash-spa-tamaro"
+  },
+  {
+   "id": "mys-5728756d-3080-4d50-ab44-96bee9302599",
+   "name": "Sommer-Rodelbahn auf Fräkmüntegg",
+   "source": "myswitzerland",
+   "reason": "wie tip-fraekmuentegg"
+  },
+  {
+   "id": "mys-46848fa7-7f91-460a-93bc-f7816834737a",
+   "name": "Falknerei – Falconeria Locarno",
+   "source": "myswitzerland",
+   "reason": "wie tip-falconeria-locarno"
+  },
+  {
+   "id": "mys-35dfde26-ca49-4680-a032-460f19299c7a",
+   "name": "CabriO Stanserhorn",
+   "source": "myswitzerland",
+   "reason": "wie tip-stanserhorn"
+  },
+  {
+   "id": "mys-3199ca99-5081-43dc-9672-7ce633279bd7",
+   "name": "Viamala-Schlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-viamala"
+  },
+  {
+   "id": "mys-29472b68-d110-4540-be4e-7102f3d04031",
+   "name": "AQUATIS Aquarium-Vivarium Lausanne",
+   "source": "myswitzerland",
+   "reason": "wie tip-aquatis"
   }
  ],
  "sources": [
@@ -71,6 +1498,21 @@
   {
    "name": "myswitzerland",
    "status": "übersprungen: MYSWITZERLAND_API_KEY fehlt"
+  },
+  {
+   "name": "myswitzerland",
+   "status": "ok",
+   "count": 280
+  }
+ ],
+ "runs": [
+  {
+   "date": "2026-12-10",
+   "total": 2608
+  },
+  {
+   "date": "2026-12-10",
+   "total": 2862
   }
  ]
 }
