@@ -16,7 +16,9 @@ const STOP = new Set(
   (
     'schweiz suisse svizzera swiss erlebnis erlebnisse park parks bahn bahnen garten museum musee museo schloss chateau castello ' +
     'spielplatz kinder family familie familien winter sommer abenteuer wasser berg berge rundweg weg trail tour tours ' +
-    'zentrum center centre grosse kleine hotel restaurant panorama berner zurcher basler luzerner genfer'
+    'zentrum center centre grosse kleine hotel restaurant panorama berner zurcher basler luzerner genfer ' +
+    'berggasthaus bergrestaurant gasthaus gasthof landgasthof camping campingplatz bibliothek bibliotheque biblioteca ' +
+    'ludothek ludotheque ludoteca jugendherberge auberge albergo ferienwohnung ferienhaus'
   ).split(' '),
 );
 const words = (s: string) => new Set(norm(s).split(' ').filter((w) => w.length >= 5 && !STOP.has(w)));
