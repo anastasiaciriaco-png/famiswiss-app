@@ -36,7 +36,9 @@ export function isDuplicate(a: Entry, b: Entry, common: Set<string> = new Set())
   const na = norm(a.name), nb = norm(b.name);
   if (d <= 400 && (na === nb || na.includes(nb) || nb.includes(na))) return true;
   const wb = words(b.name);
-  return [...words(a.name)].some((w) => wb.has(w) && !common.has(w) && !common.has(w.replace(/s$/, '')));
+  // A place name (the town of either entry) does not tell two places apart.
+  const place = new Set([...words(a.city ?? ''), ...words(b.city ?? '')]);
+  return [...words(a.name)].some((w) => wb.has(w) && !place.has(w) && !common.has(w) && !common.has(w.replace(/s$/, '')));
 }
 
 /** Words used in the names of three or more entries (mostly place names): not distinctive. */

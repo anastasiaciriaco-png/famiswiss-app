@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10T20:39:07.001Z",
+ "generatedAt": "2026-12-11T06:41:04.405Z",
  "week": "2026-W50",
  "counts": {
   "event": 248,
   "bibliothek": 71,
   "klinik": 160,
-  "unterkunft": 170,
+  "unterkunft": 171,
   "restaurant": 133,
   "museum": 139,
   "ski": 143,
@@ -106,7 +106,7 @@
   },
   {
    "canton": "GR",
-   "count": 254,
+   "count": 255,
    "bbox": [
     8.77327,
     46.2555,
