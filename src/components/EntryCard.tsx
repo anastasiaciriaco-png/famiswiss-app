@@ -25,7 +25,7 @@ export default function EntryCard({ e, km }: { e: Entry; km?: number }) {
           <div className="mb-1 flex flex-wrap gap-1.5 text-[12px] font-semibold">
             {isRunning(e) && <span className="rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
             {isNewThisWeek(e) && <span className="rounded bg-ink px-1.5 py-0.5 text-bg">{t('entry.new')}</span>}
-            <span className="py-0.5 text-mute">{e.subtype ? (SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`)) : t(`cat.${e.category}`)}</span>
+            <span className="py-0.5 text-mute">{e.subtype ? t(`sub.${e.subtype}`, { defaultValue: SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`) }) : t(`cat.${e.category}`)}</span>
           </div>
           <h3 className="text-[18px] font-semibold">{txt.name}</h3>
           <p className="mt-1 text-[14px] text-mute">

@@ -149,5 +149,12 @@
   "ludo": "ludoteca",
   "theme": "sentiero tematico",
   "handsOn": "interattivo"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Appartamento di vacanza",
+  "jugendherberge": "Ostello della gioventù",
+  "camping": "Campeggio",
+  "bauernhof": "Vacanze in fattoria"
  }
 }

@@ -149,5 +149,12 @@
   "ludo": "Ludothek",
   "theme": "Themenweg",
   "handsOn": "zum Mitmachen"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Ferienwohnung",
+  "jugendherberge": "Jugendherberge",
+  "camping": "Camping",
+  "bauernhof": "Ferien auf dem Bauernhof"
  }
 }

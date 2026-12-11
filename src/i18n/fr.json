@@ -149,5 +149,12 @@
   "ludo": "ludothèque",
   "theme": "sentier à thème",
   "handsOn": "interactif"
+ },
+ "sub": {
+  "hotel": "Hôtel",
+  "ferienwohnung": "Appartement de vacances",
+  "jugendherberge": "Auberge de jeunesse",
+  "camping": "Camping",
+  "bauernhof": "Vacances à la ferme"
  }
 }
