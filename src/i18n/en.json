@@ -128,6 +128,40 @@
   "lift": "Lift",
   "bookingFamily": "Family room"
  },
+ "sosn": {
+  "144": {
+   "label": "Ambulance",
+   "detail": "Medical emergency, accident, unconsciousness"
+  },
+  "117": {
+   "label": "Police",
+   "detail": "Danger, violence, crime, road accident"
+  },
+  "118": {
+   "label": "Fire brigade",
+   "detail": "Fire, smoke, people trapped"
+  },
+  "112": {
+   "label": "European emergency number",
+   "detail": "Police alarm centre. Also works with a foreign SIM card or prepaid without credit"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Air rescue, e.g. in the mountains. From abroad: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Poisoning, swallowed products or plants, around the clock"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Counselling for children and young people, available any time"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Someone to talk to in difficult situations, anonymous. 20 to 70 centimes per call"
+  }
+ },
  "fam": {
   "row": "Families",
   "ja": "family-friendly",

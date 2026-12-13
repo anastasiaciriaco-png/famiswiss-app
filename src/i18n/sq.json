@@ -128,6 +128,40 @@
   "lift": "Ashensor",
   "bookingFamily": "Dhomë familjare"
  },
+ "sosn": {
+  "144": {
+   "label": "Ambulanca",
+   "detail": "Urgjencë mjekësore, aksident, humbje ndjenjash"
+  },
+  "117": {
+   "label": "Policia",
+   "detail": "Rrezik, dhunë, krim, aksident rrugor"
+  },
+  "118": {
+   "label": "Zjarrfikësit",
+   "detail": "Zjarr, tym, njerëz të bllokuar"
+  },
+  "112": {
+   "label": "Numri evropian i urgjencës",
+   "detail": "Qendra e alarmit të policisë. Funksionon edhe me kartë SIM të huaj ose me parapagim pa kredit"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Shpëtim ajror, p.sh. në mal. Nga jashtë vendit: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Helmim, produkte ose bimë të gëlltitura, gjatë gjithë kohës"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Këshillim për fëmijë dhe të rinj, në çdo kohë"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Bisedë në situata të vështira, anonime. 20 deri në 70 centime për bisedë"
+  }
+ },
  "fam": {
   "row": "Familje",
   "ja": "i përshtatshëm për familje",

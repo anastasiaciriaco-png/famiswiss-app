@@ -128,6 +128,40 @@
   "lift": "Ascenseur",
   "bookingFamily": "Chambre familiale"
  },
+ "sosn": {
+  "144": {
+   "label": "Ambulance",
+   "detail": "Urgence médicale, accident, perte de connaissance"
+  },
+  "117": {
+   "label": "Police",
+   "detail": "Danger, violence, crime, accident de la route"
+  },
+  "118": {
+   "label": "Pompiers",
+   "detail": "Incendie, fumée, personnes bloquées"
+  },
+  "112": {
+   "label": "Numéro d’urgence européen",
+   "detail": "Centrale d’alarme de la police. Fonctionne aussi avec une carte SIM étrangère ou une carte prépayée sans crédit"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Sauvetage aérien, p. ex. en montagne. Depuis l’étranger : +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Intoxication, produits ou plantes avalés, 24 h sur 24"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Conseil pour enfants et jeunes, joignable à tout moment"
+  },
+  "143": {
+   "label": "La Main Tendue",
+   "detail": "Écoute dans les situations difficiles, anonyme. 20 à 70 centimes par appel"
+  }
+ },
  "fam": {
   "row": "Familles",
   "ja": "adapté aux familles",
