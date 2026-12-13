@@ -39,3 +39,20 @@ describe('translations', () => {
     it(`${file} has every German key`, () => expect([...de].filter((k) => !keys(data).has(k))).toEqual([]));
   }
 });
+
+describe('SOS translations', () => {
+  const files = import.meta.glob<{ sosn: Record<string, { label: string; detail: string }> }>('../i18n/*.json', { eager: true, import: 'default' });
+  for (const [file, data] of Object.entries(files)) {
+    it(`${file} matches the German SOS facts`, () => {
+      expect(Object.keys(data.sosn).sort()).toEqual(SOS_NUMBERS.map((n) => n.number).sort());
+      // Numbers and prices must survive translation unchanged.
+      expect(data.sosn['1414'].detail.replace(/[\u2066\u2069\u200e]/g, '').replace(/\u00a0/g, ' ')).toContain('+41 333 333 333');
+      expect(data.sosn['143'].detail).toMatch(/20\D+70/);
+      for (const v of Object.values(data.sosn)) expect(v.label.length * v.detail.length).toBeGreaterThan(0);
+    });
+  }
+  it('German SOS texts equal sos.ts', () => {
+    const de = files['../i18n/de.json'].sosn;
+    for (const n of SOS_NUMBERS) expect(de[n.number]).toEqual({ label: n.label, detail: n.detail });
+  });
+});

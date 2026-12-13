@@ -127,5 +127,39 @@
   "water": "Agua",
   "lift": "Ascensor",
   "bookingFamily": "Habitación familiar"
+ },
+ "sosn": {
+  "144": {
+   "label": "Ambulancia",
+   "detail": "Emergencia médica, accidente, pérdida de conocimiento"
+  },
+  "117": {
+   "label": "Policía",
+   "detail": "Peligro, violencia, delito, accidente de tráfico"
+  },
+  "118": {
+   "label": "Bomberos",
+   "detail": "Incendio, humo, personas atrapadas"
+  },
+  "112": {
+   "label": "Número de emergencia europeo",
+   "detail": "Central de alarma de la policía. Funciona también con SIM extranjera o prepago sin saldo"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Rescate aéreo, p. ej. en la montaña. Desde el extranjero: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Intoxicación, productos o plantas ingeridos, las 24 horas"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Asesoramiento para niños y jóvenes, disponible siempre"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Conversación en situaciones difíciles, anónima. De 20 a 70 céntimos por llamada"
+  }
  }
 }

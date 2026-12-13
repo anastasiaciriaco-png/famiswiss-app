@@ -127,5 +127,39 @@
   "water": "Aua",
   "lift": "Lift",
   "bookingFamily": "Stanza da famiglia"
+ },
+ "sosn": {
+  "144": {
+   "label": "Ambulanza",
+   "detail": "Urgenza medicinala, accident, perdita da la conscienza"
+  },
+  "117": {
+   "label": "Polizia",
+   "detail": "Privel, violenza, crim, accident sin via"
+  },
+  "118": {
+   "label": "Pumpiers",
+   "detail": "Incendi, fim, persunas serradas en"
+  },
+  "112": {
+   "label": "Clom d’urgenza europeic",
+   "detail": "Centrala d’alarm da la polizia. Funcziuna er cun SIM estra u prepaid senza credit"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Salvament aviatic, p.ex. en las muntognas. Da l’exteriur: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Intoxicaziun, products u plantas travugliads, di e notg"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Cussegliaziun per uffants e giuvenils, adina cuntanschibel"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Discurs en situaziuns difficilas, anonim. 20 fin 70 raps per discurs"
+  }
  }
 }

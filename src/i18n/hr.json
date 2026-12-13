@@ -128,5 +128,39 @@
   "water": "Voda",
   "lift": "Dizalo",
   "bookingFamily": "Obiteljska soba"
+ },
+ "sosn": {
+  "144": {
+   "label": "Hitna pomoć",
+   "detail": "Medicinski hitni slučaj, nesreća, gubitak svijesti"
+  },
+  "117": {
+   "label": "Policija",
+   "detail": "Opasnost, nasilje, kazneno djelo, prometna nesreća"
+  },
+  "118": {
+   "label": "Vatrogasci",
+   "detail": "Požar, dim, zarobljene osobe"
+  },
+  "112": {
+   "label": "Europski broj za hitne slučajeve",
+   "detail": "Policijski centar za uzbunu. Radi i sa stranom SIM karticom ili prepaid bez kredita"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Spašavanje iz zraka, npr. u planinama. Iz inozemstva: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Trovanje, progutana sredstva ili biljke, 24 sata"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Savjetovanje za djecu i mlade, dostupno uvijek"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Razgovor u teškim situacijama, anonimno. 20 do 70 rappena po razgovoru"
+  }
  }
 }

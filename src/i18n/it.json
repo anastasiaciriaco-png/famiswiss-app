@@ -127,5 +127,39 @@
   "water": "Acqua",
   "lift": "Ascensore",
   "bookingFamily": "Camera familiare"
+ },
+ "sosn": {
+  "144": {
+   "label": "Ambulanza",
+   "detail": "Emergenza medica, incidente, perdita di coscienza"
+  },
+  "117": {
+   "label": "Polizia",
+   "detail": "Pericolo, violenza, reati, incidente stradale"
+  },
+  "118": {
+   "label": "Pompieri",
+   "detail": "Incendio, fumo, persone bloccate"
+  },
+  "112": {
+   "label": "Numero d’emergenza europeo",
+   "detail": "Centrale d’allarme della polizia. Funziona anche con SIM estera o prepagata senza credito"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Soccorso aereo, p. es. in montagna. Dall’estero: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Avvelenamento, prodotti o piante ingeriti, 24 ore su 24"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Consulenza per bambini e giovani, raggiungibile in ogni momento"
+  },
+  "143": {
+   "label": "Telefono Amico",
+   "detail": "Ascolto nelle situazioni difficili, anonimo. Da 20 a 70 centesimi per chiamata"
+  }
  }
 }
