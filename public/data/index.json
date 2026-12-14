@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-10T05:00:00.000Z",
- "week": "2026-W50",
+ "generatedAt": "2026-12-14T05:00:00.000Z",
+ "week": "2026-W51",
  "counts": {
-  "event": 248,
+  "event": 211,
   "bibliothek": 67,
   "klinik": 160,
   "unterkunft": 127,
   "museum": 136,
-  "spielplatz": 1466,
+  "ausflug": 400,
   "restaurant": 91,
   "ski": 113,
-  "wandern": 54,
-  "ausflug": 400
+  "spielplatz": 1470,
+  "wandern": 54
  },
  "cantons": [
   {
    "canton": "AG",
-   "count": 129,
+   "count": 128,
    "bbox": [
     7.7935,
     47.19262,
@@ -36,7 +36,7 @@
   },
   {
    "canton": "AR",
-   "count": 24,
+   "count": 23,
    "bbox": [
     9.23979,
     47.256,
@@ -46,7 +46,7 @@
   },
   {
    "canton": "BE",
-   "count": 347,
+   "count": 344,
    "bbox": [
     7.0924,
     46.387,
@@ -76,7 +76,7 @@
   },
   {
    "canton": "FR",
-   "count": 74,
+   "count": 73,
    "bbox": [
     6.846,
     46.50486,
@@ -86,7 +86,7 @@
   },
   {
    "canton": "GE",
-   "count": 77,
+   "count": 75,
    "bbox": [
     6.02,
     46.15428,
@@ -96,7 +96,7 @@
   },
   {
    "canton": "GL",
-   "count": 59,
+   "count": 58,
    "bbox": [
     8.97546,
     46.9085,
@@ -106,7 +106,7 @@
   },
   {
    "canton": "GR",
-   "count": 249,
+   "count": 240,
    "bbox": [
     8.77327,
     46.2555,
@@ -116,7 +116,7 @@
   },
   {
    "canton": "JU",
-   "count": 28,
+   "count": 27,
    "bbox": [
     6.9128,
     47.214,
@@ -126,7 +126,7 @@
   },
   {
    "canton": "LU",
-   "count": 114,
+   "count": 117,
    "bbox": [
     7.89,
     46.80539,
@@ -146,7 +146,7 @@
   },
   {
    "canton": "NW",
-   "count": 25,
+   "count": 24,
    "bbox": [
     8.264,
     46.79,
@@ -166,7 +166,7 @@
   },
   {
    "canton": "SG",
-   "count": 153,
+   "count": 151,
    "bbox": [
     8.81171,
     46.97851,
@@ -176,7 +176,7 @@
   },
   {
    "canton": "SH",
-   "count": 80,
+   "count": 78,
    "bbox": [
     8.45781,
     47.57547,
@@ -196,7 +196,7 @@
   },
   {
    "canton": "SZ",
-   "count": 72,
+   "count": 70,
    "bbox": [
     8.43754,
     46.968,
@@ -206,7 +206,7 @@
   },
   {
    "canton": "TG",
-   "count": 65,
+   "count": 63,
    "bbox": [
     8.75239,
     47.454,
@@ -216,7 +216,7 @@
   },
   {
    "canton": "TI",
-   "count": 141,
+   "count": 137,
    "bbox": [
     8.46583,
     45.8327,
@@ -226,7 +226,7 @@
   },
   {
    "canton": "UR",
-   "count": 29,
+   "count": 28,
    "bbox": [
     8.56073,
     46.63243,
@@ -246,7 +246,7 @@
   },
   {
    "canton": "VS",
-   "count": 171,
+   "count": 170,
    "bbox": [
     6.853,
     45.995,
@@ -256,7 +256,7 @@
   },
   {
    "canton": "ZG",
-   "count": 51,
+   "count": 49,
    "bbox": [
     8.42823,
     47.09985,

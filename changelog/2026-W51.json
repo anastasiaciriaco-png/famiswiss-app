@@ -1,0 +1,324 @@
+{
+ "week": "2026-W51",
+ "date": "2026-12-14",
+ "total": 2829,
+ "added": [
+  {
+   "id": "osm-n14395378292",
+   "name": "Eichhof West",
+   "source": "osm-playgrounds"
+  },
+  {
+   "id": "osm-w187769128",
+   "name": "Schappe",
+   "source": "osm-playgrounds"
+  },
+  {
+   "id": "osm-w1221703503",
+   "name": "Bellpark",
+   "source": "osm-playgrounds"
+  },
+  {
+   "id": "osm-w1593537582",
+   "name": "Im Gut",
+   "source": "osm-playgrounds"
+  },
+  {
+   "id": "osm-w1593963432",
+   "name": "Provisorium Sonnenbergstrasse",
+   "source": "osm-playgrounds"
+  }
+ ],
+ "changed": [
+  {
+   "id": "osm-w1088837107",
+   "name": "Spielplatz Paradiesgärtli",
+   "source": "osm-playgrounds"
+  }
+ ],
+ "removed": [
+  {
+   "id": "osm-n3042081526",
+   "name": "Im Gut",
+   "source": "osm-playgrounds",
+   "reason": "nicht mehr in der Quelle"
+  },
+  {
+   "id": "ag-boum-tschak",
+   "name": "Boum Tschak in der Bühne Aarau",
+   "source": "guidle.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ar-aladdin-casino-herisau-2026",
+   "name": "Aladdin und die Wunderlampe",
+   "source": "herisau.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "be-kinderdisco",
+   "name": "Kinderdisco im Weihnachtsstil",
+   "source": "eventfrog.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "be-kinderkonzert-colette-mathilda-biel-2026",
+   "name": "Kinderkonzert mit Colette et Mathilda",
+   "source": "oazis.app",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "be-la-tente-theatre-biotop-biel-2026",
+   "name": "La Tente",
+   "source": "oazis.app",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-adventsmarkt-weinfelden-2026",
+   "name": "Weinfelder Adventsmarkt",
+   "source": "myswitzerland.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-burghof-zug-2026",
+   "name": "Weihnachtsmarkt im Burghof Zug",
+   "source": "swissactivities.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-christchindlimaercht-schwyz-2026",
+   "name": "Christchindlimärcht Schwyz",
+   "source": "luzern.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-christkindlimarkt-altdorf-2026",
+   "name": "Altdorfer Christkindlimarkt",
+   "source": "myswitzerland.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-weihnachtsmarkt-freulerpalast-2026",
+   "name": "Weihnachtsmarkt im Garten des Freulerpalasts",
+   "source": "myswitzerland.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-weihnachtsmarkt-kreuzlingen-2026",
+   "name": "Kreuzlinger Weihnachtsmarkt",
+   "source": "guidle.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-weihnachtsmarkt-schaffhausen-2026",
+   "name": "Schaffhauser Weihnachtsmarkt",
+   "source": "swissactivities.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-wm-stans-2026",
+   "name": "Stanser Wiänachtsmärcht",
+   "source": "guidle.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "fr-mathilde-marionnettes-2026",
+   "name": "Mathilde",
+   "source": "fribourg.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ge-fete-escalade-2026",
+   "name": "Fête de l'Escalade",
+   "source": "geneve.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ge-variations-piano-polystyrene-2026",
+   "name": "Variations pour piano et polystyrène & Goupil et Kosmao",
+   "source": "oazis.app",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-buchstart-thusis",
+   "name": "Buchstart Thusis für die Kleinsten",
+   "source": "viamala.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-chur-eisdisco",
+   "name": "Eisdisco auf dem Eisfeld Quader",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-flims-advent",
+   "name": "Adventsmarkt im Waldhaus Flims",
+   "source": "suedostschweiz.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-kirchner-atelier",
+   "name": "Kinderatelier im Kirchner Museum",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-nordic-family-day",
+   "name": "Nordic Family Day",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-pontresina-miniwm",
+   "name": "Mini-Weihnachtsmarkt der Schulkinder",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-poschiavo-wm",
+   "name": "Weihnachtsmarkt Poschiavo",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-tschiertschen",
+   "name": "Adventsmarkt Tschiertschen",
+   "source": "swiss-markt.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-ursli-landquart",
+   "name": "Kindermusical «Schellen-Ursli»",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ju-marche-de-noel-delemont-2026",
+   "name": "Marché de Noël Delémont",
+   "source": "delemont.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "k-foce-sipario",
+   "name": "A Natale apri un Sipario",
+   "source": "ticinoperbambini.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "lu-theater-weihnacht",
+   "name": "Weihnachtsgeschichte im Luzerner Theater",
+   "source": "luzern.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "sg-pu-der-baer-figurentheater-2026",
+   "name": "Pu der Bär",
+   "source": "m.stadt.sg.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "sg-wintermaerchen-familienkonzert-2026",
+   "name": "Wintermärchen – Familienkonzert",
+   "source": "konzertundtheater.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "sh-des-kaisers-neue-kleider-stadttheater-2026",
+   "name": "Des Kaisers neue Kleider",
+   "source": "stadttheater-sh.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "sz-kinderkonzert-roland-schwab-brunnen-2026",
+   "name": "Kinderkonzert mit Roland Schwab",
+   "source": "schwyzkultur.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-aspettando-natale-biblioteca-besso-2026",
+   "name": "Aspettando Natale con piccole storie a sorpresa",
+   "source": "ticinoperbambini.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-decorazioni-riciclate-atelier-bellinzona-2026",
+   "name": "Decorazioni natalizie riciclate – atelier creativo per bambini",
+   "source": "ticinoperbambini.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-locarno-rsi",
+   "name": "RSI Kids im Locarno Winterland",
+   "source": "tio.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "vs-winterwunder-zeughauskultur-brig-2026",
+   "name": "KinderKulturTreff – Winterwunder",
+   "source": "agenda.culturevalais.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "zg-weihnachtszauber-theater-casino-2026",
+   "name": "Weihnachtszauber",
+   "source": "zugkultur.ch",
+   "reason": "abgelaufen"
+  }
+ ],
+ "duplicates": [
+  {
+   "id": "osm-w40973315",
+   "name": "Spielplatz Dählhölzli",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-daehlhoelzli"
+  },
+  {
+   "id": "osm-w88454956",
+   "name": "Platzspitz",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-platzspitz"
+  },
+  {
+   "id": "osm-w114670327",
+   "name": "Spielplatz Inseli",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-inseli"
+  },
+  {
+   "id": "osm-w306594674",
+   "name": "Spielplatz Rosengarten",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-rosengarten"
+  },
+  {
+   "id": "osm-w1021218339",
+   "name": "Chantierwiese",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-chantierwiese"
+  },
+  {
+   "id": "osm-w1196063249",
+   "name": "Wasserspiel",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-stoosseeli"
+  },
+  {
+   "id": "osm-w1560184694",
+   "name": "Parcogiochi Parco Ciani",
+   "source": "osm-playgrounds",
+   "reason": "wie spiel-ciani"
+  }
+ ],
+ "sources": [
+  {
+   "name": "osm-playgrounds",
+   "status": "ok, 1 ungültig verworfen",
+   "count": 1410
+  },
+  {
+   "name": "myswitzerland",
+   "status": "übersprungen: MYSWITZERLAND_API_KEY fehlt"
+  }
+ ]
+}
