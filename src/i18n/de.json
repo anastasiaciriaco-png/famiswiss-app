@@ -128,6 +128,40 @@
   "lift": "Lift",
   "bookingFamily": "Familienzimmer"
  },
+ "sosn": {
+  "144": {
+   "label": "Sanität / Ambulanz",
+   "detail": "Medizinischer Notfall, Unfall, Bewusstlosigkeit"
+  },
+  "117": {
+   "label": "Polizei",
+   "detail": "Gefahr, Gewalt, Verbrechen, Unfall auf der Strasse"
+  },
+  "118": {
+   "label": "Feuerwehr",
+   "detail": "Brand, Rauch, eingeschlossene Personen"
+  },
+  "112": {
+   "label": "Europäischer Notruf",
+   "detail": "Alarmzentrale der Polizei. Geht auch mit ausländischer SIM-Karte oder Prepaid ohne Guthaben"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Luftrettung, z. B. in den Bergen. Aus dem Ausland: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Vergiftung, verschluckte Mittel oder Pflanzen, rund um die Uhr"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Beratung für Kinder und Jugendliche, jederzeit erreichbar"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Gespräch in schwierigen Situationen, anonym. 20 bis 70 Rappen pro Gespräch"
+  }
+ },
  "fam": {
   "row": "Familien",
   "ja": "familienfreundlich",

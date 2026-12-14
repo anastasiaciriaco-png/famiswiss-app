@@ -37,8 +37,8 @@ export default function SosScreen() {
           <li key={n.number} className={i === 0 ? 'col-span-2' : ''}>
             <a href={telHref(n.number)} className={`flex h-full flex-col justify-between rounded-card p-4 text-white active:scale-[0.98] ${i === 0 ? 'bg-red' : 'bg-[#0b0b0b] dark:bg-[#1a1a1a]'}`}>
               <span className={`font-display font-bold tracking-[-0.03em] ${i === 0 ? 'text-[64px] leading-none' : 'text-[44px] leading-none'}`}>{n.number}</span>
-              <span className="mt-2 block text-[17px] font-semibold">{n.label}</span>
-              <span className="mt-0.5 block text-[13px] text-white">{n.detail}</span>
+              <span className="mt-2 block text-[17px] font-semibold">{t(`sosn.${n.number}.label`, { defaultValue: n.label })}</span>
+              <span className="mt-0.5 block text-[13px] text-white"><LtrNumbers text={t(`sosn.${n.number}.detail`, { defaultValue: n.detail })} /></span>
             </a>
           </li>
         ))}
@@ -51,8 +51,8 @@ export default function SosScreen() {
             <a href={telHref(n.number)} className="flex items-center gap-4 py-3">
               <span className="w-16 font-display text-[26px] font-bold">{n.number}</span>
               <span className="min-w-0 flex-1">
-                <span className="block font-semibold">{n.label}</span>
-                <span className="block text-sm text-mute">{n.detail}</span>
+                <span className="block font-semibold">{t(`sosn.${n.number}.label`, { defaultValue: n.label })}</span>
+                <span className="block text-sm text-mute"><LtrNumbers text={t(`sosn.${n.number}.detail`, { defaultValue: n.detail })} /></span>
               </span>
               <Icon d={ICONS.phone} className="shrink-0 text-mute" />
             </a>
@@ -104,5 +104,18 @@ export default function SosScreen() {
       </p>
       {unchecked && <p className="mt-2 text-[13px] text-mute">{t('sos.unchecked')}</p>}
     </main>
+  );
+}
+
+/** Keeps phone numbers like +41 333 333 333 readable left to right, also in Arabic, Persian and Dari. */
+function LtrNumbers({ text }: { text: string }) {
+  return text.split(/(\+?\d[\d ]*\d)/).map((part, i) =>
+    i % 2 ? (
+      <bdi key={i} dir="ltr" className="whitespace-nowrap">
+        {part}
+      </bdi>
+    ) : (
+      part
+    ),
   );
 }

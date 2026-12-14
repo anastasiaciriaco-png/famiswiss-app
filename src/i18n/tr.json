@@ -128,6 +128,40 @@
   "lift": "Asansör",
   "bookingFamily": "Aile odası"
  },
+ "sosn": {
+  "144": {
+   "label": "Ambulans",
+   "detail": "Tıbbi acil durum, kaza, bilinç kaybı"
+  },
+  "117": {
+   "label": "Polis",
+   "detail": "Tehlike, şiddet, suç, trafik kazası"
+  },
+  "118": {
+   "label": "İtfaiye",
+   "detail": "Yangın, duman, mahsur kalan kişiler"
+  },
+  "112": {
+   "label": "Avrupa acil çağrı numarası",
+   "detail": "Polis alarm merkezi. Yabancı SIM kart veya bakiyesiz ön ödemeli hat ile de çalışır"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Hava kurtarma, ör. dağlarda. Yurt dışından: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Zehirlenme, yutulan maddeler veya bitkiler, 24 saat"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Çocuklar ve gençler için danışmanlık, her zaman ulaşılabilir"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Zor durumlarda görüşme, anonim. Görüşme başına 20 ila 70 Rappen"
+  }
+ },
  "fam": {
   "row": "Aileler",
   "ja": "aile dostu",

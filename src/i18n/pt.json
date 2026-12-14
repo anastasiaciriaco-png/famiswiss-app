@@ -128,6 +128,40 @@
   "lift": "Elevador",
   "bookingFamily": "Quarto familiar"
  },
+ "sosn": {
+  "144": {
+   "label": "Ambulância",
+   "detail": "Emergência médica, acidente, perda de consciência"
+  },
+  "117": {
+   "label": "Polícia",
+   "detail": "Perigo, violência, crime, acidente de trânsito"
+  },
+  "118": {
+   "label": "Bombeiros",
+   "detail": "Incêndio, fumo, pessoas presas"
+  },
+  "112": {
+   "label": "Número de emergência europeu",
+   "detail": "Central de alarme da polícia. Funciona também com cartão SIM estrangeiro ou pré-pago sem saldo"
+  },
+  "1414": {
+   "label": "Rega",
+   "detail": "Resgate aéreo, p. ex. na montanha. Do estrangeiro: +41 333 333 333"
+  },
+  "145": {
+   "label": "Tox Info Suisse",
+   "detail": "Intoxicação, produtos ou plantas engolidos, 24 horas por dia"
+  },
+  "147": {
+   "label": "Pro Juventute",
+   "detail": "Aconselhamento para crianças e jovens, disponível a qualquer hora"
+  },
+  "143": {
+   "label": "Die Dargebotene Hand",
+   "detail": "Conversa em situações difíceis, anónima. 20 a 70 cêntimos por chamada"
+  }
+ },
  "fam": {
   "row": "Famílias",
   "ja": "adequado para famílias",
