@@ -9,7 +9,7 @@ import { CATEGORIES } from '../data/constants';
 import { distanceKm, isNewThisWeek, useEntries } from '../lib/data';
 import { filterEntries } from '../lib/filter';
 import { useGeolocation } from '../lib/store';
-import { useFilters } from './MapScreen';
+import { useFilters } from '../lib/useFilters';
 
 type Sort = 'near' | 'date' | 'name';
 const PAGE = 40;

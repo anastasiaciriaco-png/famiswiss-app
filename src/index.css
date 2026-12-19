@@ -97,3 +97,18 @@ h3 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Slide in without fading, so the content counts as painted at once. */
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+  }
+}
+.slide-up {
+  animation: slide-up 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide-up {
+    animation: none;
+  }
+}

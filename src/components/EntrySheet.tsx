@@ -42,8 +42,10 @@ export default function EntrySheet({ entry, onClose }: { entry: Entry | null; on
           dragConstraints={{ top: 0, bottom: 0 }}
           dragElastic={{ top: 0.15, bottom: 0.6 }}
           onDragEnd={(_, info) => {
-            if (info.offset.y > 120 || info.velocity.y > 600) (full ? setFull(false) : onClose());
-            else if (info.offset.y < -60) setFull(true);
+            if (info.offset.y > 120 || info.velocity.y > 600) {
+              if (full) setFull(false);
+              else onClose();
+            } else if (info.offset.y < -60) setFull(true);
           }}
           className={`fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-20 mx-auto flex max-w-xl flex-col overflow-hidden rounded-t-sheet border border-line bg-bg shadow-[0_-8px_40px_rgb(0_0_0/0.18)] md:inset-x-auto md:bottom-[calc(76px+env(safe-area-inset-bottom))] md:start-4 md:w-[420px] md:rounded-sheet ${full ? 'h-[calc(100dvh-140px)]' : 'max-h-[58dvh]'}`}
         >

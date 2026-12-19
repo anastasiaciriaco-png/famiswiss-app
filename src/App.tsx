@@ -2,9 +2,9 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import BottomNav from './components/BottomNav';
+import Welcome from './components/Welcome';
 import { useTheme } from './lib/store';
 
-const Welcome = lazy(() => import('./components/Welcome'));
 const MapScreen = lazy(() => import('./screens/MapScreen'));
 const ExploreScreen = lazy(() => import('./screens/ExploreScreen'));
 const FavoritesScreen = lazy(() => import('./screens/FavoritesScreen'));
@@ -49,9 +49,7 @@ export default function App() {
         </Routes>
       </Suspense>
       <BottomNav />
-      <Suspense fallback={null}>
-        <Welcome />
-      </Suspense>
+      <Welcome />
     </BrowserRouter>
   );
 }
