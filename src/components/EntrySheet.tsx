@@ -6,6 +6,8 @@ import { SUBTYPE_LABEL } from '../data/categories';
 import { telHref } from '../data/sos';
 import { formatDate, formatRange, isRunning } from '../lib/data';
 import { localized, mapsHref } from '../lib/text';
+import { familyInfo } from '../lib/family';
+import FamilyBadge from './FamilyBadge';
 import { useFavorites } from '../lib/store';
 import EntryArt from './EntryArt';
 import { Icon, ICONS } from './Icon';
@@ -87,7 +89,7 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
         <div className="min-w-0 flex-1">
           <p className="text-[13px] font-semibold text-mute">
             {isRunning(e) && <span className="me-1.5 rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
-            {e.subtype ? (SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`)) : t(`cat.${e.category}`)} · {e.city ?? e.canton}
+            {e.subtype ? t(`sub.${e.subtype}`, { defaultValue: SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`) }) : t(`cat.${e.category}`)} · {e.city ?? e.canton}
           </p>
           <h2 id="sheet-title" className="mt-1 text-[24px] font-bold">
             {txt.name}
@@ -162,6 +164,11 @@ function SheetBody({ e, onClose }: { e: Entry; onClose: () => void }) {
           </Row>
         )}
         <Row label={t('entry.price')}>{e.price.free ? t('entry.free') : (txt.price ?? '–')}</Row>
+        {familyInfo(e) && (
+          <Row label={t('fam.row')}>
+            <FamilyBadge info={familyInfo(e)} />
+          </Row>
+        )}
         {e.ages.length > 0 && <Row label={t('entry.ages')}>{e.ages.join(', ')} J.</Row>}
         {e.hike && (
           <Row label="Route">

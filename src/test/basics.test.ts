@@ -40,6 +40,16 @@ describe('translations', () => {
   }
 });
 
+describe('family label', async () => {
+  const { familyInfo } = await import('../lib/family');
+  it('uses the stored label', () =>
+    expect(familyInfo({ ...base, family: { level: 'erwachsene', tags: [] } })).toEqual({ level: 'erwachsene', minAge: undefined, tags: [] }));
+  it('derives age and pram hints from the summary', () =>
+    expect(familyInfo({ ...base, summary: 'Aufstieg über Treppen, nicht kinderwagentauglich. Ab 10 Jahren.' })).toEqual({ level: 'bedingt', minAge: 10, tags: ['noPram'] }));
+  it('derives a minimum age from the age groups', () => expect(familyInfo({ ...base, ages: ['7-12', '13+'] })?.minAge).toBe(7));
+  it('does not rate clinics', () => expect(familyInfo({ ...base, category: 'klinik' })).toBeNull());
+});
+
 describe('SOS translations', () => {
   const files = import.meta.glob<{ sosn: Record<string, { label: string; detail: string }> }>('../i18n/*.json', { eager: true, import: 'default' });
   for (const [file, data] of Object.entries(files)) {

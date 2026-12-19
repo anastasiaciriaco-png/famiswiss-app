@@ -4,6 +4,8 @@ import type { Entry } from '../data/schema';
 import { SUBTYPE_LABEL } from '../data/categories';
 import { formatRange, isNewThisWeek, isRunning } from '../lib/data';
 import { localized } from '../lib/text';
+import { familyInfo } from '../lib/family';
+import FamilyBadge from './FamilyBadge';
 import { useFavorites } from '../lib/store';
 import EntryArt from './EntryArt';
 import { ICONS } from './Icon';
@@ -23,14 +25,17 @@ export default function EntryCard({ e, km }: { e: Entry; km?: number }) {
           <div className="mb-1 flex flex-wrap gap-1.5 text-[12px] font-semibold">
             {isRunning(e) && <span className="rounded bg-red px-1.5 py-0.5 text-white">{t('entry.today')}</span>}
             {isNewThisWeek(e) && <span className="rounded bg-ink px-1.5 py-0.5 text-bg">{t('entry.new')}</span>}
-            <span className="py-0.5 text-mute">{e.subtype ? (SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`)) : t(`cat.${e.category}`)}</span>
+            <span className="py-0.5 text-mute">{e.subtype ? t(`sub.${e.subtype}`, { defaultValue: SUBTYPE_LABEL[e.subtype] ?? t(`cat.${e.category}`) }) : t(`cat.${e.category}`)}</span>
           </div>
           <h3 className="text-[18px] font-semibold">{txt.name}</h3>
           <p className="mt-1 text-[14px] text-mute">
             {[when, e.city ?? e.canton, km != null ? `${km < 10 ? km.toFixed(1) : Math.round(km)} km` : null].filter(Boolean).join(' · ')}
           </p>
           <p className="mt-1.5 line-clamp-2 text-[15px] leading-snug">{txt.summary}</p>
-          {e.price.free && <p className="mt-2 inline-block rounded bg-panel px-1.5 py-0.5 text-[12px] font-semibold">{t('entry.free')}</p>}
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            <FamilyBadge info={familyInfo(e)} compact />
+            {e.price.free && <p className="inline-block rounded bg-panel px-1.5 py-0.5 text-[12px] font-semibold">{t('entry.free')}</p>}
+          </div>
         </div>
       </Link>
       <button

@@ -161,5 +161,34 @@
    "label": "Die Dargebotene Hand",
    "detail": "Someone to talk to in difficult situations, anonymous. 20 to 70 centimes per call"
   }
+ },
+ "fam": {
+  "row": "Families",
+  "ja": "family-friendly",
+  "bedingt": "partly family-friendly",
+  "erwachsene": "rather for adults",
+  "from": "from age {{n}}",
+  "pram": "pram-friendly",
+  "noPram": "not pram-friendly",
+  "playground": "playground",
+  "playCorner": "play corner",
+  "kidsMenu": "kids' menu",
+  "highchair": "high chairs",
+  "changing": "changing table",
+  "kidsSkiSchool": "kids' ski school",
+  "kidsLand": "kids' snow area",
+  "shortRun": "short run",
+  "kidsSection": "children's section",
+  "storytime": "story time",
+  "ludo": "toy library",
+  "theme": "theme trail",
+  "handsOn": "hands-on"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Holiday apartment",
+  "jugendherberge": "Youth hostel",
+  "camping": "Campsite",
+  "bauernhof": "Farm stay"
  }
 }

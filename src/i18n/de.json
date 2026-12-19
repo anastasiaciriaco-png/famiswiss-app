@@ -161,5 +161,34 @@
    "label": "Die Dargebotene Hand",
    "detail": "Gespräch in schwierigen Situationen, anonym. 20 bis 70 Rappen pro Gespräch"
   }
+ },
+ "fam": {
+  "row": "Familien",
+  "ja": "familienfreundlich",
+  "bedingt": "bedingt familientauglich",
+  "erwachsene": "eher für Erwachsene",
+  "from": "ab {{n}} Jahren",
+  "pram": "kinderwagentauglich",
+  "noPram": "nicht kinderwagentauglich",
+  "playground": "Spielplatz",
+  "playCorner": "Spielecke",
+  "kidsMenu": "Kindermenü",
+  "highchair": "Kinderstühle",
+  "changing": "Wickeltisch",
+  "kidsSkiSchool": "Kinderskischule",
+  "kidsLand": "Kinderland",
+  "shortRun": "kurze Strecke",
+  "kidsSection": "Kinderabteilung",
+  "storytime": "Vorlesestunden",
+  "ludo": "Ludothek",
+  "theme": "Themenweg",
+  "handsOn": "zum Mitmachen"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Ferienwohnung",
+  "jugendherberge": "Jugendherberge",
+  "camping": "Camping",
+  "bauernhof": "Ferien auf dem Bauernhof"
  }
 }

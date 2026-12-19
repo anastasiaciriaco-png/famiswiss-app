@@ -16,7 +16,9 @@ const STOP = new Set(
   (
     'schweiz suisse svizzera swiss erlebnis erlebnisse park parks bahn bahnen garten museum musee museo schloss chateau castello ' +
     'spielplatz kinder family familie familien winter sommer abenteuer wasser berg berge rundweg weg trail tour tours ' +
-    'zentrum center centre grosse kleine hotel restaurant panorama berner zurcher basler luzerner genfer'
+    'zentrum center centre grosse kleine hotel restaurant panorama berner zurcher basler luzerner genfer ' +
+    'berggasthaus bergrestaurant gasthaus gasthof landgasthof camping campingplatz bibliothek bibliotheque biblioteca ' +
+    'ludothek ludotheque ludoteca jugendherberge auberge albergo ferienwohnung ferienhaus'
   ).split(' '),
 );
 const words = (s: string) => new Set(norm(s).split(' ').filter((w) => w.length >= 5 && !STOP.has(w)));
@@ -34,7 +36,31 @@ export function isDuplicate(a: Entry, b: Entry, common: Set<string> = new Set())
   const na = norm(a.name), nb = norm(b.name);
   if (d <= 400 && (na === nb || na.includes(nb) || nb.includes(na))) return true;
   const wb = words(b.name);
-  return [...words(a.name)].some((w) => wb.has(w) && !common.has(w) && !common.has(w.replace(/s$/, '')));
+  // A place name (the town of either entry) does not tell two places apart.
+  const place = new Set([...words(a.city ?? ''), ...words(b.city ?? '')]);
+  return [...words(a.name)].some((w) => wb.has(w) && !place.has(w) && !common.has(w) && !common.has(w.replace(/s$/, '')));
+}
+
+// Outings that one source files under «Ski & Schlitteln» or «Wandern» and another under «Ausflug».
+const OUTING = new Set(['ausflug', 'museum', 'ski', 'wandern']);
+
+/**
+ * Used when adding hand-checked entries (not in the Monday import, where it would also match e.g.
+ * «Seilpark in Saas-Fee» and the ski area «Saas-Fee»). Across those categories only near-identical names count: the same name within 1 km, or within
+ * 400 m one name inside the other, where the shorter has two words or the rest is only the town
+ * («Solarbob Langenbruck» = «Solarbob», but «Snowliland Lauchernalp» is not «Lauchernalp»).
+ */
+export function sameOuting(a: Entry, b: Entry): boolean {
+  if (!OUTING.has(a.category) || !OUTING.has(b.category) || group(a.category) === group(b.category)) return false;
+  const d = metres(a, b);
+  const na = norm(a.name), nb = norm(b.name);
+  if (na === nb) return d <= 1000;
+  if (d > 400) return false;
+  const [short, long] = na.length < nb.length ? [na, nb] : [nb, na];
+  if (!` ${long} `.includes(` ${short} `)) return false;
+  if (short.split(' ').length >= 2) return true;
+  const town = new Set(norm(`${a.city ?? ''} ${b.city ?? ''}`).split(' '));
+  return long.split(' ').every((w) => short.split(' ').includes(w) || town.has(w));
 }
 
 /** Words used in the names of three or more entries (mostly place names): not distinctive. */

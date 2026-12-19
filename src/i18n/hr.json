@@ -162,5 +162,34 @@
    "label": "Die Dargebotene Hand",
    "detail": "Razgovor u teškim situacijama, anonimno. 20 do 70 rappena po razgovoru"
   }
+ },
+ "fam": {
+  "row": "Obitelji",
+  "ja": "pogodno za obitelji",
+  "bedingt": "djelomično pogodno za obitelji",
+  "erwachsene": "više za odrasle",
+  "from": "od {{n}} godina",
+  "pram": "pogodno za dječja kolica",
+  "noPram": "nije pogodno za dječja kolica",
+  "playground": "igralište",
+  "playCorner": "kutak za igru",
+  "kidsMenu": "dječji meni",
+  "highchair": "dječje stolice",
+  "changing": "stol za previjanje",
+  "kidsSkiSchool": "dječja škola skijanja",
+  "kidsLand": "dječja snježna zona",
+  "shortRun": "kratka staza",
+  "kidsSection": "dječji odjel",
+  "storytime": "sati čitanja",
+  "ludo": "igroteka",
+  "theme": "tematska staza",
+  "handsOn": "interaktivno"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Apartman za odmor",
+  "jugendherberge": "Omladinski hostel",
+  "camping": "Kamp",
+  "bauernhof": "Odmor na farmi"
  }
 }

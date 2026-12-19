@@ -26,8 +26,12 @@ export const SUBTYPE_LABEL: Record<string, string> = {
   geburtshaus: 'Geburtshaus',
   hotel: 'Hotel',
   ferienwohnung: 'Ferienwohnung',
+  jugendherberge: 'Jugendherberge',
+  camping: 'Camping',
+  bauernhof: 'Ferien auf dem Bauernhof',
   skigebiet: 'Skigebiet',
   schlitteln: 'Schlittelweg',
+  rodel: 'Rodelbahn',
   sommer: 'Sommerwanderung',
   winter: 'Winterwanderung',
 };

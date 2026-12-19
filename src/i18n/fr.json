@@ -161,5 +161,34 @@
    "label": "La Main Tendue",
    "detail": "Écoute dans les situations difficiles, anonyme. 20 à 70 centimes par appel"
   }
+ },
+ "fam": {
+  "row": "Familles",
+  "ja": "adapté aux familles",
+  "bedingt": "partiellement adapté aux familles",
+  "erwachsene": "plutôt pour adultes",
+  "from": "dès {{n}} ans",
+  "pram": "accessible en poussette",
+  "noPram": "pas accessible en poussette",
+  "playground": "place de jeux",
+  "playCorner": "coin jeux",
+  "kidsMenu": "menu enfant",
+  "highchair": "chaises pour enfants",
+  "changing": "table à langer",
+  "kidsSkiSchool": "école de ski pour enfants",
+  "kidsLand": "jardin des neiges",
+  "shortRun": "parcours court",
+  "kidsSection": "espace enfants",
+  "storytime": "heure du conte",
+  "ludo": "ludothèque",
+  "theme": "sentier à thème",
+  "handsOn": "interactif"
+ },
+ "sub": {
+  "hotel": "Hôtel",
+  "ferienwohnung": "Appartement de vacances",
+  "jugendherberge": "Auberge de jeunesse",
+  "camping": "Camping",
+  "bauernhof": "Vacances à la ferme"
  }
 }

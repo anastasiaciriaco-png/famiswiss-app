@@ -161,5 +161,34 @@
    "label": "Die Dargebotene Hand",
    "detail": "Discurs en situaziuns difficilas, anonim. 20 fin 70 raps per discurs"
   }
+ },
+ "fam": {
+  "row": "Famiglias",
+  "ja": "adattà per famiglias",
+  "bedingt": "adattà per part per famiglias",
+  "erwachsene": "plitost per creschids",
+  "from": "a partir da {{n}} onns",
+  "pram": "adattà per charrets da poppas",
+  "noPram": "betg adattà per charrets da poppas",
+  "playground": "plazza da giugar",
+  "playCorner": "chantun da giugar",
+  "kidsMenu": "menu per uffants",
+  "highchair": "sutgas per uffants",
+  "changing": "maisa da fasch",
+  "kidsSkiSchool": "scola da skis per uffants",
+  "kidsLand": "pajais da naiv per uffants",
+  "shortRun": "traject curt",
+  "kidsSection": "partiziun per uffants",
+  "storytime": "uras da leger avant",
+  "ludo": "ludoteca",
+  "theme": "senda tematica",
+  "handsOn": "da participar"
+ },
+ "sub": {
+  "hotel": "Hotel",
+  "ferienwohnung": "Abitaziun da vacanzas",
+  "jugendherberge": "Albiert da giuventetgna",
+  "camping": "Camping",
+  "bauernhof": "Vacanzas sin il bain puril"
  }
 }

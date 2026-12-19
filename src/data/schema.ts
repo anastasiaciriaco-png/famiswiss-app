@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
-import { AGES, CANTONS, CATEGORIES } from './constants';
-export { AGES, CANTONS, CATEGORIES };
+import { AGES, CANTONS, CATEGORIES, FAMILY_LEVELS, FAMILY_TAGS } from './constants';
+export { AGES, CANTONS, CATEGORIES, FAMILY_LEVELS, FAMILY_TAGS };
 export type { Canton, Category } from './constants';
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
@@ -57,6 +57,19 @@ export const EntrySchema = z
     features: z.array(z.string()).default([]),
     /** Short highlight bullets ("Das gibt es zu sehen"). */
     highlights: z.array(z.string()).default([]),
+    /**
+     * How family-friendly the place is. Optional: when missing the app derives it from category,
+     * ages, features and summary (src/lib/family.ts).
+     */
+    family: z
+      .object({
+        level: z.enum(FAMILY_LEVELS),
+        /** Recommended minimum age in years, shown as «ab N Jahren». */
+        minAge: z.number().int().min(1).max(18).optional(),
+        tags: z.array(z.enum(FAMILY_TAGS)).default([]),
+      })
+      .strict()
+      .optional(),
     tr: z.object({ fr: Translation, it: Translation, en: Translation }).partial().default({}),
   })
   .strict()
