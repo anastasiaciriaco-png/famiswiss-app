@@ -65,14 +65,14 @@ Lokal: `npm run update-data` (Optionen `--dry`, `--only <quelle>`, `--skip <quel
 
 ## Lighthouse
 
-Gemessen lokal (Mobil-Profil, Dezember 2026):
+Gemessen lokal (Mobil-Profil, 19. Dezember 2026, erster Besuch):
 
-| Seite | Leistung | Barrierefreiheit | Best Practices | SEO |
-|---|---|---|---|---|
-| `/sos` | 95 | 95 → Kontrast behoben | 100 | 91 → robots.txt ergänzt |
-| `/` (Karte) | 45–63 | 100 | 100 | 100 |
+| Seite | Leistung | LCP | Blockierzeit (TBT) |
+|---|---|---|---|
+| `/sos` | 97 | 2,3 s | 90 ms |
+| `/` (Karte) | 61–62 (vorher 41–42) | 2,8 s (vorher 5,9–6,7 s) | 4,8–6,4 s |
 
-Die Karte rechnet in der Messumgebung ohne Grafikkarte (WebGL in Software); auf echten Geräten ist sie schneller. Unter 90 bleibt sie trotzdem ein offener Punkt.
+Das Willkommensfenster gehört jetzt zum Hauptpaket und erscheint ohne Einblenden; das hat die Anzeige (LCP) mehr als halbiert. Die verbleibende Blockierzeit kommt fast ganz vom Zeichnen der swisstopo-Karte ohne Grafikkarte (WebGL in Software, Messumgebung). Ohne den Kartenstil liegt sie bei 1,3 s. Auf echten Geräten zeichnet die Grafikkarte; 90 Punkte erreicht die Kartenseite in dieser Messumgebung aber nur, wenn die Karte erst nach dem ersten Antippen lädt.
 
 ## Notfallnummern
 

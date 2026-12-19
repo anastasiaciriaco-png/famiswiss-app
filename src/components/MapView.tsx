@@ -147,7 +147,11 @@ export default function MapView({ entries, selectedId, onSelect, onBounds, dark,
         el.textContent = text;
         labels.set(cid, new maplibregl.Marker({ element: el }).setLngLat(at).addTo(map));
       }
-      for (const [cid, m] of labels) if (!seen.has(cid)) (m.remove(), labels.delete(cid));
+      for (const [cid, m] of labels) {
+        if (seen.has(cid)) continue;
+        m.remove();
+        labels.delete(cid);
+      }
     };
     // At most every 120 ms, not on every frame.
     let last = 0, pending = 0;

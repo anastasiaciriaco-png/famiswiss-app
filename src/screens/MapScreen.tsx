@@ -1,36 +1,20 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
-import { useNavigate, useParams, useSearchParams } from 'react-router';
+import { useNavigate, useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import CategoryChips from '../components/CategoryChips';
 import SearchBar from '../components/SearchBar';
 import EntrySheet from '../components/EntrySheet';
 import { Logo } from '../components/Logo';
 import { Icon, ICONS } from '../components/Icon';
-import { CATEGORIES, type Category } from '../data/constants';
+import { CATEGORIES } from '../data/constants';
 import type { Entry } from '../data/schema';
 import { findEntry, useEntries, type Bounds } from '../lib/data';
-import { filterEntries, parseCats } from '../lib/filter';
+import { filterEntries } from '../lib/filter';
+import { useFilters } from '../lib/useFilters';
 import { useGeolocation } from '../lib/store';
 
 // The map library is large; load it after the first paint so SOS and the shell appear at once.
 const MapView = lazy(() => import('../components/MapView'));
-
-export function useFilters() {
-  const [params, setParams] = useSearchParams();
-  const cats = parseCats(params.get('k'), CATEGORIES);
-  const q = params.get('q') ?? '';
-  const set = (next: { cats?: Category[]; q?: string }) => {
-    const p = new URLSearchParams(params);
-    const c = next.cats ?? cats;
-    const query = next.q ?? q;
-    if (c.length) p.set('k', c.join(','));
-    else p.delete('k');
-    if (query) p.set('q', query);
-    else p.delete('q');
-    setParams(p, { replace: true });
-  };
-  return { cats, q, set, search: params.toString() };
-}
 
 export default function MapScreen() {
   const { t } = useTranslation();
