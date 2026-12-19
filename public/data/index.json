@@ -7,11 +7,11 @@
   "klinik": 160,
   "unterkunft": 127,
   "museum": 136,
-  "ausflug": 400,
+  "spielplatz": 1470,
   "restaurant": 91,
   "ski": 113,
-  "spielplatz": 1470,
-  "wandern": 54
+  "wandern": 54,
+  "ausflug": 400
  },
  "cantons": [
   {

@@ -308,6 +308,162 @@
    "name": "Parcogiochi Parco Ciani",
    "source": "osm-playgrounds",
    "reason": "wie spiel-ciani"
+  },
+  {
+   "id": "mys-fff92c7b-0525-46b4-8e04-fbf9a62abf5b",
+   "name": "Schöllenenschlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-schoellenen"
+  },
+  {
+   "id": "mys-fabb294b-e5ef-47c0-9c97-071592bde49a",
+   "name": "Areuse-Schlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-gorges-areuse"
+  },
+  {
+   "id": "mys-f340b829-6968-4656-b5c6-eb1811df8463",
+   "name": "Rundweg Stanserhorn",
+   "source": "myswitzerland",
+   "reason": "wie tip-stanserhorn"
+  },
+  {
+   "id": "mys-f173a9a2-c0ab-4c05-a323-dedbc0df747c",
+   "name": "Aquaparc – Wasserspass",
+   "source": "myswitzerland",
+   "reason": "wie tip-aquaparc"
+  },
+  {
+   "id": "mys-f009e0f8-d720-43af-88a1-136b68438427",
+   "name": "Festung Munot",
+   "source": "myswitzerland",
+   "reason": "wie tip-munot"
+  },
+  {
+   "id": "mys-e7d5fd27-c6f8-4c9b-936b-987d9330206f",
+   "name": "Höllgrotten",
+   "source": "myswitzerland",
+   "reason": "wie tip-hoellgrotten-baar"
+  },
+  {
+   "id": "mys-e39793ce-e0c3-40e1-b5d6-56f292d01a5b",
+   "name": "San Salvatore – Hausberg von Lugano",
+   "source": "myswitzerland",
+   "reason": "wie tip-san-salvatore"
+  },
+  {
+   "id": "mys-dae395b6-fd9f-4f70-aa40-73a81d9f09dc",
+   "name": "Gornerschlucht ",
+   "source": "myswitzerland",
+   "reason": "wie tip-gornerschlucht"
+  },
+  {
+   "id": "mys-d85853c0-9f3d-4f62-8689-85a827cd0e14",
+   "name": "Burgruine Mesocco",
+   "source": "myswitzerland",
+   "reason": "wie tip-castello-mesocco"
+  },
+  {
+   "id": "mys-d49106db-90dd-4b60-855d-05d5793237aa",
+   "name": "Bernaqua – Erlebnisbad & Spa im Westside",
+   "source": "myswitzerland",
+   "reason": "wie tip-bernaqua"
+  },
+  {
+   "id": "mys-d2ff2043-834b-4808-a1dd-e696361f4d79",
+   "name": "Moléson – Ausflugsberg in den Freiburger Voralpen",
+   "source": "myswitzerland",
+   "reason": "wie tip-moleson"
+  },
+  {
+   "id": "mys-cd3c06ff-83b7-445e-9948-0e9f36aaa452",
+   "name": "Lido Locarno",
+   "source": "myswitzerland",
+   "reason": "wie tip-lido-locarno"
+  },
+  {
+   "id": "mys-c7c7282c-3150-4867-bc97-f3adcea55107",
+   "name": "Taminaschlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-taminaschlucht"
+  },
+  {
+   "id": "mys-c758b921-2e0b-48f8-b4db-04ba586b075d",
+   "name": "St. Beatus-Höhlen ",
+   "source": "myswitzerland",
+   "reason": "wie tip-st-beatus"
+  },
+  {
+   "id": "mys-c303f9ea-a74f-4f94-b360-09d5fa43cdd0",
+   "name": "Sommer-Rodelbahn Wirzweli",
+   "source": "myswitzerland",
+   "reason": "wie tip-wirzweli"
+  },
+  {
+   "id": "mys-a8ce875f-3849-492b-826c-0d360430e770",
+   "name": "Luftseilbahn Wasserauen – Ebenalp",
+   "source": "myswitzerland",
+   "reason": "wie tip-ebenalp-wildkirchli"
+  },
+  {
+   "id": "mys-a80ea38a-e97a-4621-bdff-e924b6156870",
+   "name": "Das Kambly Erlebnis",
+   "source": "myswitzerland",
+   "reason": "wie tip-kambly"
+  },
+  {
+   "id": "mys-7fac93ae-800d-4d42-aa91-758b050505ce",
+   "name": "Säntispark – Erlebnisbad",
+   "source": "myswitzerland",
+   "reason": "wie tip-saentispark"
+  },
+  {
+   "id": "mys-7840a02c-91c4-4fe7-85e3-7132312dc527",
+   "name": "Gurten – Hausberg von Bern",
+   "source": "myswitzerland",
+   "reason": "wie tip-gurten"
+  },
+  {
+   "id": "mys-712b965b-76ae-4917-8f01-a6f6e4ee0ad4",
+   "name": "Wasserfallen",
+   "source": "myswitzerland",
+   "reason": "wie tip-wasserfallen-trotti"
+  },
+  {
+   "id": "mys-62713af5-1e0f-4502-861c-1b96127c5851",
+   "name": "Splash & Spa Tamaro",
+   "source": "myswitzerland",
+   "reason": "wie tip-splash-spa-tamaro"
+  },
+  {
+   "id": "mys-5728756d-3080-4d50-ab44-96bee9302599",
+   "name": "Sommer-Rodelbahn auf Fräkmüntegg",
+   "source": "myswitzerland",
+   "reason": "wie tip-fraekmuentegg"
+  },
+  {
+   "id": "mys-46848fa7-7f91-460a-93bc-f7816834737a",
+   "name": "Falknerei – Falconeria Locarno",
+   "source": "myswitzerland",
+   "reason": "wie tip-falconeria-locarno"
+  },
+  {
+   "id": "mys-35dfde26-ca49-4680-a032-460f19299c7a",
+   "name": "CabriO Stanserhorn",
+   "source": "myswitzerland",
+   "reason": "wie tip-stanserhorn"
+  },
+  {
+   "id": "mys-3199ca99-5081-43dc-9672-7ce633279bd7",
+   "name": "Viamala-Schlucht",
+   "source": "myswitzerland",
+   "reason": "wie tip-viamala"
+  },
+  {
+   "id": "mys-29472b68-d110-4540-be4e-7102f3d04031",
+   "name": "AQUATIS Aquarium-Vivarium Lausanne",
+   "source": "myswitzerland",
+   "reason": "wie tip-aquatis"
   }
  ],
  "sources": [
@@ -318,7 +474,8 @@
   },
   {
    "name": "myswitzerland",
-   "status": "übersprungen: MYSWITZERLAND_API_KEY fehlt"
+   "status": "ok",
+   "count": 280
   }
  ]
 }
