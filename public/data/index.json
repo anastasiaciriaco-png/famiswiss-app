@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-14T03:29:38.028Z",
+ "generatedAt": "2026-12-19T10:18:28.175Z",
  "week": "2026-W51",
  "counts": {
   "event": 211,
   "bibliothek": 71,
   "klinik": 160,
-  "restaurant": 137,
   "unterkunft": 182,
   "museum": 139,
-  "ski": 143,
-  "wandern": 90,
   "ausflug": 400,
-  "spielplatz": 1470
+  "spielplatz": 1470,
+  "restaurant": 137,
+  "ski": 138,
+  "wandern": 87
  },
  "cantons": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "canton": "AI",
-   "count": 25,
+   "count": 24,
    "bbox": [
     9.32785,
     47.2836,
@@ -36,12 +36,12 @@
   },
   {
    "canton": "AR",
-   "count": 28,
+   "count": 26,
    "bbox": [
     9.23979,
     47.256,
     9.58251,
-    47.446
+    47.44492
    ]
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "canton": "BL",
-   "count": 63,
+   "count": 62,
    "bbox": [
     7.49917,
     47.34566,
@@ -76,7 +76,7 @@
   },
   {
    "canton": "FR",
-   "count": 80,
+   "count": 79,
    "bbox": [
     6.846,
     46.50486,
@@ -136,7 +136,7 @@
   },
   {
    "canton": "NE",
-   "count": 61,
+   "count": 60,
    "bbox": [
     6.48154,
     46.8876,
@@ -146,7 +146,7 @@
   },
   {
    "canton": "NW",
-   "count": 34,
+   "count": 33,
    "bbox": [
     8.264,
     46.79,
@@ -156,7 +156,7 @@
   },
   {
    "canton": "OW",
-   "count": 43,
+   "count": 42,
    "bbox": [
     8.05,
     46.77418,

@@ -10,7 +10,7 @@
 import { readFileSync } from 'node:fs';
 import type { Entry } from '../src/data/schema';
 import { cantonNear } from './lib/canton';
-import { commonWords, isDuplicate } from './lib/merge';
+import { commonWords, isDuplicate, sameOuting } from './lib/merge';
 import { publish, readStore, validateAll, writeStore } from './lib/store';
 
 const [file, ...rest] = process.argv.slice(2);
@@ -27,7 +27,7 @@ for (const raw of incoming) {
   if (!canton) throw new Error(`${raw.id}: no canton for ${raw.lat},${raw.lon}`);
   const e = { ...raw, canton } as Entry;
   if (ids.has(e.id)) { console.log(`skip ${e.id}: id exists`); continue; }
-  const dup = [...store, ...added].find((o) => isDuplicate(o, e, common));
+  const dup = [...store, ...added].find((o) => isDuplicate(o, e, common) || sameOuting(o, e));
   if (dup) { console.log(`skip ${e.id}: like ${dup.id} (${dup.name})`); continue; }
   added.push(e);
   ids.add(e.id);

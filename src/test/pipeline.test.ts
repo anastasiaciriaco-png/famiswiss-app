@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { mapPlayground } from '../../scripts/sources/osm-playgrounds';
-import { isDuplicate, mergeSource } from '../../scripts/lib/merge';
+import { isDuplicate, mergeSource, sameOuting } from '../../scripts/lib/merge';
 import type { Entry } from '../data/schema';
 
 const pg = (id: string, name: string, lat: number, lon: number, extra: Partial<Entry> = {}): Entry => ({
@@ -46,5 +46,17 @@ describe('merge', () => {
     expect(r.removed.map((c) => c.id)).toEqual(['osm-n6']);
     expect(r.entries.find((e) => e.id === 'osm-n5')!.firstSeen).toBe('2026-11-01');
     expect(r.entries.find((e) => e.id === 'zh-lindenhof')).toBeTruthy();
+  });
+});
+
+describe('sameOuting (manual entries)', () => {
+  const o = (name: string, category: Entry['category'], lat: number, lon: number, city?: string) =>
+    ({ id: name, name, category, lat, lon, city, canton: 'SZ', summary: '', ages: [], price: { free: false }, source: { name: 's' }, lastVerified: '2026-12-10', firstSeen: '2026-12-10', features: [], highlights: [], tr: {} }) as unknown as Entry;
+  it('matches the same outing filed under another category', () => {
+    expect(sameOuting(o('Kronberg Bobbahn', 'ski', 47.3, 9.3), o('Kronberg Bobbahn', 'ausflug', 47.3001, 9.3))).toBe(true);
+    expect(sameOuting(o('Solarbob Langenbruck', 'ski', 47.35, 7.77, 'Langenbruck'), o('Solarbob', 'ausflug', 47.35, 7.77))).toBe(true);
+  });
+  it('keeps a kids area apart from the region it is in', () => {
+    expect(sameOuting(o('Snowliland Lauchernalp', 'ski', 46.41, 7.77, 'Wiler'), o('Lauchernalp', 'ausflug', 46.4103, 7.77))).toBe(false);
   });
 });
