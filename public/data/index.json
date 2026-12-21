@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-19T10:18:28.175Z",
- "week": "2026-W51",
+ "generatedAt": "2026-12-21T05:00:00.000Z",
+ "week": "2026-W52",
  "counts": {
-  "event": 211,
+  "event": 187,
   "bibliothek": 71,
   "klinik": 160,
+  "restaurant": 137,
   "unterkunft": 182,
   "museum": 139,
-  "ausflug": 400,
-  "spielplatz": 1470,
-  "restaurant": 137,
   "ski": 138,
-  "wandern": 87
+  "wandern": 87,
+  "ausflug": 400,
+  "spielplatz": 1470
  },
  "cantons": [
   {
    "canton": "AG",
-   "count": 133,
+   "count": 132,
    "bbox": [
     7.7935,
     47.19262,
@@ -36,7 +36,7 @@
   },
   {
    "canton": "AR",
-   "count": 26,
+   "count": 25,
    "bbox": [
     9.23979,
     47.256,
@@ -46,7 +46,7 @@
   },
   {
    "canton": "BE",
-   "count": 349,
+   "count": 347,
    "bbox": [
     7.0924,
     46.387,
@@ -66,7 +66,7 @@
   },
   {
    "canton": "BS",
-   "count": 66,
+   "count": 65,
    "bbox": [
     7.56482,
     47.52401,
@@ -86,7 +86,7 @@
   },
   {
    "canton": "GE",
-   "count": 76,
+   "count": 74,
    "bbox": [
     6.02,
     46.15428,
@@ -96,7 +96,7 @@
   },
   {
    "canton": "GL",
-   "count": 68,
+   "count": 67,
    "bbox": [
     8.97546,
     46.9085,
@@ -106,10 +106,10 @@
   },
   {
    "canton": "GR",
-   "count": 247,
+   "count": 244,
    "bbox": [
     8.77327,
-    46.2555,
+    46.3247,
     10.45024,
     47.0186
    ]
@@ -126,7 +126,7 @@
   },
   {
    "canton": "LU",
-   "count": 124,
+   "count": 123,
    "bbox": [
     7.89,
     46.80539,
@@ -136,7 +136,7 @@
   },
   {
    "canton": "NE",
-   "count": 60,
+   "count": 59,
    "bbox": [
     6.48154,
     46.8876,
@@ -186,7 +186,7 @@
   },
   {
    "canton": "SO",
-   "count": 73,
+   "count": 71,
    "bbox": [
     7.40943,
     47.09074,
@@ -206,7 +206,7 @@
   },
   {
    "canton": "TG",
-   "count": 73,
+   "count": 72,
    "bbox": [
     8.75239,
     47.454,
@@ -216,7 +216,7 @@
   },
   {
    "canton": "TI",
-   "count": 142,
+   "count": 137,
    "bbox": [
     8.46583,
     45.8327,
@@ -236,7 +236,7 @@
   },
   {
    "canton": "VD",
-   "count": 170,
+   "count": 168,
    "bbox": [
     6.16,
     46.28581,
@@ -266,7 +266,7 @@
   },
   {
    "canton": "ZH",
-   "count": 517,
+   "count": 516,
    "bbox": [
     8.38,
     47.20604,

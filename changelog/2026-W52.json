@@ -1,0 +1,164 @@
+{
+ "week": "2026-W52",
+ "date": "2026-12-21",
+ "total": 2971,
+ "added": [],
+ "changed": [],
+ "removed": [
+  {
+   "id": "adventsdorf-olten",
+   "name": "Adventsdorf Olten",
+   "source": "news.sbb.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ag-advent-altstadt",
+   "name": "Advent i de Altstadt Aarau",
+   "source": "watson.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ar-das-sams-stuhlfabrik-herisau-2026",
+   "name": "Das Sams – im Appenzellerland",
+   "source": "stuhlfabrik-herisau.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "be-santa-workshop",
+   "name": "Santa's Workshop",
+   "source": "eventfrog.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-sogno-lena-2026",
+   "name": "«Il sogno di Lena» – Marionetten im Teatro FOCE",
+   "source": "laregione.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-wiaehnachtsdoerfli-glarus-2026",
+   "name": "Wiähnachtsdörfli bim Grichtshuus",
+   "source": "myswitzerland.com",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-wm-frauenfeld-2026",
+   "name": "Weihnachtsmarkt Frauenfeld",
+   "source": "bodensee.eu",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ev-wm-payerne-2026",
+   "name": "Marché de Noël Payerne",
+   "source": "payerne.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ge-krokette",
+   "name": "Le Noël de Krokette",
+   "source": "kidora.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-advent-thusis",
+   "name": "Advents-Geschichten in der Bibliothek Thusis",
+   "source": "viamala.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-brusio-fiabe",
+   "name": "Märchen zur Wintersonnenwende",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "gr-chur-nussknacker",
+   "name": "«Der Nussknacker» – Weihnachtsgala",
+   "source": "graubuenden.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "k-basel-maerchenvogel",
+   "name": "Märchen im Basler Wienachtsdorf",
+   "source": "basel.evous.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "k-maerli-martin",
+   "name": "Märli mit Martin",
+   "source": "eventfrog.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "k-olala-leon",
+   "name": "Olàlà Léon",
+   "source": "kidora.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "k-rota-fortunae",
+   "name": "Rota Fortunae, Familienspektakel",
+   "source": "monbillet.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "lu-kkl-singen",
+   "name": "Weihnachtssingen «An die Freude» im KKL",
+   "source": "sinfonieorchester.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ne-deux-clowns-de-passage-2026",
+   "name": "Deux clowns de Passage",
+   "source": "theatredupassage.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "so-wiehnachtsmaeret",
+   "name": "Soledurner Wiehnachtsmäret",
+   "source": "watson.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-lanternata-natale-locarno-2026",
+   "name": "Lanternata di Natale",
+   "source": "illagomaggiore.it",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-piccolo-principe-palexpo-locarno-2026",
+   "name": "Il Piccolo Principe",
+   "source": "locarno.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-pimpa-musical-bellinzona-2026",
+   "name": "Pimpa. Il musical a pois",
+   "source": "teatrosociale.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "ti-tombola",
+   "name": "La grande Tombola di Rete Uno",
+   "source": "ticinoperbambini.ch",
+   "reason": "abgelaufen"
+  },
+  {
+   "id": "zh-schauspielhaus-advent",
+   "name": "Adventskalender im Jungen Schauspielhaus",
+   "source": "zuerich.com",
+   "reason": "abgelaufen"
+  }
+ ],
+ "duplicates": [],
+ "sources": [
+  {
+   "name": "osm-playgrounds",
+   "status": "Fehler, alte Einträge behalten: Error: Overpass 502"
+  },
+  {
+   "name": "myswitzerland",
+   "status": "übersprungen: MYSWITZERLAND_API_KEY fehlt"
+  }
+ ]
+}
