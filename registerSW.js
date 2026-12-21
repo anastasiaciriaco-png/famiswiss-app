@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/famiswiss-app/sw.js', { scope: '/famiswiss-app/' })})}
